@@ -222,7 +222,7 @@
     if (s.flags.includes("no-classical-source")) note.push(t("tv.sf.modern")); if (s.flags.includes("single-source")) note.push(t("tv.sf.single")); if (s.id === "nguyet_duc") note.push(t("tv.f.nd"));
     return [bk, h("h3", "", nm(s), " ", han(s)),
       dl([["tv.s.en", x], ["tv.s.kind", t("tv.g." + g) + ", " + t("tv.g." + g + ".d")], ["tv.s.at", nm(p) + ", " + nm(p.canChi)], ["tv.s.bright", s.brightness ? F("tv.s.brightv", { b: nm(T.BRIGHTNESS[s.brightness]), i: LEVELS.indexOf(s.brightness) + 1 }) : t("tv.s.nob")],
-        ["tv.s.hoa", s.siHua && h("span", "", nm(T.HOA[s.siHua]), " ", han(T.HOA[s.siHua]))], ["tv.s.by", t("tv.by." + by(s))], ["tv.s.src", S.sources.map(k => t("tv.src." + k)).join(", ")]]),
+        ["tv.s.hoa", s.siHua && h("span", "", nm(T.HOA[s.siHua]), " ", han(T.HOA[s.siHua]))], ["tv.s.by", t("tv.by." + by(s))], ["tv.s.src", [...new Set(S.sources.map(k => t("tv.src." + k)))].join(", ")]]),
       ...note.map(n => el("p", "note", n)), soon()];
   }
   $("#panel").addEventListener("click", e => {
