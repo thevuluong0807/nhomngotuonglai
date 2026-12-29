@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "c01",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 1,
+    "element": "water",
+    "name": {
+      "vi": "Ace Cốc",
+      "en": "Ace of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tình cảm mới",
+          "cởi mở",
+          "trực giác",
+          "lòng trắc ẩn",
+          "tràn đầy"
+        ],
+        "en": [
+          "new feeling",
+          "openness",
+          "intuition",
+          "compassion",
+          "overflowing"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "kìm nén cảm xúc",
+          "trống rỗng",
+          "tắc nghẽn",
+          "bỏ lỡ tình cảm",
+          "tự chăm mình"
+        ],
+        "en": [
+          "suppressed feeling",
+          "emptiness",
+          "blockage",
+          "missed connection",
+          "self-care"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bàn tay từ đám mây nâng chiếc cốc tràn năm dòng nước, chim bồ câu thả viên bánh thánh: cảm xúc mới đang tuôn ra và được trao tặng.",
+        "en": "A hand from a cloud lifts a cup spilling five streams, a dove drops a wafer: new feeling flows and is offered."
+      },
+      "rev": {
+        "vi": "Chiếc cốc đầy mà không chảy: cảm xúc bị kìm, hoặc bạn không để mình nhận.",
+        "en": "The cup is full but does not flow: feeling held in, or you will not let yourself receive."
+      }
+    },
+    "light": {
+      "vi": "Mở lòng với tình cảm, sáng tạo hoặc kết nối mới.",
+      "en": "Open to new feeling, creativity or connection."
+    },
+    "shadow": {
+      "vi": "Dễ lý tưởng hóa cảm xúc ban đầu và bỏ qua thực tế.",
+      "en": "Prone to idealise first feelings and ignore reality."
+    },
+    "caution": {
+      "vi": "Là khởi đầu cảm xúc chứ chưa phải mối quan hệ bền; cần thời gian để biết điều này đi về đâu.",
+      "en": "An emotional beginning, not a lasting relationship; time shows where it goes."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Rung động mới, mở lòng, hoặc yêu bản thân hơn.",
+          "en": "A new stirring, opening up, or loving yourself more."
+        },
+        "rev": {
+          "vi": "Né cảm xúc, tổn thương chưa lành khiến bạn khép lòng.",
+          "en": "Avoiding feeling, an unhealed hurt keeps you closed."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Công việc có ý nghĩa với cảm xúc, ý tưởng sáng tạo mới.",
+          "en": "Emotionally meaningful work, a new creative idea."
+        },
+        "rev": {
+          "vi": "Kiệt cảm hứng, làm việc mà không thấy gắn bó.",
+          "en": "Drained of inspiration, working without connection."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tài chính liên quan chia sẻ hoặc quà tặng; giữ tỉnh táo khi quyết định theo cảm xúc.",
+          "en": "Money involving sharing or gifts; stay clear-headed about emotional decisions."
+        },
+        "rev": {
+          "vi": "Chi tiêu để khỏa lấp cảm xúc trống.",
+          "en": "Spending to fill an emotional gap."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy lòng mở ra, dễ rung động trước điều nhỏ.",
+          "en": "Your heart opens and small things move you."
+        },
+        "rev": {
+          "vi": "Bạn đè cảm xúc xuống vì sợ lộ ra, nên thấy hơi tê.",
+          "en": "You push feelings down for fear of showing them, leaving you a little numb."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Cho mình một khoảng yên tĩnh để nghe xem mình thật sự đang cảm thấy gì.",
+        "en": "Give yourself quiet time to hear what you actually feel."
+      },
+      "rev": {
+        "vi": "Gọi tên một cảm xúc đang né và viết ra thay vì đè xuống.",
+        "en": "Name one feeling you avoid and write it out rather than pushing it down."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c02",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 2,
+    "element": "water",
+    "name": {
+      "vi": "Hai Cốc",
+      "en": "Two of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "kết nối",
+          "hòa hợp",
+          "tôn trọng",
+          "hợp tác",
+          "hấp dẫn"
+        ],
+        "en": [
+          "connection",
+          "harmony",
+          "mutual respect",
+          "partnership",
+          "attraction"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lệch cân bằng",
+          "hiểu lầm",
+          "đổ vỡ giao tiếp",
+          "xa cách",
+          "thiếu tôn trọng"
+        ],
+        "en": [
+          "imbalance",
+          "misunderstanding",
+          "broken communication",
+          "distance",
+          "disrespect"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hai người trao nhau cốc, trên đầu là gậy hai rắn quấn cánh và đầu sư tử: sự kết nối qua lại, có sức hút và có độ mạnh.",
+        "en": "Two people exchange cups beneath a winged lion-head with entwined serpents: a mutual bond with attraction and strength."
+      },
+      "rev": {
+        "vi": "Hai người không còn đưa cốc ngang hàng: một bên nhiều hơn, hoặc giao tiếp đứt gãy.",
+        "en": "The cups no longer pass evenly: one gives more, or communication breaks."
+      }
+    },
+    "light": {
+      "vi": "Sự cho và nhận cân bằng; có thể là tình yêu, bạn bè hay đối tác.",
+      "en": "Balanced give and take; it can be love, friendship or partnership."
+    },
+    "shadow": {
+      "vi": "Cả hai hòa vào nhau đến mức mất ranh giới cá nhân, hoặc kỳ vọng mức gắn kết chưa có.",
+      "en": "Merging so far that personal boundaries blur, or expecting a bond not yet there."
+    },
+    "caution": {
+      "vi": "Lá nói về sự tương hỗ chứ không bảo đảm mối quan hệ lãng mạn hay lâu dài.",
+      "en": "About mutuality, not a guarantee of romance or longevity."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cùng hướng về nhau, tôn trọng và thu hút lẫn nhau.",
+          "en": "Turned toward each other, mutual respect and attraction."
+        },
+        "rev": {
+          "vi": "Mất cân bằng cho nhận, hiểu lầm hoặc xa cách.",
+          "en": "Unequal giving and taking, misunderstanding or distance."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Hợp tác hiệu quả, đối tác đáng tin.",
+          "en": "Effective collaboration, a trustworthy partner."
+        },
+        "rev": {
+          "vi": "Hợp tác lệch phần hoặc thiếu minh bạch.",
+          "en": "An uneven or opaque partnership."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Chia sẻ tài chính công bằng với người hợp tác; nói rõ phần của mỗi bên.",
+          "en": "Fair money sharing with a partner; spell out each side's part."
+        },
+        "rev": {
+          "vi": "Bất đồng về tiền bạc chung, chia phần không cân.",
+          "en": "Disagreement over shared money, unequal splits."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang tìm hoặc có một mối kết nối ngang hàng, cho và nhận đều nhau.",
+          "en": "You seek or have an even connection, giving and receiving alike."
+        },
+        "rev": {
+          "vi": "Bạn thấy mình cho nhiều hơn nhận, hoặc cả hai đang nói lệch nhau.",
+          "en": "You feel you give more than you get, or you two talk past each other."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói thẳng điều mình cần và lắng nghe người kia nói điều họ cần.",
+        "en": "Say what you need and listen to what the other needs."
+      },
+      "rev": {
+        "vi": "Xem phần cho và nhận của mình có lệch không, rồi nói ra.",
+        "en": "Check if your give and take is lopsided, then say so."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c03",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 3,
+    "element": "water",
+    "name": {
+      "vi": "Ba Cốc",
+      "en": "Three of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "bạn bè",
+          "ăn mừng",
+          "cộng đồng",
+          "vui vẻ",
+          "chia sẻ"
+        ],
+        "en": [
+          "friends",
+          "celebration",
+          "community",
+          "joy",
+          "sharing"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "ồn ào thái quá",
+          "chuyện phiếm",
+          "cô lập",
+          "ghen tị trong nhóm",
+          "buông thả"
+        ],
+        "en": [
+          "excess",
+          "gossip",
+          "isolation",
+          "group envy",
+          "overindulgence"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Ba người phụ nữ nâng cốc, giữa hoa trái mùa gặt: niềm vui chung trong nhóm bạn.",
+        "en": "Three women raise cups amid harvest fruit: shared joy within a group of friends."
+      },
+      "rev": {
+        "vi": "Cốc nâng lên nhưng tiếng vui lạc đi: tiệc tùng quá đà, tin đồn, hoặc bị gạt ra khỏi nhóm.",
+        "en": "Cups raised but the joy is off: partying too far, gossip, or being left out of the circle."
+      }
+    },
+    "light": {
+      "vi": "Có nhóm chung vui và hỗ trợ; thành quả được chia sẻ.",
+      "en": "A circle to celebrate and rely on; achievements are shared."
+    },
+    "shadow": {
+      "vi": "Vui quá tay, nói xấu sau lưng, hoặc chạy theo đám đông.",
+      "en": "Overdoing it, backbiting, or following the crowd."
+    },
+    "caution": {
+      "vi": "Niềm vui nhóm không thay cho đối thoại riêng khi có chuyện nghiêm trọng.",
+      "en": "Group joy does not replace private talks when something serious is wrong."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Tình cảm lan tỏa qua bạn bè; hoặc vui vẻ nhẹ nhàng, chưa nghiêm túc.",
+          "en": "Affection through friends; or light fun, not yet serious."
+        },
+        "rev": {
+          "vi": "Bên thứ ba, tin đồn chen vào, hoặc cô đơn giữa đám đông.",
+          "en": "A third party, rumours cutting in, or loneliness in a crowd."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Làm việc nhóm tốt, văn hóa tích cực.",
+          "en": "Good teamwork, positive culture."
+        },
+        "rev": {
+          "vi": "Bè phái, chuyện phiếm, mất tập trung vì giao tế.",
+          "en": "Cliques, gossip, distraction from socialising."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Thu nhập từ cộng đồng; chú ý chi tiêu cho tiệc tùng.",
+          "en": "Income from community; watch party spending."
+        },
+        "rev": {
+          "vi": "Chi cho vui quá mức.",
+          "en": "Overspending on fun."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cần bạn bè và thấy khỏe hơn khi ở trong nhóm hợp mình.",
+          "en": "You need friends and feel better in a group that suits you."
+        },
+        "rev": {
+          "vi": "Bạn thấy lạc giữa đám đông hoặc tiệc tùng nhiều mà vẫn trống.",
+          "en": "You feel lost in a crowd or hollow after plenty of parties."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Dành thời gian cho người mình thấy thật thoải mái.",
+        "en": "Spend time with people you feel at ease with."
+      },
+      "rev": {
+        "vi": "Chọn đúng người để ở cùng, bớt những cuộc gặp làm bạn trống rỗng.",
+        "en": "Choose whom to be with; cut gatherings that leave you hollow."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c04",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 4,
+    "element": "water",
+    "name": {
+      "vi": "Bốn Cốc",
+      "en": "Four of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "chán nản",
+          "cân nhắc",
+          "thờ ơ",
+          "bỏ lỡ",
+          "suy ngẫm"
+        ],
+        "en": [
+          "apathy",
+          "contemplation",
+          "boredom",
+          "missed offer",
+          "reflection"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "tỉnh ra",
+          "chấp nhận",
+          "động lực mới",
+          "thoát trì trệ",
+          "nhìn lại"
+        ],
+        "en": [
+          "awakening",
+          "acceptance",
+          "new motivation",
+          "shaking off stagnation",
+          "taking stock"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người ngồi dưới cây, khoanh tay trước ba cốc; một bàn tay từ mây đưa cốc thứ tư mà anh chưa để ý: mải nhìn cái đã có nên bỏ lỡ cái mới.",
+        "en": "A figure sits under a tree, arms crossed before three cups; a hand from a cloud offers a fourth he has not noticed: absorbed in what he has, he misses what is new."
+      },
+      "rev": {
+        "vi": "Người ấy nhìn lên, thấy chiếc cốc được đưa: sực tỉnh, hứng khởi trở lại, hoặc nhận ra mình bỏ lỡ.",
+        "en": "He looks up and sees the offered cup: waking up, interest returning, or realising what was missed."
+      }
+    },
+    "light": {
+      "vi": "Có thời gian suy ngẫm và đánh giá lại điều mình thật sự muốn.",
+      "en": "Time to reflect and reassess what you truly want."
+    },
+    "shadow": {
+      "vi": "Chán nản, nhìn mọi thứ qua lăng kính thờ ơ và bỏ lỡ cơ hội.",
+      "en": "Boredom, seeing things through apathy and missing chances."
+    },
+    "caution": {
+      "vi": "Lá không nói mọi lời đề nghị đều đáng nhận; hãy xem xét thật kỹ, không chỉ từ chối theo thói quen.",
+      "en": "It does not say every offer is worth taking; weigh it properly rather than refusing out of habit."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Thấy nhạt trong mối quan hệ hoặc không nhận ra sự quan tâm của người khác.",
+          "en": "Feeling flat in the relationship, or not noticing another's care."
+        },
+        "rev": {
+          "vi": "Cởi bỏ sự thờ ơ, quay lại mở lòng.",
+          "en": "Shaking off apathy, opening up again."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Mất động lực, thấy công việc nhàm; cơ hội đang bị bỏ ngỏ.",
+          "en": "Lost drive, work feels dull; an opportunity left on the table."
+        },
+        "rev": {
+          "vi": "Lấy lại hứng thú hoặc nhận ra đề nghị mới đáng xét.",
+          "en": "Interest returns, or a new offer deserves a look."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Không để ý đến cơ hội tài chính vì mải bất mãn.",
+          "en": "Missing a money opening while stuck in discontent."
+        },
+        "rev": {
+          "vi": "Tỉnh ra và rà lại các lựa chọn tài chính.",
+          "en": "Waking up and reviewing money options."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy nhạt, đang lùi vào trong để nghĩ về điều mình muốn.",
+          "en": "You feel flat and withdraw to think about what you want."
+        },
+        "rev": {
+          "vi": "Bạn vừa nhận ra điều mình bỏ qua và muốn quay lại tham gia.",
+          "en": "You just noticed what you were overlooking and want to rejoin."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nhìn xem điều gì đang được đưa ra mà bạn chưa chú ý.",
+        "en": "Look at what is being offered that you have not noticed."
+      },
+      "rev": {
+        "vi": "Hành động nhỏ để thoát cảm giác tê: đi ra ngoài, gặp một người.",
+        "en": "Take a small step out of the numbness: go outside, see someone."
+      }
+    },
+    "notes": {
+      "vi": "Ngược chia: Biddy là rút lui/ nội hướng; Labyrinthos là tỉnh ra/ chọn hạnh phúc; Waite là cái mới đến. Đã theo hướng tỉnh ra.",
+      "en": "Reversed splits: Biddy withdrawal; Labyrinthos awakening; Waite novelty arriving. Awakening followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c05",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 5,
+    "element": "water",
+    "name": {
+      "vi": "Năm Cốc",
+      "en": "Five of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "mất mát",
+          "hối tiếc",
+          "đau buồn",
+          "thất vọng",
+          "nhìn lại"
+        ],
+        "en": [
+          "loss",
+          "regret",
+          "grief",
+          "disappointment",
+          "looking back"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "chấp nhận",
+          "buông bỏ",
+          "phục hồi",
+          "tiến lên",
+          "tha thứ"
+        ],
+        "en": [
+          "acceptance",
+          "letting go",
+          "recovery",
+          "moving on",
+          "forgiveness"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người áo choàng đen cúi nhìn ba cốc đổ, sau lưng còn hai cốc đứng và cây cầu về nhà: buồn vì cái mất, chưa nhìn cái còn.",
+        "en": "A cloaked figure gazes at three spilled cups, two still stand behind him and a bridge leads home: grieving what is lost, not yet seeing what remains."
+      },
+      "rev": {
+        "vi": "Người ấy quay lại thấy hai cốc: bắt đầu chấp nhận, buông và đi tiếp.",
+        "en": "He turns and sees the two cups: beginning to accept, release and move on."
+      }
+    },
+    "light": {
+      "vi": "Cho phép mình buồn một cách thật; khi nhìn lại, vẫn còn điều giữ được.",
+      "en": "Letting yourself grieve honestly; looking again, something remains."
+    },
+    "shadow": {
+      "vi": "Dằn vặt, tự trách, bám vào cái đã mất đến mức bỏ qua cái còn.",
+      "en": "Rumination, self-blame, clinging to loss while overlooking what is left."
+    },
+    "caution": {
+      "vi": "Lá không bảo nỗi buồn là sai hay phải vượt qua ngay; đau là thật, nhưng dừng mãi ở đó cũng có cái giá.",
+      "en": "It does not say grief is wrong or must end now; the pain is real, but staying there has a cost."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Buồn vì tan vỡ hoặc thất vọng; còn mối nối nào có thể giữ.",
+          "en": "Grief over a break or disappointment; see what connection remains."
+        },
+        "rev": {
+          "vi": "Dần chữa lành, tha thứ hoặc buông người cũ.",
+          "en": "Healing, forgiving or letting go of the past."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Thất bại hoặc mất cơ hội, nhưng còn nền tảng để làm lại.",
+          "en": "A failure or lost chance, with ground left to rebuild."
+        },
+        "rev": {
+          "vi": "Học từ mất mát, nhìn lại hướng đi mới.",
+          "en": "Learning from loss, looking for a new direction."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tổn thất tiền bạc gây hối tiếc; xem còn gì có thể cứu.",
+          "en": "A money loss causes regret; see what can be salvaged."
+        },
+        "rev": {
+          "vi": "Chấp nhận khoản đã mất, lập kế hoạch lại.",
+          "en": "Accept the loss and replan."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang buồn về điều đã mất và nhìn mãi vào chỗ đổ.",
+          "en": "You grieve a loss and keep staring at what spilled."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu nhìn lại phần còn lại và chấp nhận dần.",
+          "en": "You start looking at what remains and slowly accept."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Cho mình thời gian buồn, nhưng đặt hạn và liệt kê điều vẫn còn.",
+        "en": "Allow time to grieve, set a limit and list what still remains."
+      },
+      "rev": {
+        "vi": "Nhận ra việc mình đang bám lấy quá khứ, rồi chọn một bước ra khỏi nó.",
+        "en": "Notice where you cling to the past, then pick a step out of it."
+      }
+    },
+    "notes": {
+      "vi": "Waite: mất mát nhưng còn lại hai cốc; ngược của Waite là tin tức/ quay về. Hiện đại: chấp nhận, buông bỏ.",
+      "en": "Waite: loss with two cups left; his reversal is news/ return. Modern: acceptance, letting go."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c06",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 6,
+    "element": "water",
+    "name": {
+      "vi": "Sáu Cốc",
+      "en": "Six of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "hoài niệm",
+          "ký ức",
+          "tuổi thơ",
+          "ngây thơ",
+          "tử tế"
+        ],
+        "en": [
+          "nostalgia",
+          "memory",
+          "childhood",
+          "innocence",
+          "kindness"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "mắc kẹt quá khứ",
+          "lý tưởng hóa",
+          "trưởng thành",
+          "buông ký ức"
+        ],
+        "en": [
+          "stuck in the past",
+          "idealising",
+          "growing up",
+          "releasing memory"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Một đứa trẻ trao cốc đầy hoa cho đứa khác trong sân nhà cũ: ký ức ấm áp, sự tử tế giản dị.",
+        "en": "One child hands another a cup of flowers in an old courtyard: warm memory and simple kindness."
+      },
+      "rev": {
+        "vi": "Cửa sân đã khép: bạn bám vào quá khứ, hoặc bước ra để lớn lên.",
+        "en": "The courtyard gate closes: clinging to the past, or stepping out to grow."
+      }
+    },
+    "light": {
+      "vi": "Gặp lại người quen cũ, ký ức nuôi dưỡng, lòng tốt chân thật.",
+      "en": "Reunion with someone from the past, nourishing memory, sincere kindness."
+    },
+    "shadow": {
+      "vi": "Quá khứ được tô hồng; trốn trong hoài niệm để tránh hiện tại.",
+      "en": "The past tinted rosy; hiding in nostalgia from the present."
+    },
+    "caution": {
+      "vi": "Hoài niệm đẹp nhưng không đáng tin hoàn toàn; hãy so với thực tế khi đó và bây giờ.",
+      "en": "Nostalgia is warm but unreliable; compare it with how things really were and are."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Người cũ quay lại hoặc tình cảm quen thuộc; xem đó là hoài niệm hay thật sự mới.",
+          "en": "An old flame returns or a familiar bond; ask if it is nostalgia or truly new."
+        },
+        "rev": {
+          "vi": "Không thể buông người cũ, hoặc đặt kỳ vọng từ hình dung quá khứ.",
+          "en": "Cannot release a former partner, or expectations drawn from the past."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Công việc cũ, đồng nghiệp cũ, hoặc nghề liên quan trẻ em.",
+          "en": "An old job or colleague, or work around children."
+        },
+        "rev": {
+          "vi": "Bám vào cách làm cũ trong khi thị trường đã đổi.",
+          "en": "Clinging to old methods when the field has moved."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tài sản gia đình hoặc món quà quen thuộc; giá trị tình cảm khác với giá trị thực.",
+          "en": "Family assets or familiar gifts; sentimental value differs from real value."
+        },
+        "rev": {
+          "vi": "Giữ đồ cũ quá mức hoặc quyết định tiền theo hoài niệm.",
+          "en": "Hoarding or deciding money by nostalgia."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn nhớ một thời hoặc một người cũ và thấy ấm lên.",
+          "en": "You miss a time or someone from the past and feel warmed."
+        },
+        "rev": {
+          "vi": "Bạn so mọi thứ với ngày xưa và thấy hiện tại không bằng.",
+          "en": "You compare everything with the old days and find the present lacking."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Liên hệ lại một người cũ tử tế, nhưng đừng sống lại quá khứ.",
+        "en": "Reconnect with a kind old contact, but do not relive the past."
+      },
+      "rev": {
+        "vi": "Nhận lấy bài học từ quá khứ rồi đặt chân vào hiện tại.",
+        "en": "Take the lesson from the past and plant your feet in the present."
+      }
+    },
+    "notes": {
+      "vi": "Waite cũng ghi cách đọc theo hướng tương lai, quan hệ mới; hiện đại đồng thuận nhất là hoài niệm, ký ức.",
+      "en": "Waite also gives a forward reading, new relations; modern consensus is nostalgia and memory."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c07",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 7,
+    "element": "water",
+    "name": {
+      "vi": "Bảy Cốc",
+      "en": "Seven of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "lựa chọn",
+          "mơ mộng",
+          "ảo tưởng",
+          "tưởng tượng",
+          "nhiều khả năng"
+        ],
+        "en": [
+          "options",
+          "daydreaming",
+          "illusion",
+          "imagination",
+          "many possibilities"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "làm rõ",
+          "quyết định",
+          "bừng tỉnh",
+          "bớt phân tán",
+          "chọn một"
+        ],
+        "en": [
+          "clarity",
+          "deciding",
+          "waking up",
+          "less scattered",
+          "choosing one"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Một bóng người trước bảy cốc nổi trong mây: lâu đài, châu báu, rắn, rồng, vòng nguyệt quế, bóng phủ khăn: nhiều hấp dẫn, nhưng không cái nào chắc là thật.",
+        "en": "A silhouette faces seven cups in clouds: castle, jewels, snake, dragon, wreath, veiled figure: many lures, none certainly real."
+      },
+      "rev": {
+        "vi": "Mây tan: bạn thấy rõ lựa chọn nào thật sự khả thi và chọn.",
+        "en": "The clouds clear: you see which option is truly feasible and choose."
+      }
+    },
+    "light": {
+      "vi": "Trí tưởng tượng phong phú, nhiều khả năng mở ra.",
+      "en": "Rich imagination and many possibilities open."
+    },
+    "shadow": {
+      "vi": "Ảo tưởng, trì hoãn, chạy theo cái hấp dẫn nhất mà thiếu thực tế.",
+      "en": "Illusion, procrastination, chasing the most glittering with little reality."
+    },
+    "caution": {
+      "vi": "Mỗi cốc có cả cám dỗ và cái giá; cần tách mong muốn khỏi điều khả thi.",
+      "en": "Each cup holds temptation and price; separate desire from feasibility."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Nhiều lựa chọn hoặc hình dung, kỳ vọng người kia đẹp hơn thực tế.",
+          "en": "Many options, or picturing the other as better than reality."
+        },
+        "rev": {
+          "vi": "Nhìn rõ thực tế mối quan hệ, bớt ảo tưởng.",
+          "en": "Seeing the relationship plainly, less illusion."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Nhiều hướng nghề hoặc dự án; cần lọc theo mục tiêu.",
+          "en": "Many career paths or projects; filter by goal."
+        },
+        "rev": {
+          "vi": "Chọn một hướng và cam kết; thôi dàn trải.",
+          "en": "Choose one path and commit; stop scattering."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Nhiều cách kiếm tiền hấp dẫn nhưng chưa kiểm chứng; coi chừng hứa hẹn quá đẹp.",
+          "en": "Many tempting money routes, unverified; beware promises too good."
+        },
+        "rev": {
+          "vi": "Nhìn thẳng số liệu; bỏ các lựa chọn không có cơ sở.",
+          "en": "Face the numbers; drop options with no basis."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn có nhiều điều muốn và thích mơ hơn là chọn.",
+          "en": "You want many things and prefer dreaming to choosing."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu thấy cái nào có thể làm thật và cái nào chỉ là mơ.",
+          "en": "You begin to see which is doable and which is only a dream."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Viết ra từng lựa chọn kèm chi phí thật và bước đầu tiên để thử.",
+        "en": "List each option with its real cost and first test step."
+      },
+      "rev": {
+        "vi": "Loại các lựa chọn không có kế hoạch hành động rồi quyết định.",
+        "en": "Cut options with no action plan, then decide."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c08",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 8,
+    "element": "water",
+    "name": {
+      "vi": "Tám Cốc",
+      "en": "Eight of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "rời đi",
+          "buông bỏ",
+          "tìm ý nghĩa",
+          "thất vọng",
+          "hành trình"
+        ],
+        "en": [
+          "walking away",
+          "release",
+          "search for meaning",
+          "disillusion",
+          "journey"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "do dự",
+          "ở lại",
+          "sợ thay đổi",
+          "bỏ trốn",
+          "quay lại"
+        ],
+        "en": [
+          "hesitation",
+          "staying",
+          "fear of change",
+          "escape",
+          "returning"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người cầm gậy quay lưng bỏ tám cốc xếp ngay ngắn, đi lên núi dưới trăng: có thứ trông đủ đầy nhưng không còn thỏa lòng.",
+        "en": "A figure with a staff turns from eight neatly stacked cups and climbs a hill under the moon: something looks full but no longer satisfies."
+      },
+      "rev": {
+        "vi": "Người ấy chần chừ trước hành trình: ở lại vì sợ, hoặc rời đi mà không biết đến đâu.",
+        "en": "He hesitates at the journey: stays out of fear, or leaves without knowing where."
+      }
+    },
+    "light": {
+      "vi": "Dám rời bỏ điều không còn hợp để tìm ý nghĩa sâu hơn.",
+      "en": "The courage to leave what no longer fits for deeper meaning."
+    },
+    "shadow": {
+      "vi": "Bỏ đi để né vấn đề thay vì giải quyết; hoặc bỏ cái tốt vì không biết thế nào là đủ.",
+      "en": "Leaving to dodge problems rather than solve them, or dropping something good for lack of knowing what is enough."
+    },
+    "caution": {
+      "vi": "Lá không bảo bạn phải đi; cần xét mình bỏ vì lý do rõ ràng hay vì chạy trốn.",
+      "en": "It does not say you must leave; check whether you leave for clear reasons or to escape."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Rời mối quan hệ không còn thỏa lòng dù trông ổn bề ngoài.",
+          "en": "Leaving a relationship that no longer satisfies despite looking fine."
+        },
+        "rev": {
+          "vi": "Ở lại vì sợ cô đơn, hoặc nhiều lần đi rồi quay lại.",
+          "en": "Staying from fear of loneliness, or repeated leaving and returning."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Muốn đổi nghề, rời môi trường không còn ý nghĩa.",
+          "en": "Wanting a career change, leaving a meaningless environment."
+        },
+        "rev": {
+          "vi": "Chần chừ mãi, ở lại việc làm kiệt sức.",
+          "en": "Dithering, staying in a draining job."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Từ bỏ khoản đầu tư tình cảm hoặc nguồn thu mà không còn thấy giá trị; cân nhắc tài chính kỹ trước khi rời.",
+          "en": "Giving up an emotional or income investment that has lost value; weigh finances before leaving."
+        },
+        "rev": {
+          "vi": "Bám vào nguồn thu hay nghề cũ vì sợ không có đường lui.",
+          "en": "Clinging to old income or work from fear of no fallback."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy cái đang có không còn đủ và muốn đi tìm điều khác.",
+          "en": "You feel what you have is no longer enough and want to seek more."
+        },
+        "rev": {
+          "vi": "Bạn muốn đi mà sợ, nên cứ ở lại rồi bứt rứt.",
+          "en": "You want to leave but fear it, so you stay and fret."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Xác định điều mình thiếu, rồi rời đi có kế hoạch, không bốc đồng.",
+        "en": "Pin down what is missing, then leave with a plan, not on impulse."
+      },
+      "rev": {
+        "vi": "Hỏi bản thân: ở lại để làm gì, hay đi để tránh điều gì.",
+        "en": "Ask yourself: what am I staying for, what am I leaving to avoid."
+      }
+    },
+    "notes": {
+      "vi": "Waite: sự suy giảm của một việc, ngược là niềm vui lớn; hiện đại: rời đi/ tìm ý nghĩa. Đã theo hiện đại.",
+      "en": "Waite: decline of a matter, reversed great joy; modern: walking away and seeking meaning. Modern followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c09",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 9,
+    "element": "water",
+    "name": {
+      "vi": "Chín Cốc",
+      "en": "Nine of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "mãn nguyện",
+          "ước nguyện thành",
+          "thoải mái",
+          "hưởng thụ",
+          "hài lòng"
+        ],
+        "en": [
+          "contentment",
+          "wish fulfilled",
+          "comfort",
+          "enjoyment",
+          "satisfaction"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "tự mãn",
+          "trống rỗng",
+          "hời hợt",
+          "tham lam",
+          "thoả mãn bề ngoài"
+        ],
+        "en": [
+          "smugness",
+          "emptiness",
+          "superficiality",
+          "greed",
+          "surface satisfaction"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người đàn ông béo tốt khoanh tay ngồi trước vòng cung chín cốc: hài lòng với thành quả, nhưng hơi khép kín.",
+        "en": "A comfortable man sits arms crossed before an arc of nine cups: pleased with his results, slightly closed off."
+      },
+      "rev": {
+        "vi": "Cốc vẫn đầy nhưng lòng trống: có đủ vật chất mà không thấy vui, hoặc hưởng quá đà.",
+        "en": "The cups are full but the heart is empty: enough possessions yet no joy, or over-indulgence."
+      }
+    },
+    "light": {
+      "vi": "Một ước nguyện được đáp, sự thỏa mãn đáng được tận hưởng.",
+      "en": "A wish answered, satisfaction worth enjoying."
+    },
+    "shadow": {
+      "vi": "Tự mãn, chỉ vui bề ngoài, hay hưởng một mình.",
+      "en": "Smugness, surface-only joy, enjoying alone."
+    },
+    "caution": {
+      "vi": "Hài lòng có thể dừng việc phát triển; lá cũng không nói rằng mọi điều ước đều thành.",
+      "en": "Contentment can halt growth; and the card does not say every wish is granted."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Tình cảm đủ đầy, hài lòng với mối quan hệ.",
+          "en": "A fulfilling relationship you are satisfied with."
+        },
+        "rev": {
+          "vi": "Có mọi thứ nhưng vẫn thiếu gắn kết thật.",
+          "en": "Having everything yet lacking real closeness."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Hài lòng với thành quả; công việc đúng kỳ vọng.",
+          "en": "Satisfied with results; work meets expectations."
+        },
+        "rev": {
+          "vi": "Thành công bề ngoài nhưng thiếu ý nghĩa, hoặc tự mãn làm chậm bước.",
+          "en": "Success on the surface but without meaning, or complacency slows you."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Đủ đầy tài chính ở mức thoải mái; vẫn cần tránh phung phí.",
+          "en": "Comfortable finances; still avoid extravagance."
+        },
+        "rev": {
+          "vi": "Chi tiêu để tìm niềm vui không bền.",
+          "en": "Spending for fleeting happiness."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn hài lòng với điều đã làm được và cho phép mình tận hưởng.",
+          "en": "You are pleased with what you have done and let yourself enjoy it."
+        },
+        "rev": {
+          "vi": "Bạn có đủ nhưng vẫn thấy thiếu một thứ khó gọi tên.",
+          "en": "You have enough yet feel a lack that is hard to name."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Tận hưởng thật sự, rồi đặt câu hỏi điều gì tiếp theo đáng làm.",
+        "en": "Enjoy it fully, then ask what is worth doing next."
+      },
+      "rev": {
+        "vi": "Hỏi xem niềm vui ấy đến từ đâu và có chia sẻ được không.",
+        "en": "Ask where the pleasure comes from and whether it can be shared."
+      }
+    },
+    "notes": {
+      "vi": "Nhiều nguồn gọi là lá 'điều ước'; Waite nhấn khía cạnh vật chất, Learn Tarot nhắc một chút tự mãn. Giữ cả hai mặt.",
+      "en": "Many sources call it the 'wish card'; Waite stresses the material side, Learn Tarot mentions a little smugness. Both kept."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c10",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 10,
+    "element": "water",
+    "name": {
+      "vi": "Mười Cốc",
+      "en": "Ten of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "gia đình",
+          "hòa thuận",
+          "viên mãn",
+          "tình thương",
+          "mái ấm"
+        ],
+        "en": [
+          "family",
+          "harmony",
+          "fulfilment",
+          "love",
+          "home"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "rạn nứt gia đình",
+          "mất hòa thuận",
+          "hình ảnh giả",
+          "kỳ vọng không khớp"
+        ],
+        "en": [
+          "family strain",
+          "lost harmony",
+          "false image",
+          "mismatched hopes"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Cặp đôi giang tay dưới cầu vồng mười cốc, hai đứa trẻ nhảy múa trước ngôi nhà: hạnh phúc gắn với tổ ấm và sự yên ổn lâu dài.",
+        "en": "A couple spread their arms under a rainbow of ten cups, two children dance before a house: happiness tied to a home and steadiness."
+      },
+      "rev": {
+        "vi": "Cầu vồng mờ: gia đình bất hòa, hình ảnh đẹp che nhiều rạn nứt, hoặc điều mong muốn chưa khớp thực tế.",
+        "en": "The rainbow dims: family discord, a pretty image hiding cracks, or hopes that do not match reality."
+      }
+    },
+    "light": {
+      "vi": "Gắn kết thật, an toàn tình cảm, sống hòa hợp với giá trị của mình.",
+      "en": "Real bonds, emotional safety, living in line with your values."
+    },
+    "shadow": {
+      "vi": "Tô hồng bức tranh gia đình, áp lực phải hạnh phúc theo khuôn mẫu.",
+      "en": "Painting family life rosy, pressure to be happy in a set mould."
+    },
+    "caution": {
+      "vi": "Hạnh phúc nhìn thấy trong tranh có thể là lý tưởng, không phải thực tế của mọi người; mọi nhà đều có việc phải làm.",
+      "en": "The happiness pictured is an ideal, not everyone's reality; every home takes work."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ ổn định, cam kết, có thể hướng tới gia đình.",
+          "en": "A stable, committed relationship, possibly heading toward family."
+        },
+        "rev": {
+          "vi": "Không hòa thuận, giá trị khác nhau về gia đình hoặc cuộc sống chung.",
+          "en": "Disharmony, differing values on family or shared life."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Môi trường làm việc tốt, nhóm thân thiện, có ý nghĩa.",
+          "en": "A good, friendly workplace with meaning."
+        },
+        "rev": {
+          "vi": "Công việc gây xung đột nhà hoặc thiếu cân bằng.",
+          "en": "Work that strains home or lacks balance."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tài chính hộ gia đình ổn; ưu tiên điều gắn kết hơn là khoe.",
+          "en": "Steady household finances; prefer what holds you together over show."
+        },
+        "rev": {
+          "vi": "Mâu thuẫn tiền bạc trong gia đình.",
+          "en": "Money conflicts inside the family."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy thuộc về một nơi hoặc nhóm người và biết ơn điều đó.",
+          "en": "You feel you belong to a place or group and are thankful."
+        },
+        "rev": {
+          "vi": "Bạn thấy xa với chính nơi lẽ ra là chỗ dựa của mình.",
+          "en": "You feel distant from the very place that should be your anchor."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Dành thời gian thật sự cho người thân, không chỉ lúc có dịp.",
+        "en": "Give family real time, not only on occasions."
+      },
+      "rev": {
+        "vi": "Nói chuyện thẳng với gia đình thay vì giữ vẻ hòa thuận.",
+        "en": "Speak plainly with family rather than keep up appearances."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Waite là bất mãn/ bạo lực ở một số bản; hiện đại: rạn nứt gia đình, giá trị lệch nhau. Đã theo hiện đại.",
+      "en": "Reversed: Waite gives indignation/violence in some editions; modern gives family strain and mismatched values. Modern followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c11",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 11,
+    "element": "water",
+    "name": {
+      "vi": "Thị Đồng Cốc",
+      "en": "Page of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "trực giác",
+          "tò mò cảm xúc",
+          "sáng tạo",
+          "thông điệp dịu dàng",
+          "mơ mộng"
+        ],
+        "en": [
+          "intuition",
+          "emotional curiosity",
+          "creativity",
+          "gentle message",
+          "daydreaming"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "nhạy cảm quá mức",
+          "hờn dỗi",
+          "chưa chín",
+          "trốn tránh",
+          "ảo tưởng"
+        ],
+        "en": [
+          "over-sensitive",
+          "moody",
+          "immature",
+          "escapism",
+          "illusions"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người trẻ nhìn chú cá nhô lên khỏi cốc, biển phía sau: sự bất ngờ nhẹ nhàng từ trực giác hay cảm xúc.",
+        "en": "A young person watches a fish pop out of a cup, sea behind: a gentle surprise from intuition or feeling."
+      },
+      "rev": {
+        "vi": "Chú cá bị phớt lờ: nhạy cảm thành dễ tổn thương, mơ mộng thành né thực tế.",
+        "en": "The fish goes unnoticed: sensitivity turns fragile, daydreaming turns into dodging reality."
+      }
+    },
+    "light": {
+      "vi": "Sáng tạo, dịu dàng, mở lòng với điều nhỏ bé bất ngờ.",
+      "en": "Creative, tender, open to small surprises."
+    },
+    "shadow": {
+      "vi": "Dễ giận dỗi, cảm xúc non, thích ảo hơn thực.",
+      "en": "Prone to sulking, raw feelings, prefers fantasy to reality."
+    },
+    "caution": {
+      "vi": "Là tiềm năng cảm xúc chưa trưởng thành; đừng đòi sự chín chắn từ lá này.",
+      "en": "Emotional potential not yet grown up; do not expect maturity from it."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một lời tỏ tình hay thông điệp dễ thương, hoặc tình cảm ngây thơ.",
+          "en": "A sweet confession or message, or innocent affection."
+        },
+        "rev": {
+          "vi": "Ngây thơ, mơ mộng, hoặc bị tổn thương dễ dàng.",
+          "en": "Naive, dreamy, or easily hurt."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Ý tưởng sáng tạo, vai trò mới thiên về nghệ thuật hay chăm sóc.",
+          "en": "Creative idea, a new role in arts or care."
+        },
+        "rev": {
+          "vi": "Thiếu thực tế, hay mơ nhưng ít làm.",
+          "en": "Impractical, all dreaming, little doing."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Cơ hội nhỏ từ sở thích; chưa nên đặt cược lớn.",
+          "en": "A small opening from a hobby; not yet a big bet."
+        },
+        "rev": {
+          "vi": "Chi vì cảm xúc, chưa tính toán.",
+          "en": "Spending by feeling, without counting."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy muốn viết, vẽ hay làm gì đó từ cảm hứng nhẹ nhàng.",
+          "en": "You feel like writing, drawing or making something from a gentle inspiration."
+        },
+        "rev": {
+          "vi": "Bạn mơ nhiều, dễ giận dỗi khi thực tế không như tưởng tượng.",
+          "en": "You dream a lot and sulk when reality is not as imagined."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Lắng nghe trực giác và ghi chép hoặc làm gì đó sáng tạo.",
+        "en": "Listen to your intuition and write or make something."
+      },
+      "rev": {
+        "vi": "Phân biệt cảm xúc với thực tế trước khi hành động.",
+        "en": "Separate feeling from fact before acting."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người trẻ hoặc trẻ lòng, nhạy cảm, hay mơ, nghệ sĩ; có thể là người mang tin dịu dàng.",
+        "en": "A young or young-at-heart, sensitive, dreamy, artistic person; may bring a gentle message."
+      },
+      "asAspect": {
+        "vi": "Phần tưởng tượng và cảm xúc nhẹ nhàng trong bạn; nhắc đón nhận thay vì phán xét.",
+        "en": "The tender imaginative part of you; a reminder to receive rather than judge."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c12",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 12,
+    "element": "water",
+    "name": {
+      "vi": "Hiệp Sĩ Cốc",
+      "en": "Knight of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "lãng mạn",
+          "lời đề nghị",
+          "theo trái tim",
+          "lý tưởng",
+          "duyên dáng"
+        ],
+        "en": [
+          "romance",
+          "an offer",
+          "following the heart",
+          "idealism",
+          "charm"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "thất thường",
+          "hứa suông",
+          "ảo tưởng",
+          "thiếu cam kết",
+          "trốn tránh"
+        ],
+        "en": [
+          "moodiness",
+          "empty promises",
+          "illusion",
+          "no commitment",
+          "evasion"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hiệp sĩ cưỡi ngựa trắng đi chậm, tay nâng cốc, mũ có cánh: tiếp cận bằng sự lãng mạn và lời đề nghị nhẹ nhàng.",
+        "en": "A knight on a white horse rides slowly holding a cup, winged helm: approaching with romance and a gentle offer."
+      },
+      "rev": {
+        "vi": "Ngựa vẫn bước chậm mà người mải mơ: lời đẹp thiếu việc làm, hoặc cảm xúc thất thường.",
+        "en": "The horse still plods while the rider dreams: pretty words without action, or shifting moods."
+      }
+    },
+    "light": {
+      "vi": "Theo trái tim, lãng mạn, đề nghị hoặc tin tốt đến nhẹ nhàng.",
+      "en": "Follows the heart; romance, an offer or good news arrives gently."
+    },
+    "shadow": {
+      "vi": "Hay lý tưởng hóa, hứa nhiều làm ít, thay đổi tâm trạng.",
+      "en": "Idealises, promises more than he delivers, shifts moods."
+    },
+    "caution": {
+      "vi": "Lời hay chưa bảo đảm hành động; hãy nhìn việc làm nhất quán.",
+      "en": "Fine words do not guarantee action; watch consistent behaviour."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Lãng mạn, lời tỏ tình, quan tâm thật tâm.",
+          "en": "Romance, a confession, sincere attention."
+        },
+        "rev": {
+          "vi": "Hứa suông, lúc nóng lúc lạnh, ngại cam kết.",
+          "en": "Empty promises, hot and cold, shy of commitment."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Đề nghị hoặc cơ hội mang tính sáng tạo; công việc theo đam mê.",
+          "en": "A creative offer or opportunity; passion-led work."
+        },
+        "rev": {
+          "vi": "Thiếu thực tế, thiếu tập trung, mơ hơn làm.",
+          "en": "Impractical, unfocused, more dream than action."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Một đề nghị tiền bạc đẹp mắt nên kiểm chứng kỹ.",
+          "en": "A glossy money offer should be verified."
+        },
+        "rev": {
+          "vi": "Quyết định tiền theo cảm xúc nhất thời.",
+          "en": "Money decisions on passing feelings."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang làm theo cảm xúc và muốn bày tỏ nó đẹp đẽ.",
+          "en": "You follow your feelings and want to express them beautifully."
+        },
+        "rev": {
+          "vi": "Bạn tự tô đẹp điều mình muốn, rồi thất vọng khi thực tế khác.",
+          "en": "You prettify what you want, then are disappointed when reality differs."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đón nhận lời đề nghị nhưng đối chiếu với việc làm thực tế.",
+        "en": "Welcome the offer but check it against real action."
+      },
+      "rev": {
+        "vi": "Hỏi xem cảm xúc hiện tại có bền và có đi kèm hành động.",
+        "en": "Ask if the feeling lasts and comes with action."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người lãng mạn, tế nhị, nhạy cảm, ưa nghệ thuật; có thể mơ mộng, thiếu cam kết.",
+        "en": "A romantic, tactful, sensitive, arts-loving person; may be dreamy and uncommitted."
+      },
+      "asAspect": {
+        "vi": "Cách hành xử theo trái tim, nhẹ nhàng, nhưng dễ trượt vào ảo tưởng.",
+        "en": "Acting from the heart, gently, yet prone to slipping into illusion."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "c13",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 13,
+    "element": "water",
+    "name": {
+      "vi": "Hoàng Hậu Cốc",
+      "en": "Queen of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "đồng cảm",
+          "trực giác",
+          "chăm sóc",
+          "cảm xúc sâu",
+          "bình tĩnh"
+        ],
+        "en": [
+          "empathy",
+          "intuition",
+          "nurturing",
+          "emotional depth",
+          "calm"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "quá nhạy cảm",
+          "lệ thuộc cảm xúc",
+          "tự hy sinh vì người khác",
+          "mất ranh giới",
+          "thao túng"
+        ],
+        "en": [
+          "over-sensitivity",
+          "emotional dependence",
+          "martyrdom",
+          "lost boundaries",
+          "manipulation"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hoàng hậu ngồi ngai ven biển, ngắm chiếc cốc có nắp, trang trí tinh xảo: lắng nghe và giữ cảm xúc sâu.",
+        "en": "A queen on a shoreline throne gazes at a lidded, ornate cup: listening and holding deep feeling."
+      },
+      "rev": {
+        "vi": "Biển lên: cảm xúc ngập lấn, hy sinh quá mức hoặc dùng cảm xúc để níu người khác.",
+        "en": "The tide rises: feelings flood, over-sacrifice, or using emotion to hold on to others."
+      }
+    },
+    "light": {
+      "vi": "Đồng cảm thật, trực giác tốt và biết nâng đỡ người khác.",
+      "en": "Real empathy, good intuition, able to support others."
+    },
+    "shadow": {
+      "vi": "Gánh cảm xúc của người khác, khó nói không, dễ kiệt.",
+      "en": "Carries others' feelings, finds it hard to say no, burns out."
+    },
+    "caution": {
+      "vi": "Đồng cảm khác với đồng ý; hiểu cảm xúc không đồng nghĩa với phải nhận mọi gánh.",
+      "en": "Empathy is not agreement; understanding feelings does not mean carrying every burden."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Quan tâm sâu sắc, dịu dàng, lắng nghe.",
+          "en": "Deep care, tenderness, listening."
+        },
+        "rev": {
+          "vi": "Lệ thuộc, quan tâm quá mức hoặc dùng cảm xúc gây áp lực.",
+          "en": "Dependence, over-care, or emotional pressure."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Hợp việc chăm sóc, tư vấn, nghệ thuật; làm việc bằng trực giác.",
+          "en": "Suits care, counselling, arts; works by intuition."
+        },
+        "rev": {
+          "vi": "Cảm xúc ảnh hưởng quyết định công việc.",
+          "en": "Feelings colour work decisions."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Chi tiêu để chăm sóc người thân; cần giữ ranh giới.",
+          "en": "Spending to care for loved ones; keep boundaries."
+        },
+        "rev": {
+          "vi": "Chi vì cảm xúc hoặc vì cảm giác tội lỗi.",
+          "en": "Spending from feeling or guilt."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn hiểu cảm xúc của người khác và hay là người họ tìm đến.",
+          "en": "You read others' feelings and are often the one they come to."
+        },
+        "rev": {
+          "vi": "Bạn gánh nỗi buồn của người khác đến mức quên mình cần gì.",
+          "en": "You carry others' sadness until you forget what you need."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Chăm sóc người khác nhưng giữ thời gian cho bản thân.",
+        "en": "Care for others and keep time for yourself."
+      },
+      "rev": {
+        "vi": "Đặt ranh giới rõ với người hay dựa vào bạn.",
+        "en": "Set clear limits with those who lean on you."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người thấu cảm, kín đáo, nghệ thuật, hay chăm sóc; có thể nhạy cảm, hay gánh việc của người khác.",
+        "en": "An empathic, private, artistic, caring person; may be sensitive and prone to carry others' burdens."
+      },
+      "asAspect": {
+        "vi": "Khả năng lắng nghe và giữ cảm xúc cho mình và người khác; cẩn thận với chìm trong cảm xúc.",
+        "en": "The capacity to hold feeling for self and others; beware of drowning in it."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Waite ghi các nguồn không đồng ý (từ tốt đến không đáng tin); hiện đại nghiêng về nhạy cảm quá, lệ thuộc.",
+      "en": "Reversed: Waite notes sources disagree (good to untrustworthy); modern leans to over-sensitivity and dependence."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "c14",
+    "arcana": "minor",
+    "suit": "cups",
+    "number": 14,
+    "element": "water",
+    "name": {
+      "vi": "Quốc Vương Cốc",
+      "en": "King of Cups"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "điềm tĩnh",
+          "cân bằng cảm xúc",
+          "bao dung",
+          "ngoại giao",
+          "khôn ngoan"
+        ],
+        "en": [
+          "calm",
+          "emotional balance",
+          "generosity",
+          "diplomacy",
+          "wisdom"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lạnh nhạt",
+          "thao túng",
+          "kìm nén",
+          "thất thường",
+          "nuốt cảm xúc"
+        ],
+        "en": [
+          "coldness",
+          "manipulation",
+          "suppression",
+          "moodiness",
+          "bottled feeling"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Nhà vua ngồi ngai giữa sóng, cá nhảy và tàu đi xa, tay cầm cốc và quyền trượng: giữ bình tĩnh khi nước động quanh mình.",
+        "en": "A king sits a throne amid waves, a fish leaps and a ship passes, cup and sceptre in hand: steady while water churns around him."
+      },
+      "rev": {
+        "vi": "Mặt nước phẳng che sóng ngầm: kìm nén cảm xúc, lạnh nhạt, hoặc dùng sự điềm tĩnh để thao túng.",
+        "en": "Calm water hides undercurrents: suppression, coldness, or using composure to manipulate."
+      }
+    },
+    "light": {
+      "vi": "Điều tiết cảm xúc, khéo xử, khôn ngoan, đáng tin.",
+      "en": "Regulated feeling, tactful, wise, dependable."
+    },
+    "shadow": {
+      "vi": "Giấu cảm xúc, kiểm soát bằng sự điềm tĩnh, hoặc nổ ra khi dồn nén.",
+      "en": "Hides feelings, controls via composure, or erupts under pressure."
+    },
+    "caution": {
+      "vi": "Điềm tĩnh không phải là không cảm xúc; hãy phân biệt giữa bình tĩnh thật và nén lại.",
+      "en": "Calm is not absence of feeling; tell genuine composure from suppression."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Che chở, chín chắn, thể hiện tình cảm có chừng mực.",
+          "en": "Protective, mature, measured affection."
+        },
+        "rev": {
+          "vi": "Khó mở lòng, lạnh hoặc kiểm soát kín đáo.",
+          "en": "Hard to open up, cold or quietly controlling."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Lãnh đạo bằng sự thấu hiểu, ngoại giao tốt.",
+          "en": "Leads with understanding, skilled diplomacy."
+        },
+        "rev": {
+          "vi": "Chính trị ngầm, lời khuyên thiên lệch hoặc cảm xúc chi phối quyết định.",
+          "en": "Quiet politics, biased advice, feelings steering decisions."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Quản lý tiền điềm tĩnh, đáng tin.",
+          "en": "Calm, dependable money handling."
+        },
+        "rev": {
+          "vi": "Nuốt lo lắng tiền bạc mà không bàn, hoặc lời khuyên tài chính thiếu khách quan.",
+          "en": "Swallowing money worries unspoken, or biased financial advice."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn giữ được bình tĩnh khi xung quanh rối và hay là người điều hòa.",
+          "en": "You stay calm when things are chaotic and often act as the peacemaker."
+        },
+        "rev": {
+          "vi": "Bạn nói là ổn nhưng đang nén điều gì đó và ít khi cho ai biết.",
+          "en": "You say you are fine but hold something in and rarely let anyone know."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Giữ bình tĩnh, nhưng gọi tên cảm xúc thay vì chôn nó.",
+        "en": "Stay calm, but name the feeling rather than bury it."
+      },
+      "rev": {
+        "vi": "Tìm một chỗ an toàn để nói về điều bạn đang nén.",
+        "en": "Find a safe place to say what you have been holding in."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người trưởng thành, điềm tĩnh, khéo xử, thường là cố vấn; có thể kín đáo và khó đọc cảm xúc.",
+        "en": "A mature, composed, tactful person, often an adviser; may be reserved and hard to read."
+      },
+      "asAspect": {
+        "vi": "Khả năng giữ cân bằng giữa cảm xúc và lý trí; cẩn thận với kìm nén.",
+        "en": "Balancing feeling and reason; beware of suppression."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  }
+]

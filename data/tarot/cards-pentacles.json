@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "p01",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 1,
+    "element": "earth",
+    "name": {
+      "vi": "Ace Tiền",
+      "en": "Ace of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "cơ hội mới",
+          "nền móng",
+          "thịnh vượng",
+          "khởi đầu thực tế"
+        ],
+        "en": [
+          "new opportunity",
+          "foundation",
+          "prosperity",
+          "practical beginning"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bỏ lỡ cơ hội",
+          "kế hoạch thiếu chắc",
+          "tham vội",
+          "trì hoãn"
+        ],
+        "en": [
+          "missed opportunity",
+          "shaky plan",
+          "greed",
+          "delay"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bàn tay từ đám mây trao một đồng xu giữa khu vườn, cổng vòm hoa huệ mở ra con đường tới núi: cơ hội cụ thể có thể bắt đầu xây.",
+        "en": "A hand from a cloud offers a coin above a garden, a lily arch opening onto a path to the mountains: a concrete chance you can begin to build on."
+      },
+      "rev": {
+        "vi": "Cơ hội trượt qua vì chưa chuẩn bị hoặc kế hoạch quá sơ sài và dễ đổ.",
+        "en": "The chance slips by for lack of preparation, or the plan is too flimsy and may collapse."
+      }
+    },
+    "light": {
+      "vi": "Có hạt giống thực tế để trồng: một công việc, nguồn thu hoặc dự án có thể bắt đầu.",
+      "en": "A practical seed to plant: a job, income source, or project that can get started."
+    },
+    "shadow": {
+      "vi": "Đồng xu mới chỉ là khởi đầu; chưa chăm thì chẳng mọc, và cơ hội đi kèm trách nhiệm.",
+      "en": "The coin is only a start; unattended it grows nothing, and the chance brings responsibility."
+    },
+    "caution": {
+      "vi": "Lá này không bảo đảm giàu có; nó chỉ cho thấy một nền để xây, và phần làm vẫn là của bạn.",
+      "en": "The card guarantees no wealth; it shows a base to build on, and the work remains yours."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ có nền ổn định hoặc khởi đầu thực tế, kiểu cùng nhau xây dần.",
+          "en": "A relationship with a stable base or a grounded beginning, built together step by step."
+        },
+        "rev": {
+          "vi": "Bạn ngại cam kết hoặc quá thực dụng nên bỏ lỡ cơ hội gắn bó.",
+          "en": "You hesitate to commit or are too pragmatic and miss a chance to bond."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Một vị trí, hợp đồng hoặc ý tưởng kinh doanh khả thi xuất hiện.",
+          "en": "A viable position, contract, or business idea appears."
+        },
+        "rev": {
+          "vi": "Kế hoạch nghề nghiệp chưa đủ nền, hoặc cơ hội bị bỏ qua do ngại bắt đầu.",
+          "en": "A career plan lacks a base, or an opportunity is passed over from reluctance to start."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có khoản thu hoặc cơ hội tiết kiệm mới; hãy xem điều kiện kỹ và bắt đầu nhỏ.",
+          "en": "A new income or saving opportunity; read the terms closely and start small."
+        },
+        "rev": {
+          "vi": "Cơ hội tài chính nghe hấp dẫn nhưng thiếu cơ sở; hoặc bạn tiếc nuối vì lỡ một dịp.",
+          "en": "A financial opportunity that sounds appealing but lacks basis; or regret over a missed one."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn sẵn sàng đưa giá trị của mình vào thực tế.",
+          "en": "You are ready to put your values into practice."
+        },
+        "rev": {
+          "vi": "Bạn đang tự nghi ngờ khả năng và đứng nhìn thay vì bắt tay vào làm.",
+          "en": "You doubt your ability and stand watching instead of starting."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Chọn một bước đầu cụ thể và đặt hạn để thực hiện.",
+        "en": "Choose one concrete first step and set a deadline to do it."
+      },
+      "rev": {
+        "vi": "Làm lại kế hoạch cho chắc: thiếu gì thì bổ sung trước khi bỏ công sức vào.",
+        "en": "Redo the plan to firm it up: fill the gaps before investing effort."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p02",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 2,
+    "element": "earth",
+    "name": {
+      "vi": "Hai Tiền",
+      "en": "Two of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "cân bằng",
+          "xoay xở",
+          "linh hoạt",
+          "ưu tiên"
+        ],
+        "en": [
+          "balance",
+          "juggling",
+          "adaptability",
+          "prioritizing"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "quá tải",
+          "mất cân bằng",
+          "rối ưu tiên",
+          "xoay không nổi"
+        ],
+        "en": [
+          "overload",
+          "imbalance",
+          "muddled priorities",
+          "dropping the ball"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người tung hứng hai đồng xu nối bằng vòng vô cực, phía sau sóng nhấp nhô cuốn tàu: đang giữ nhiều việc cùng lúc, thích nghi từng nhịp.",
+        "en": "A figure juggles two coins looped in an infinity sign while ships ride the waves behind: keeping several things in play, adapting beat by beat."
+      },
+      "rev": {
+        "vi": "Quả bóng bắt đầu rơi: quá nhiều việc, thiếu nhịp, hoặc một mặt đời sống bị bỏ rơi.",
+        "en": "A ball starts to drop: too many tasks, no rhythm, or one area of life neglected."
+      }
+    },
+    "light": {
+      "vi": "Biết xoay xở và điều chỉnh khi nhiều yêu cầu đến cùng lúc.",
+      "en": "Able to juggle and adjust when many demands arrive at once."
+    },
+    "shadow": {
+      "vi": "Xoay mãi dễ mệt và thành đối phó chứ không giải quyết; thứ được giữ hờ có thể rơi.",
+      "en": "Endless juggling tires you and becomes coping rather than solving; what is held loosely may drop."
+    },
+    "caution": {
+      "vi": "Lá không nói bạn làm tốt hay kém, chỉ mô tả việc đang giữ nhiều thứ; hỏi xem bạn giữ được bao lâu.",
+      "en": "The card does not rate how well you cope, only that you juggle many things; ask how long you can sustain it."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cân bằng giữa tình cảm với các việc khác; mối quan hệ cần thời gian được ưu tiên rõ ràng.",
+          "en": "Balancing love with other demands; the relationship needs time explicitly prioritized."
+        },
+        "rev": {
+          "vi": "Mối quan hệ bị lép vế vì bạn quá bận, hoặc bạn đang thất thường giữa hai điều.",
+          "en": "The relationship takes a back seat because you are too busy, or you waver between two options."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Làm nhiều dự án một lúc và vẫn giữ được nhịp, nhưng cần ưu tiên.",
+          "en": "Running several projects and keeping pace, but priorities are needed."
+        },
+        "rev": {
+          "vi": "Quá tải công việc dẫn tới sai sót; cần cắt bớt hoặc nhờ giúp.",
+          "en": "Work overload leads to errors; cut back or ask for help."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Cân đối thu chi hằng ngày bằng sự linh hoạt; theo dõi sổ sách đều đặn.",
+          "en": "Balancing income and expenses with flexibility; keep tracking your books regularly."
+        },
+        "rev": {
+          "vi": "Chi tiêu đuổi theo thu nhập, hoặc nợ nần dồn lại vì xoay không kịp.",
+          "en": "Spending chases income, or debts pile up because you cannot keep pace."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cân nhắc nhiều phía và vẫn giữ được bình tĩnh.",
+          "en": "You weigh several sides and stay calm."
+        },
+        "rev": {
+          "vi": "Bạn đang gượng giữ quá nhiều thứ và thiếu thời gian cho chính mình.",
+          "en": "You are struggling to hold too much and have no time for yourself."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Liệt kê việc đang giữ, chọn hai việc quan trọng nhất và hoãn phần còn lại.",
+        "en": "List what you are holding, pick the top two, and defer the rest."
+      },
+      "rev": {
+        "vi": "Bỏ bớt một đầu việc hoặc nhờ người chia sẻ trước khi có thứ gì đó rơi.",
+        "en": "Drop one task or ask someone to share it before something falls."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p03",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 3,
+    "element": "earth",
+    "name": {
+      "vi": "Ba Tiền",
+      "en": "Three of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "làm việc nhóm",
+          "tay nghề",
+          "hợp tác",
+          "được ghi nhận"
+        ],
+        "en": [
+          "teamwork",
+          "craftsmanship",
+          "collaboration",
+          "recognition"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bất đồng trong nhóm",
+          "làm ẩu",
+          "thiếu phối hợp",
+          "không được công nhận"
+        ],
+        "en": [
+          "team friction",
+          "shoddy work",
+          "poor coordination",
+          "lack of recognition"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Thợ đá đứng trên bục trong nhà thờ, hai người cầm bản vẽ bàn bạc cùng ông: tay nghề được kiểm định bởi sự phối hợp và góp ý.",
+        "en": "A mason stands on a bench in a cathedral while two figures with plans confer with him: skill tested through coordination and feedback."
+      },
+      "rev": {
+        "vi": "Bản vẽ không khớp, phần việc bị đổ cho nhau, hoặc tay nghề chưa được thừa nhận.",
+        "en": "The plans do not match, responsibilities are shifted onto others, or skill goes unrecognized."
+      }
+    },
+    "light": {
+      "vi": "Kết quả tốt đến từ tay nghề cộng với phối hợp và sẵn sàng nghe góp ý.",
+      "en": "Good results come from skill combined with coordination and willingness to take feedback."
+    },
+    "shadow": {
+      "vi": "Làm việc chung có thể kéo theo tranh quyền, chênh lệch tiêu chuẩn và đóng góp không đều.",
+      "en": "Working together can bring turf battles, differing standards, and uneven contributions."
+    },
+    "caution": {
+      "vi": "Lá nói về công trình chung có tiêu chuẩn; không đồng nghĩa mọi nhóm đều êm ả.",
+      "en": "The card is about shared craft to a standard; it does not mean every team runs smoothly."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cùng xây dựng điều gì đó có giá trị; sự cam kết thể hiện qua việc làm cụ thể.",
+          "en": "Building something worthwhile together; commitment shown by concrete deeds."
+        },
+        "rev": {
+          "vi": "Mỗi người một kiểu làm nên hay va chạm, hoặc bạn thấy mình gánh nhiều hơn.",
+          "en": "Different working styles clash, or you feel you carry more than your share."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Làm việc nhóm thành công, bản vẽ rõ và mọi người góp phần; việc làm tốt được công nhận.",
+          "en": "A team works well, plans are clear and everyone contributes; good work gets noticed."
+        },
+        "rev": {
+          "vi": "Dự án vướng vì phối hợp tệ hoặc có người làm qua loa; cần thống nhất tiêu chuẩn.",
+          "en": "The project stalls through poor coordination or sloppy work; agree on standards."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Chi phí hợp tác được chia rõ và công sức được trả tương xứng.",
+          "en": "Costs of working together are clear and effort is paid fairly."
+        },
+        "rev": {
+          "vi": "Bất đồng về chia chi phí hoặc công sức khi làm chung.",
+          "en": "Disagreement over splitting costs or effort in joint work."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang nâng tay nghề và nhận phản hồi nên tiến bộ.",
+          "en": "You are developing your craft and improving through feedback."
+        },
+        "rev": {
+          "vi": "Bạn thấy công sức chưa được nhìn nhận, hoặc phản hồi thiếu thẳng thắn.",
+          "en": "You feel your effort is not recognized, or feedback lacks candor."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Làm rõ phần việc của từng người và xin góp ý ngay khi còn sửa dễ.",
+        "en": "Clarify who does what and ask for feedback while changes are still easy."
+      },
+      "rev": {
+        "vi": "Nói rõ tiêu chuẩn chất lượng với nhóm và đặt lịch rà soát chung.",
+        "en": "State the quality standard to the team and set a joint review."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p04",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 4,
+    "element": "earth",
+    "name": {
+      "vi": "Bốn Tiền",
+      "en": "Four of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "giữ chặt",
+          "an toàn",
+          "kiểm soát",
+          "bảo thủ"
+        ],
+        "en": [
+          "holding tight",
+          "security",
+          "control",
+          "conservatism"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "buông tay",
+          "tiêu xài",
+          "bớt tham",
+          "tích trữ thái quá"
+        ],
+        "en": [
+          "letting go",
+          "spending",
+          "loosening grip",
+          "hoarding"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người ngồi ôm đồng xu trước ngực, một đồng đội mũ, hai đồng dưới chân, thành phố ở sau lưng: an toàn có được bằng cách siết chặt và tách mình ra.",
+        "en": "A man sits clutching a coin to his chest, another on his head, two under his feet, the city at his back: security gained by gripping tight and shutting himself off."
+      },
+      "rev": {
+        "vi": "Nới tay: bạn tiêu xài, chia sẻ hoặc buông bớt sự kiểm soát; cũng có thể là tiêu quá đà sau thời gian dồn nén.",
+        "en": "Loosening the hold: you spend, share, or release control; or overspend after a period of restraint."
+      }
+    },
+    "light": {
+      "vi": "Có nền tảng ổn định, biết giữ gìn và tiết kiệm.",
+      "en": "A stable base, careful keeping and saving."
+    },
+    "shadow": {
+      "vi": "Giữ chặt đến mức mất kết nối, khô cứng; sợ mất khiến bạn đánh đổi cả sự cởi mở.",
+      "en": "Holding on so tightly you lose connection and grow rigid; fear of loss costs you openness."
+    },
+    "caution": {
+      "vi": "Lá có hai mặt: tiết kiệm lành mạnh và keo kiệt vì sợ; hãy xem động cơ là an toàn hay sợ hãi.",
+      "en": "The card has two sides: healthy saving and fearful stinginess; consider whether the motive is security or fear."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Sở hữu hoặc kiểm soát người kia, hoặc không dám mở lòng vì sợ mất.",
+          "en": "Possessiveness or control, or not opening up for fear of loss."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu thả lỏng, chia sẻ nhiều hơn, hoặc sự chiếm hữu gây rạn nứt.",
+          "en": "You start to loosen up and share more, or possessiveness causes a rift."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Giữ vị trí an toàn, ngại thay đổi hay chia sẻ quyền hạn.",
+          "en": "Holding a safe position, reluctant to change or share responsibility."
+        },
+        "rev": {
+          "vi": "Bạn sẵn sàng thử điều mới, hoặc mất cơ hội vì bám mãi vị trí cũ.",
+          "en": "You are ready to try something new, or lose chances by clinging to the old post."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tiết kiệm có kỷ luật và lập quỹ dự phòng.",
+          "en": "Disciplined saving and building a reserve."
+        },
+        "rev": {
+          "vi": "Chi tiêu bốc đồng sau thời gian kìm nén, hoặc tích trữ đến mức không dám dùng.",
+          "en": "Impulsive spending after a spell of restraint, or hoarding to the point of never using."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cần sự an toàn và ổn định, và biết bảo vệ những gì mình có.",
+          "en": "You need security and stability and know how to protect what you have."
+        },
+        "rev": {
+          "vi": "Bạn đang nới lỏng nỗi sợ thiếu thốn, hoặc ngược lại đang bù đắp bằng việc mua sắm.",
+          "en": "You are easing the fear of scarcity, or compensating by shopping."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Giữ khoản dự phòng hợp lý, và chọn một thứ để chia sẻ hoặc dùng cho mình.",
+        "en": "Keep a reasonable reserve and pick one thing to share or use for yourself."
+      },
+      "rev": {
+        "vi": "Soi lại nỗi sợ nằm dưới thói quen giữ chặt và nới tay ở một chỗ nhỏ.",
+        "en": "Examine the fear beneath the tight grip and loosen it in one small place."
+      }
+    },
+    "notes": {
+      "vi": "Biddy Tarot và Trusted Tarot đều có hai mặt: an toàn/ tiết kiệm và kiểm soát/ sở hữu. Waite chỉ nói về sự giữ chắc tài sản, quà, thừa kế. Khi ngược, Biddy nói tiêu xài và tham, ta nêu cả hai chiều.",
+      "en": "Biddy Tarot and Trusted Tarot both carry two sides: security/saving and control/possessiveness. Waite speaks only of holding possessions, gifts, inheritance. Reversed, Biddy says overspending and greed; we state both directions."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p05",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 5,
+    "element": "earth",
+    "name": {
+      "vi": "Năm Tiền",
+      "en": "Five of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "thiếu thốn",
+          "cô lập",
+          "khó khăn",
+          "bị bỏ rơi"
+        ],
+        "en": [
+          "hardship",
+          "isolation",
+          "need",
+          "feeling left out"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "hồi phục",
+          "nhận sự giúp đỡ",
+          "thoát khó khăn",
+          "từ chối giúp"
+        ],
+        "en": [
+          "recovery",
+          "accepting help",
+          "leaving hardship",
+          "refusing help"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hai người rách rưới đi qua tuyết trước ô cửa kính sáng đèn của nhà thờ: họ đang thiếu thốn nhưng chưa nhìn thấy nơi trú ngay bên cạnh.",
+        "en": "Two ragged figures trudge through snow past a lit church window: in need, yet not noticing the shelter beside them."
+      },
+      "rev": {
+        "vi": "Tình hình bắt đầu đỡ, hoặc bạn đã nhận sự giúp đỡ sau thời gian chịu một mình.",
+        "en": "Things begin to ease, or you accept help after enduring alone."
+      }
+    },
+    "light": {
+      "vi": "Có sự giúp đỡ gần hơn bạn nghĩ; thừa nhận khó khăn mở đường cho hỗ trợ.",
+      "en": "Help is closer than you think; admitting difficulty opens the way to support."
+    },
+    "shadow": {
+      "vi": "Thiếu thốn thật, về tiền, sức khỏe hoặc sự gắn kết; xấu hổ khiến người ta chịu đựng một mình.",
+      "en": "Real hardship in money, health, or belonging; shame makes people suffer alone."
+    },
+    "caution": {
+      "vi": "Lá không phải hình phạt hay số phận; nó mô tả giai đoạn thiếu thốn và việc có thể làm là tìm trợ giúp.",
+      "en": "The card is neither punishment nor fate; it describes a lean stretch, and what you can do is seek help."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cảm giác bị bỏ rơi hoặc thiếu an toàn trong quan hệ; cũng có thể là bạn không nhận ra sự quan tâm đang có.",
+          "en": "Feeling abandoned or insecure in a relationship; or not noticing the care that is there."
+        },
+        "rev": {
+          "vi": "Bạn mở lòng nhận sự quan tâm, hoặc thôi tự cô lập.",
+          "en": "You open up to care or stop isolating yourself."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Mất việc, bấp bênh hoặc cảm thấy bị đứng ngoài; cần chủ động hỏi mạng lưới quen biết.",
+          "en": "Job loss, insecurity, or feeling left outside; reach out to your network."
+        },
+        "rev": {
+          "vi": "Tình hình việc làm dần ổn lại hoặc bạn nhận được cơ hội từ người khác.",
+          "en": "Employment steadies or an opening comes through someone else."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giai đoạn eo hẹp tiền bạc; nên nói với người đáng tin hoặc tìm hỗ trợ phù hợp thay vì chịu một mình.",
+          "en": "A tight money period; speak with someone trustworthy or seek appropriate support rather than endure alone."
+        },
+        "rev": {
+          "vi": "Áp lực tiền bạc dịu dần hoặc bạn chịu nhận hỗ trợ.",
+          "en": "Money pressure eases or you agree to accept support."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy mình ngoài lề, thiếu thốn cả bên trong lẫn bên ngoài.",
+          "en": "You feel on the margins, in need both inside and out."
+        },
+        "rev": {
+          "vi": "Bạn đang lành lại sau thiếu thốn, nhưng có thể còn ngại nhờ cậy.",
+          "en": "You are healing after hardship but may still hesitate to lean on others."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói ra điều bạn cần với một người cụ thể hôm nay.",
+        "en": "Tell one specific person today what you need."
+      },
+      "rev": {
+        "vi": "Chấp nhận sự giúp đỡ đang có; bước vào cánh cửa đang sáng đèn.",
+        "en": "Accept the help on offer; walk through the door that is lit."
+      }
+    },
+    "notes": {
+      "vi": "Waite và các nguồn hiện đại (Biddy Tarot, Trusted Tarot) đều đọc là thiếu thốn tiền bạc/ tình cảm. Waite ghi thêm một cách đọc cũ về tình yêu; ta bỏ cách đó. Khi ngược: Biddy nói hồi phục, ta theo.",
+      "en": "Waite and modern sources (Biddy Tarot, Trusted Tarot) all read material or emotional hardship. Waite mentions an older love reading, which we omit. Reversed: Biddy says recovery, which we follow."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p06",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 6,
+    "element": "earth",
+    "name": {
+      "vi": "Sáu Tiền",
+      "en": "Six of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "cho và nhận",
+          "hào phóng",
+          "chia sẻ",
+          "cân bằng"
+        ],
+        "en": [
+          "giving and receiving",
+          "generosity",
+          "sharing",
+          "fairness"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "nợ ân tình",
+          "cho có điều kiện",
+          "mất cân bằng",
+          "lệ thuộc"
+        ],
+        "en": [
+          "strings attached",
+          "indebtedness",
+          "imbalance",
+          "dependence"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Thương nhân cầm cân chia đồng xu cho hai người quỳ: sự cho và nhận, nhưng người cho giữ quyền chọn chia bao nhiêu.",
+        "en": "A merchant holding scales hands out coins to two kneeling figures: giving and receiving, with the giver deciding how much."
+      },
+      "rev": {
+        "vi": "Việc cho đi kèm điều kiện, hoặc cán cân lệch: một bên luôn cho, bên kia luôn nhận.",
+        "en": "Giving comes with strings, or the scale tips: one always gives, the other always takes."
+      }
+    },
+    "light": {
+      "vi": "Biết cho và biết nhận một cách công bằng; sự hào phóng và giúp đỡ lẫn nhau.",
+      "en": "Knowing how to give and receive fairly; generosity and mutual help."
+    },
+    "shadow": {
+      "vi": "Cán cân quyền lực lệch: người cho có thể trở thành người nắm quyền, và người nhận cảm thấy mắc nợ.",
+      "en": "Power imbalance: the giver can become the one in charge, and the receiver feels indebted."
+    },
+    "caution": {
+      "vi": "Lá có thể mô tả cả bạn là người cho lẫn người nhận; kiểm xem vai nào đúng.",
+      "en": "The card may describe you as giver or receiver; check which fits."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Quan hệ có qua có lại; hoặc một phía luôn bỏ ra nhiều hơn.",
+          "en": "A reciprocal relationship; or one side always gives more."
+        },
+        "rev": {
+          "vi": "Tình cảm bị dùng như điều kiện trao đổi, hoặc bạn khó nhận lại.",
+          "en": "Affection used as a bargaining chip, or you find it hard to receive."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Được hỗ trợ, tăng lương hoặc cơ hội do người khác trao; hoặc bạn là người đỡ đầu.",
+          "en": "Support, a raise, or an opening given by someone; or you are the mentor."
+        },
+        "rev": {
+          "vi": "Điều kiện không rõ trong thỏa thuận, hoặc đồng nghiệp nắm lợi thế trong trao đổi.",
+          "en": "Unclear terms in an arrangement, or a colleague holds the upper hand in an exchange."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có thể quyên góp, cho vay hoặc nhận hỗ trợ; nên làm rõ điều kiện và giới hạn.",
+          "en": "Possible donating, lending, or receiving support; clarify terms and limits."
+        },
+        "rev": {
+          "vi": "Khoản cho vay hoặc nhờ cậy tạo cảm giác nợ nần và quan hệ mất cân bằng.",
+          "en": "A loan or reliance creates a sense of debt and uneven relations."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cân bằng giữa cho và nhận, và biết giá trị đóng góp của mình.",
+          "en": "You balance giving and receiving and know the worth of your contribution."
+        },
+        "rev": {
+          "vi": "Bạn cho đi để được yêu quý, hoặc khó nhận mà không thấy mắc nợ.",
+          "en": "You give to be liked, or cannot receive without feeling indebted."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Cho theo khả năng và nói rõ giới hạn; nhận mà không thấy cần đền đáp ngay.",
+        "en": "Give within your means and state limits; receive without feeling the need to repay at once."
+      },
+      "rev": {
+        "vi": "Xem lại ai đang cho nhiều hơn trong các mối quan hệ của bạn và điều chỉnh.",
+        "en": "Look at who gives more in your relationships and adjust."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p07",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 7,
+    "element": "earth",
+    "name": {
+      "vi": "Bảy Tiền",
+      "en": "Seven of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "kiên nhẫn",
+          "đánh giá",
+          "đầu tư thời gian",
+          "chờ thu hoạch"
+        ],
+        "en": [
+          "patience",
+          "evaluation",
+          "long-term effort",
+          "waiting for harvest"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "nóng vội",
+          "công sức không đền đáp",
+          "bỏ cuộc",
+          "đánh giá lại"
+        ],
+        "en": [
+          "impatience",
+          "effort unrewarded",
+          "giving up",
+          "rethinking"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người nông dân tựa cuốc nhìn bụi cây treo bảy đồng xu: dừng lại xét xem công sức bỏ ra đang cho quả thế nào.",
+        "en": "A farmer leans on his hoe and studies a bush hung with seven coins: pausing to judge what his effort has produced."
+      },
+      "rev": {
+        "vi": "Bạn nóng ruột vì thấy ít thành quả, hoặc phải nhìn lại việc mình đã bỏ công vào có đáng không.",
+        "en": "You are anxious about slow returns, or must ask whether the work you put in is worthwhile."
+      }
+    },
+    "light": {
+      "vi": "Công sức bền bỉ cần thời gian; dừng để đánh giá là bước có ích.",
+      "en": "Persistent effort needs time; stopping to assess is a useful step."
+    },
+    "shadow": {
+      "vi": "Nhìn mãi vào kết quả mà không hành động tiếp có thể thành thất vọng; dễ so sánh và nản.",
+      "en": "Watching results without further action can turn into disappointment; comparison breeds discouragement."
+    },
+    "caution": {
+      "vi": "Lá không hứa thu hoạch; nó nói về việc chờ và xem xét, kể cả khả năng cần đổi hướng.",
+      "en": "The card promises no harvest; it speaks of waiting and assessing, including possibly changing course."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ cần thời gian chăm; hãy hỏi mình đã bỏ công nuôi dưỡng chưa.",
+          "en": "The relationship needs time to nurture; ask yourself whether you have put in the care."
+        },
+        "rev": {
+          "vi": "Bạn nôn nóng đòi kết quả hoặc thấy công sức của mình không được đáp lại.",
+          "en": "You push for quick results or feel your effort is not returned."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Nỗ lực dài hạn bắt đầu cho dấu hiệu; xem lại tiến độ rồi tiếp tục hoặc điều chỉnh.",
+          "en": "Long-term effort begins to show signs; review progress, then continue or adjust."
+        },
+        "rev": {
+          "vi": "Công sức không cho kết quả như mong đợi; xem có nên đổi cách hoặc dừng phần không hiệu quả.",
+          "en": "Effort has not returned what was hoped; consider changing method or dropping what is not working."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Khoản bạn gieo dần có hình hài; kiên nhẫn và đừng đào lên xem mỗi ngày.",
+          "en": "What you planted takes shape; stay patient and do not dig it up daily."
+        },
+        "rev": {
+          "vi": "Thu về chậm hoặc thấp hơn kỳ vọng; đánh giá lại thay vì dồn thêm theo quán tính.",
+          "en": "Returns on effort are slow or lower than hoped; reassess rather than pour in more by inertia."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang kiên nhẫn theo đuổi mục tiêu lâu dài và có thể tự hào về tiến độ.",
+          "en": "You patiently pursue a long goal and can take pride in progress."
+        },
+        "rev": {
+          "vi": "Bạn nản vì tốc độ, hoặc tự hỏi con đường này có phải của mình.",
+          "en": "You are discouraged by the pace, or wonder if this path is yours."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đặt một mốc đánh giá cụ thể, rồi tiếp tục hoặc đổi cách làm theo kết quả.",
+        "en": "Set a specific checkpoint, then continue or change method based on results."
+      },
+      "rev": {
+        "vi": "Ngồi xuống nhìn dữ kiện: điều gì đang cho kết quả, điều gì không, rồi cắt bớt phần không.",
+        "en": "Sit down with the data: what works, what does not, then trim the latter."
+      }
+    },
+    "notes": {
+      "vi": "Waite ghi nghĩa mâu thuẫn (tiền, kinh doanh, cũng cãi vã); Biddy Tarot và Trusted Tarot đồng thuận: kiên nhẫn, nhìn dài hạn, chờ kết quả. Ta theo đa số.",
+      "en": "Waite lists contradictory meanings (money, trade, also quarrels); Biddy Tarot and Trusted Tarot agree on patience, long view, waiting on results. We follow the majority."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p08",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 8,
+    "element": "earth",
+    "name": {
+      "vi": "Tám Tiền",
+      "en": "Eight of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tay nghề",
+          "cần mẫn",
+          "luyện tập",
+          "chuyên tâm"
+        ],
+        "en": [
+          "craft",
+          "diligence",
+          "practice",
+          "dedication"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "cầu toàn",
+          "làm cho có",
+          "nhàm chán",
+          "thiếu tập trung"
+        ],
+        "en": [
+          "perfectionism",
+          "going through motions",
+          "boredom",
+          "lack of focus"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người thợ ngồi đẽo từng đồng xu, sáu đồng đã xong treo cạnh, một đồng đang làm: học nghề bằng việc lặp lại cẩn thận.",
+        "en": "A craftsman carves one coin after another, six finished and displayed, one in progress: mastery built through careful repetition."
+      },
+      "rev": {
+        "vi": "Việc lặp lại thành nhàm chán, bạn làm cho xong, hoặc sa vào cầu toàn không dám hoàn thiện.",
+        "en": "Repetition turns dull, you work just to finish, or perfectionism stops you from completing."
+      }
+    },
+    "light": {
+      "vi": "Sự tập trung và nỗ lực đều đặn nâng cao tay nghề rõ rệt.",
+      "en": "Focus and steady effort noticeably raise your skill."
+    },
+    "shadow": {
+      "vi": "Có thể làm việc đến mức quên cuộc sống; sa vào lặp lại mà không biết mình có đi đúng hướng.",
+      "en": "You may work so much you forget life; repetition without asking whether you are on the right track."
+    },
+    "caution": {
+      "vi": "Lá nhấn mạnh quá trình, không phải thành công ngay; kết quả đến từ luyện lâu.",
+      "en": "The card stresses process, not instant success; results come from long practice."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Bạn dồn tâm vào công việc nên ít thời gian cho tình cảm.",
+          "en": "You pour yourself into work, leaving little time for love."
+        },
+        "rev": {
+          "vi": "Tình cảm nhạt vì thiếu chú tâm, hoặc bạn đòi hỏi quá cao ở người kia.",
+          "en": "Affection cools from lack of attention, or you demand too much of the other."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Học nghề, nâng cao chuyên môn và chăm làm; sẽ đáng nếu bạn kiên trì.",
+          "en": "Learning a trade, raising expertise, steady work; it pays off if you persist."
+        },
+        "rev": {
+          "vi": "Làm việc đều đều nhưng thiếu động lực, hoặc cầu toàn làm chậm tiến độ.",
+          "en": "Working steadily but unmotivated, or perfectionism slows delivery."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Thu nhập tăng nhờ kỹ năng và sự bền bỉ.",
+          "en": "Income grows through skill and persistence."
+        },
+        "rev": {
+          "vi": "Làm nhiều mà thu chưa tương xứng, hoặc chạy theo việc kiếm mà quên chất lượng.",
+          "en": "Much work without matching returns, or chasing earnings while quality suffers."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang rèn dần một kỹ năng và hài lòng với quá trình.",
+          "en": "You are developing a skill and are content with the process."
+        },
+        "rev": {
+          "vi": "Bạn đang làm vì thói quen mà không còn thấy ý nghĩa, hoặc tự đòi mình quá cao.",
+          "en": "You act from habit with no sense of meaning, or hold yourself to too high a standard."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Chọn một kỹ năng và luyện đều mỗi ngày một chút.",
+        "en": "Choose one skill and practice a little each day."
+      },
+      "rev": {
+        "vi": "Cho phép sản phẩm chưa hoàn hảo ra đời; hỏi lại điều gì khiến bạn còn muốn làm nghề này.",
+        "en": "Let the imperfect product out; ask again what still draws you to this work."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p09",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 9,
+    "element": "earth",
+    "name": {
+      "vi": "Chín Tiền",
+      "en": "Nine of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "độc lập",
+          "thành quả tự gây dựng",
+          "tự túc",
+          "thong thả"
+        ],
+        "en": [
+          "independence",
+          "self-earned comfort",
+          "self-sufficiency",
+          "ease"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "phụ thuộc",
+          "làm quá sức",
+          "bề ngoài xa hoa",
+          "cô độc"
+        ],
+        "en": [
+          "dependence",
+          "overworking",
+          "surface luxury",
+          "loneliness"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người phụ nữ đứng giữa vườn nho, áo thêu nho, chim ưng đậu tay, ốc sên dưới chân: thành quả tự gây dựng và sự tự chủ, nhưng làm một mình trong khuôn viên kín.",
+        "en": "A woman stands in a vineyard in a grape-embroidered gown, a falcon on her glove, a snail at her feet: self-earned comfort and autonomy, but alone in an enclosed estate."
+      },
+      "rev": {
+        "vi": "Sự thoải mái chỉ ở bề ngoài, bạn làm việc quá sức để giữ nó, hoặc sự độc lập thành cô đơn.",
+        "en": "The comfort is mostly surface, you overwork to keep it, or independence turns lonely."
+      }
+    },
+    "light": {
+      "vi": "Sự thong thả có được nhờ nỗ lực của chính mình và khả năng tự lo.",
+      "en": "Ease earned through your own effort and the ability to manage by yourself."
+    },
+    "shadow": {
+      "vi": "Giữ một mình quá lâu có thể khiến cô lập; tự túc cũng có giá về sự gần gũi và nghỉ ngơi.",
+      "en": "Staying solitary too long may isolate; self-sufficiency costs closeness and rest."
+    },
+    "caution": {
+      "vi": "Lá đẹp nhưng không nói về hạnh phúc trọn vẹn; hãy hỏi ai chia sẻ thành quả với bạn.",
+      "en": "A pleasant card but not total happiness; ask who shares the fruits with you."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Bạn tự đứng vững, không cần ai nhưng có thể đang cách xa người khác.",
+          "en": "You stand on your own and need no one, but may be keeping others at a distance."
+        },
+        "rev": {
+          "vi": "Tình cảm bị đặt sau sự độc lập, hoặc bạn lệ thuộc vào người kia về mặt vật chất.",
+          "en": "Love comes second to independence, or you depend on the partner materially."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Thành quả công việc giúp bạn tự chủ và có không gian riêng.",
+          "en": "Work results give you autonomy and personal space."
+        },
+        "rev": {
+          "vi": "Bạn làm việc một mình quá nhiều hoặc phụ thuộc vào sự hỗ trợ của người khác.",
+          "en": "You work too much alone or rely on others' support."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tài chính ổn định nhờ tích lũy; hãy cân nhắc thưởng cho mình một cách có chừng mực.",
+          "en": "Finances steady through accumulation; consider rewarding yourself in moderation."
+        },
+        "rev": {
+          "vi": "Chi tiêu để khoe hoặc sống vượt khả năng; hoặc bạn phụ thuộc tài chính vào người khác.",
+          "en": "Spending to show off or living beyond means; or financial dependence on someone."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn tự hào về điều mình gây dựng và biết mình đủ năng lực.",
+          "en": "You are proud of what you built and know you are capable."
+        },
+        "rev": {
+          "vi": "Bạn thích vẻ ngoài đầy đủ nhưng bên trong thấy trống, hoặc ngại nhờ giúp.",
+          "en": "You like the appearance of abundance but feel empty inside, or hesitate to ask for help."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Tận hưởng thành quả và đồng thời chọn một người để chia sẻ.",
+        "en": "Enjoy what you have built and choose someone to share it with."
+      },
+      "rev": {
+        "vi": "Xem điều gì bạn đang đổi lấy an toàn: nếu là sự gần gũi, thử mở một khoảng nhỏ.",
+        "en": "Consider what you trade for safety: if it is closeness, open a small gap."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p10",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 10,
+    "element": "earth",
+    "name": {
+      "vi": "Mười Tiền",
+      "en": "Ten of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "di sản",
+          "gia đình",
+          "ổn định lâu dài",
+          "thịnh vượng bền"
+        ],
+        "en": [
+          "legacy",
+          "family",
+          "lasting stability",
+          "enduring prosperity"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "tranh chấp gia sản",
+          "bất ổn",
+          "áp lực truyền thống",
+          "mất gốc"
+        ],
+        "en": [
+          "family disputes",
+          "instability",
+          "pressure of tradition",
+          "lost roots"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Ông lão ngồi cùng chó trước cổng vòm, gia đình ba thế hệ đứng gần, mười đồng xu xếp thành hình: ổn định bền lâu và sự gắn kết qua các thế hệ.",
+        "en": "An old man sits with dogs beneath an arch, a three-generation family close by, ten coins arranged in a pattern: lasting stability and bonds across generations."
+      },
+      "rev": {
+        "vi": "Nền tảng gia đình hay tài sản chung lung lay: bất đồng, cảm giác không thuộc về, hoặc một khoản của cải đang mất dần.",
+        "en": "The family or shared foundation wobbles: disagreement, not belonging, or some of the wealth slipping away."
+      }
+    },
+    "light": {
+      "vi": "Sự an toàn bền vững, gắn bó gia đình và khả năng để lại điều có giá trị.",
+      "en": "Lasting security, family bonds, and the ability to leave something of value."
+    },
+    "shadow": {
+      "vi": "Ổn định có thể đi cùng kỳ vọng, truyền thống và áp lực phải theo khuôn; sự an toàn đôi khi đổi bằng tự do.",
+      "en": "Stability may come with expectations, tradition, and pressure to conform; security sometimes costs freedom."
+    },
+    "caution": {
+      "vi": "Không phải ai cũng có gia đình hay tài sản kiểu này; có thể hiểu là nền tảng dài hạn bạn tự dựng.",
+      "en": "Not everyone has such family or wealth; read it as a long-term foundation you build yourself."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ hướng đến gắn bó lâu dài, gia đình và nền tảng chung.",
+          "en": "A relationship oriented toward lasting commitment, family, and a shared base."
+        },
+        "rev": {
+          "vi": "Mâu thuẫn gia đình hoặc kỳ vọng của họ hàng chen vào quan hệ.",
+          "en": "Family conflict or relatives' expectations press into the relationship."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Công việc ổn định lâu dài, môi trường bền vững hoặc doanh nghiệp gia đình.",
+          "en": "Long-term stable work, a durable environment, or a family business."
+        },
+        "rev": {
+          "vi": "Doanh nghiệp hay công việc gia đình có rạn nứt, hoặc bạn ngạt vì truyền thống.",
+          "en": "A family business or role shows cracks, or you feel smothered by tradition."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tài sản dài hạn, tiết kiệm hoặc thừa kế; cần kế hoạch rõ và minh bạch với người liên quan.",
+          "en": "Long-term assets, savings, or inheritance; need a clear plan and transparency with those involved."
+        },
+        "rev": {
+          "vi": "Tranh chấp tài sản hoặc thừa kế, hoặc nền kinh tế gia đình thiếu ổn định.",
+          "en": "Disputes over property or inheritance, or unstable household finances."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cảm thấy có chỗ dựa và muốn xây điều bền lâu.",
+          "en": "You feel anchored and want to build something lasting."
+        },
+        "rev": {
+          "vi": "Bạn đang tìm chỗ thuộc về, hoặc muốn thoát khỏi khuôn mà gia đình đặt ra.",
+          "en": "You seek where you belong, or want out of the mold your family set."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Xây nền tảng bền: thói quen, quan hệ, tiết kiệm, và nói rõ kỳ vọng với người thân.",
+        "en": "Build a durable base of habits, relationships, and savings, and state expectations clearly with family."
+      },
+      "rev": {
+        "vi": "Nói chuyện thẳng thắn về kỳ vọng và phân chia với người trong nhà, và giữ lại phần tự do của bạn.",
+        "en": "Talk frankly with family about expectations and shares, and keep your own portion of freedom."
+      }
+    },
+    "notes": {
+      "vi": "Các nguồn đồng thuận: của cải, gia đình, di sản (Waite: gia sản, tổ ấm). Biddy Tarot nêu mặt tối của của cải khi ngược; Waite nêu mất mát, trộm cắp, cờ bạc. Ta thêm mặt tối: kỳ vọng và áp lực truyền thống.",
+      "en": "Sources agree: wealth, family, legacy (Waite: family matters, the family home). Biddy Tarot names the dark side of wealth when reversed; Waite lists loss, robbery, hazard. We add a shadow: expectations and the pressure of tradition."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p11",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 11,
+    "element": "earth",
+    "name": {
+      "vi": "Thị Đồng Tiền",
+      "en": "Page of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "học hỏi",
+          "chăm chỉ",
+          "mục tiêu thực tế",
+          "cẩn thận"
+        ],
+        "en": [
+          "studiousness",
+          "diligence",
+          "practical goals",
+          "carefulness"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lơ đễnh",
+          "trì hoãn",
+          "thiếu thực tế",
+          "thiếu kiên trì"
+        ],
+        "en": [
+          "distraction",
+          "procrastination",
+          "unrealism",
+          "lack of follow-through"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người trẻ đứng giữa cánh đồng chăm chú nhìn đồng xu trên tay: học hỏi kiên nhẫn, hướng đến mục tiêu cụ thể.",
+        "en": "A young figure stands in a field, intently studying a coin held up: patient learning aimed at a concrete goal."
+      },
+      "rev": {
+        "vi": "Mục tiêu lơ lửng, kế hoạch không làm tiếp, hoặc mơ nhiều hơn làm.",
+        "en": "The goal drifts, the plan is not followed, or dreaming outpaces doing."
+      }
+    },
+    "light": {
+      "vi": "Tinh thần ham học, cẩn thận và sẵn sàng bắt đầu từ nhỏ.",
+      "en": "An eager, careful learner ready to start small."
+    },
+    "shadow": {
+      "vi": "Có thể quá chậm, rụt rè, hoặc chỉ nghiên cứu mà không bắt tay làm.",
+      "en": "Can be too slow, timid, or research without ever acting."
+    },
+    "caution": {
+      "vi": "Lá nói về một thái độ học hỏi, không phải thành quả; kết quả chưa đến.",
+      "en": "The card shows an attitude of learning, not achievement; results are not here yet."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ mới còn nhiều thận trọng; cần thời gian để hiểu nhau từng bước.",
+          "en": "A new relationship still cautious; time is needed to know each other step by step."
+        },
+        "rev": {
+          "vi": "Bạn thiếu kiên nhẫn hoặc không đầu tư công sức vào tình cảm.",
+          "en": "You lack patience or do not invest effort in the relationship."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Học việc, khóa đào tạo hoặc việc khởi đầu có thể dẫn tới cơ hội thực tế.",
+          "en": "An apprenticeship, course, or new start that can lead to real opportunity."
+        },
+        "rev": {
+          "vi": "Làm việc không chú tâm hoặc bỏ dở khóa học, kế hoạch nghề nghiệp.",
+          "en": "Unfocused work or abandoned study and career plans."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Bắt đầu tiết kiệm nhỏ nhưng đều và học cách quản lý tiền.",
+          "en": "Start small but regular saving and learn to manage money."
+        },
+        "rev": {
+          "vi": "Chi tiêu thiếu kế hoạch hoặc mục tiêu tiền bạc chưa rõ ràng.",
+          "en": "Unplanned spending or unclear money goals."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn tò mò thực tế, muốn học nghề hoặc kỹ năng cụ thể.",
+          "en": "You are practically curious and want a concrete trade or skill."
+        },
+        "rev": {
+          "vi": "Bạn trì hoãn việc bắt đầu, hoặc mục tiêu quá mơ hồ nên khó bắt tay.",
+          "en": "You postpone beginning, or the goal is too vague to start."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Chia mục tiêu thành bước nhỏ nhất và hoàn thành bước đầu trong tuần này.",
+        "en": "Break the goal into the smallest step and complete the first this week."
+      },
+      "rev": {
+        "vi": "Chọn một việc đã định mà bạn né, và làm 15 phút ngay hôm nay.",
+        "en": "Pick one planned task you avoided and do 15 minutes of it today."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người trẻ hoặc người mới, nghiêm túc, ham học, hướng đến mục tiêu thực tế và còn thiếu kinh nghiệm.",
+        "en": "A young or newer person, serious, eager to learn, aiming at practical goals and short on experience."
+      },
+      "asAspect": {
+        "vi": "Phần trong bạn muốn học một kỹ năng thực tế và làm từng bước; hoặc sự rụt rè khi bắt đầu.",
+        "en": "The part of you that wants to learn a practical skill step by step; or timidity at starting."
+      }
+    },
+    "notes": {
+      "vi": "Waite: học hành, suy nghĩ, cũng tin tức; hiện đại (Biddy Tarot): kỹ năng, cơ hội, tiến độ chậm khi ngược. Ta theo hiện đại, giữ ý học tập.",
+      "en": "Waite: study, reflection, also news; modern (Biddy Tarot): skill, opportunity, slow progress when reversed. We follow the modern reading, keeping the study theme."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p12",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 12,
+    "element": "earth",
+    "name": {
+      "vi": "Hiệp Sĩ Tiền",
+      "en": "Knight of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "kiên trì",
+          "đáng tin",
+          "từng bước",
+          "trách nhiệm"
+        ],
+        "en": [
+          "perseverance",
+          "reliability",
+          "step by step",
+          "responsibility"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "trì trệ",
+          "cứng nhắc",
+          "chậm chạp",
+          "nhàm chán"
+        ],
+        "en": [
+          "stagnation",
+          "rigidity",
+          "slowness",
+          "boredom"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hiệp sĩ ngồi yên trên con ngựa đen đứng im giữa cánh đồng đã cày, tay nâng đồng xu: tiến chậm nhưng chắc, đáng tin.",
+        "en": "A knight sits motionless on a dark horse in a plowed field, coin held out: slow, steady, dependable."
+      },
+      "rev": {
+        "vi": "Nhịp độ chậm thành đình trệ; bạn cứng nhắc theo thói quen hoặc ngại thử cách mới.",
+        "en": "The slow pace turns to stagnation; you cling to routine or avoid new methods."
+      }
+    },
+    "light": {
+      "vi": "Làm việc bền bỉ, có trách nhiệm và hoàn thành điều đã nhận.",
+      "en": "Persistent, responsible work that finishes what it takes on."
+    },
+    "shadow": {
+      "vi": "Có thể bảo thủ, chậm thích ứng và dễ sa vào lề thói.",
+      "en": "Can be conservative, slow to adapt, and prone to rut."
+    },
+    "caution": {
+      "vi": "Lá nói về nhịp chậm và đều; đừng nhầm với lười, và cũng đừng bỏ qua rủi ro tụt lại.",
+      "en": "The card speaks of slow and steady; do not mistake it for laziness, nor ignore the risk of falling behind."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Người trung thành, ổn định, chậm nhưng chắc; có thể thiếu lãng mạn.",
+          "en": "A loyal, stable, slow-but-sure partner; may lack romance."
+        },
+        "rev": {
+          "vi": "Mối quan hệ rơi vào nếp, nhạt dần vì thiếu điều mới.",
+          "en": "The relationship falls into routine and dulls from lack of novelty."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Tiến bộ đều theo kế hoạch, kỷ luật và tin cậy.",
+          "en": "Steady progress by plan, with discipline and reliability."
+        },
+        "rev": {
+          "vi": "Trì hoãn do sợ thay đổi, hoặc công việc lặp lại làm bạn mòn dần.",
+          "en": "Delay from fear of change, or repetitive work wearing you down."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Quản lý tiền bằng thói quen đều đặn, thận trọng và thực tế.",
+          "en": "Managing money with regular, cautious, practical habits."
+        },
+        "rev": {
+          "vi": "Quá thận trọng nên bỏ lỡ cơ hội, hoặc cứng nhắc với cách quản lý cũ.",
+          "en": "Excess caution causes missed opportunity, or rigidity with old ways of managing."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn kiên định, thực tế và chịu khó, đáng tin với chính mình.",
+          "en": "You are steadfast, practical, and hard-working, someone you can rely on."
+        },
+        "rev": {
+          "vi": "Bạn ngại thay đổi và dễ chìm vào thói quen.",
+          "en": "You resist change and slip easily into habit."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Duy trì nhịp đều và kiểm tra thỉnh thoảng xem hướng đi còn đúng không.",
+        "en": "Keep a steady pace and check from time to time whether the direction is still right."
+      },
+      "rev": {
+        "vi": "Thử đổi một thói quen nhỏ để phá nếp mà không phá nền.",
+        "en": "Change one small habit to break the rut without breaking the base."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người đáng tin, kiên nhẫn, thực tế, giữ lời hứa; có thể chậm và khó thay đổi quan điểm.",
+        "en": "A reliable, patient, practical person who keeps promises; may be slow and hard to move from opinions."
+      },
+      "asAspect": {
+        "vi": "Mặt cần mẫn và bền bỉ trong bạn; hoặc mặt trì trệ và sợ rủi ro.",
+        "en": "The diligent, persistent side of you; or the stagnant, risk-averse side."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "p13",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 13,
+    "element": "earth",
+    "name": {
+      "vi": "Hoàng Hậu Tiền",
+      "en": "Queen of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "chu đáo",
+          "thực tế",
+          "nuôi dưỡng",
+          "sung túc"
+        ],
+        "en": [
+          "nurturing",
+          "practical",
+          "caring",
+          "abundance"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lo toan quá mức",
+          "phụ thuộc vật chất",
+          "bỏ bê bản thân",
+          "kiểm soát"
+        ],
+        "en": [
+          "overworry",
+          "materialism",
+          "self-neglect",
+          "control"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hoàng hậu ngồi trên ngai giữa vườn hoa sum suê, ôm đồng xu trong lòng, thỏ nhỏ bên cạnh: ấm áp, thực tế và chăm lo cho môi trường quanh mình.",
+        "en": "The queen sits on her throne in a lush garden, coin cradled in her lap, a small rabbit nearby: warm, practical, tending her surroundings."
+      },
+      "rev": {
+        "vi": "Chăm lo thành lo lắng quá mức, hoặc bạn quên bản thân; vật chất lấn át sự ấm áp.",
+        "en": "Care turns to overworry, or you neglect yourself; the material crowds out warmth."
+      }
+    },
+    "light": {
+      "vi": "Biết chăm lo cho người khác và giữ cuộc sống ngăn nắp, ổn định.",
+      "en": "Knows how to care for others and keep life orderly and stable."
+    },
+    "shadow": {
+      "vi": "Có thể ôm đồm, kiểm soát bằng sự chu đáo hoặc đánh giá giá trị theo vật chất.",
+      "en": "May overextend, control through caretaking, or measure worth by possessions."
+    },
+    "caution": {
+      "vi": "Lá là phẩm chất chăm sóc và thực tế, không nhất thiết là phụ nữ và không có nghĩa là giàu.",
+      "en": "The card is a quality of care and practicality; not necessarily a woman and not necessarily wealth."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ ấm áp, chăm sóc và ổn định, thể hiện bằng hành động.",
+          "en": "A warm, caring, stable relationship, expressed through action."
+        },
+        "rev": {
+          "vi": "Bạn chăm cho người khác mà bỏ quên mình, hoặc dùng sự chăm sóc để kiểm soát.",
+          "en": "You tend others while neglecting yourself, or use caretaking to control."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Quản lý khéo léo và quan tâm tới người trong nhóm; môi trường làm việc có điều hòa.",
+          "en": "Capable management that cares for team members; a balanced work environment."
+        },
+        "rev": {
+          "vi": "Làm quá nhiều việc cho người khác, hoặc việc nhà và việc công lấn nhau.",
+          "en": "Doing too much for others, or home and work duties colliding."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Quản lý tiền thực tế, có dự phòng và biết dùng cho điều quan trọng.",
+          "en": "Practical money management with reserves, spent on what matters."
+        },
+        "rev": {
+          "vi": "Lo lắng quá nhiều về tiền hoặc chi vì người khác đến kiệt sức.",
+          "en": "Excessive money worry or spending on others to the point of depletion."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn biết chăm sóc bản thân cả về thể chất lẫn môi trường sống.",
+          "en": "You know how to care for yourself, body and surroundings."
+        },
+        "rev": {
+          "vi": "Bạn đang cạn sức vì chăm lo, và cần để người khác đỡ.",
+          "en": "You are depleted from caregiving and need others to help."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Chăm cho môi trường sống và cho bản thân cùng lúc, không chỉ người khác.",
+        "en": "Tend your surroundings and yourself as well as others."
+      },
+      "rev": {
+        "vi": "Đặt một giới hạn rõ ràng với việc chăm sóc để giữ sức cho mình.",
+        "en": "Set one clear limit on caretaking to preserve your own energy."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người chu đáo, thực tế, giỏi lo liệu, thích cho người thân sự đầy đủ; có thể ôm đồm hoặc kiểm soát chi tiết.",
+        "en": "A caring, practical person, good at provisioning, who likes to give loved ones plenty; may overextend or control details."
+      },
+      "asAspect": {
+        "vi": "Khía cạnh biết chăm sóc và ổn định trong bạn; hoặc mặt ôm đồm, lo hết mọi thứ.",
+        "en": "The nurturing, steadying side of you; or the side that overcommits and worries over everything."
+      }
+    },
+    "notes": {
+      "vi": "Waite: rộng lượng, an toàn, tự do; Biddy Tarot: nuôi dưỡng, thực tế, chu cấp. Khi ngược, Biddy nêu tự chăm sóc và xung đột công việc-gia đình, không chỉ là mặt xấu; ta nêu cả hai.",
+      "en": "Waite: generous, secure, free; Biddy Tarot: nurturing, practical, providing. Reversed, Biddy cites self-care and work-home conflict, not merely a negative; we state both."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "p14",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "number": 14,
+    "element": "earth",
+    "name": {
+      "vi": "Quốc Vương Tiền",
+      "en": "King of Pentacles"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "ổn định",
+          "thành đạt",
+          "đáng tin",
+          "thận trọng"
+        ],
+        "en": [
+          "stability",
+          "achievement",
+          "dependability",
+          "prudence"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "tham vật chất",
+          "bảo thủ",
+          "cứng đầu",
+          "chỉ nhìn lợi ích"
+        ],
+        "en": [
+          "materialism",
+          "conservatism",
+          "stubbornness",
+          "profit-only thinking"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Nhà vua ngồi thoải mái giữa vườn nho, ngai khắc đầu bò, lâu đài phía sau: có nền tảng vững và sự thành đạt thực tế, đi cùng quyền kiểm soát.",
+        "en": "The king sits relaxed in a vine garden, throne carved with bulls, castle behind: solid foundations and practical success, with the authority to control."
+      },
+      "rev": {
+        "vi": "Thành công thành tham lam hoặc bảo thủ; coi mọi thứ qua giá trị vật chất.",
+        "en": "Success turns to greed or conservatism; seeing everything through material value."
+      }
+    },
+    "light": {
+      "vi": "Biết xây dựng sự thịnh vượng lâu dài bằng sự bền bỉ, thực tế và trách nhiệm.",
+      "en": "Builds lasting prosperity through persistence, practicality, and responsibility."
+    },
+    "shadow": {
+      "vi": "Có thể cứng đầu, bảo thủ và coi thành tựu hoặc tài sản là thước đo giá trị.",
+      "en": "Can be stubborn, conservative, and treat achievements or possessions as the measure of worth."
+    },
+    "caution": {
+      "vi": "Lá miêu tả phẩm chất, không bảo đảm giàu; đừng đồng nhất thành đạt với hạnh phúc.",
+      "en": "The card describes a quality, not guaranteed riches; do not equate success with happiness."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Đối tác đáng tin, hào phóng bằng hành động; có thể thiếu biểu lộ cảm xúc.",
+          "en": "A dependable partner, generous in deeds; may be sparing with emotional expression."
+        },
+        "rev": {
+          "vi": "Tình cảm bị đặt sau tiền bạc hoặc địa vị; hoặc cách kiểm soát vì tiền.",
+          "en": "Love placed behind money or status; or control through finances."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Vị trí quản lý vững, kiên trì xây dựng và có trách nhiệm.",
+          "en": "A secure leadership position, persistent building, and responsibility."
+        },
+        "rev": {
+          "vi": "Làm việc quá vì lợi nhuận, hoặc lãnh đạo cứng và không chịu đổi mới.",
+          "en": "Working too hard for profit, or rigid leadership resistant to innovation."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giữ tài chính ổn định bằng quản lý thực tế; tiết kiệm và lập kế hoạch cẩn thận.",
+          "en": "Keeping finances steady through practical management; careful saving and planning."
+        },
+        "rev": {
+          "vi": "Quá coi trọng của cải, tham hoặc dùng tiền để kiểm soát người khác.",
+          "en": "Overvaluing wealth, greed, or using money to control others."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy mình có nền vững và chịu trách nhiệm với điều đã xây.",
+          "en": "You feel grounded and responsible for what you have built."
+        },
+        "rev": {
+          "vi": "Bạn gắn giá trị bản thân với thành tích hoặc tài sản, nên lo khi mất chúng.",
+          "en": "You tie your worth to achievement or possessions, so fear losing them."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Củng cố nền tảng thực tế và nhớ đặt thời gian cho điều không đo được bằng tiền.",
+        "en": "Strengthen your practical foundations and set aside time for what money cannot measure."
+      },
+      "rev": {
+        "vi": "Hỏi xem tiền và địa vị đang phục vụ cuộc sống của bạn hay đang điều khiển nó.",
+        "en": "Ask whether money and status serve your life or run it."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người thành đạt, kiên định, thực tế, đáng tin về tiền và công việc; có thể bảo thủ và coi trọng vật chất.",
+        "en": "An established, steady, practical person reliable in money and work; may be conservative and materialistic."
+      },
+      "asAspect": {
+        "vi": "Mặt vững vàng và có trách nhiệm trong bạn; hoặc mặt cứng nhắc và hay đo giá trị bằng vật chất.",
+        "en": "The steady, responsible side of you; or the rigid side that measures value in material terms."
+      }
+    },
+    "notes": {
+      "vi": "Các nguồn đồng thuận: thịnh vượng, đáng tin, lãnh đạo; Biddy Tarot thêm khi ngược: bị ám ảnh của cải, cứng đầu. Waite nhấn năng lực kinh doanh, trí tuệ thực tế.",
+      "en": "Sources agree: prosperity, dependability, leadership; Biddy Tarot adds reversed: obsession with wealth, stubbornness. Waite stresses business and practical intelligence."
+    },
+    "review": "ai-draft"
+  }
+]

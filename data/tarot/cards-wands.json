@@ -1,0 +1,1744 @@
+[
+  {
+    "id": "w01",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 1,
+    "element": "fire",
+    "name": {
+      "vi": "Ace Gậy",
+      "en": "Ace of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "khởi đầu",
+          "cảm hứng",
+          "nhiệt huyết",
+          "tiềm năng",
+          "hạt giống ý tưởng"
+        ],
+        "en": [
+          "beginning",
+          "inspiration",
+          "drive",
+          "potential",
+          "seed of an idea"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "trì hoãn",
+          "hứng thú nguội",
+          "ý tưởng chưa thành hình",
+          "cạn năng lượng"
+        ],
+        "en": [
+          "delay",
+          "fading interest",
+          "half-formed idea",
+          "low energy"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bàn tay từ đám mây đưa ra cây gậy đang nảy lộc: một tia hứng khởi hay cơ hội vừa xuất hiện, chờ bạn nắm lấy.",
+        "en": "A hand from a cloud offers a budding wand: a spark of inspiration or an opening has just appeared, waiting for you to take it."
+      },
+      "rev": {
+        "vi": "Cây gậy vẫn còn đó nhưng chưa ai cầm: ý tưởng thiếu lực đẩy, hoặc bạn đang trì hoãn không đáng có.",
+        "en": "The wand is there but nobody grips it: the idea lacks a push, or you are putting it off."
+      }
+    },
+    "light": {
+      "vi": "Năng lượng mới và sự sẵn sàng bắt đầu; ý tưởng này có sức sống thật nếu bạn hành động sớm.",
+      "en": "Fresh energy and readiness to start; the idea has real life in it if you act early."
+    },
+    "shadow": {
+      "vi": "Lửa bùng nhanh cũng tắt nhanh: dễ hào hứng lúc đầu rồi bỏ dở khi việc cần kiên trì.",
+      "en": "Fire flares fast and dies fast: easy to be thrilled at first and drop it once it needs persistence."
+    },
+    "caution": {
+      "vi": "Đây là cơ hội và tiềm năng chứ chưa phải kết quả; lá không nói ý tưởng sẽ thành công.",
+      "en": "This is an opening and a potential, not an outcome; the card does not say the idea will succeed."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một rung động mới, sự hào hứng muốn tìm hiểu ai đó; cần thời gian để biết nó có bền không.",
+          "en": "A fresh spark, eagerness to know someone; it takes time to see if it lasts."
+        },
+        "rev": {
+          "vi": "Hứng thú chưa đủ để bắt đầu, hoặc năng lượng tình cảm đang yếu và thiếu chủ động.",
+          "en": "Interest is not enough to start, or romantic energy is low and passive."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Một ý tưởng, dự án hay vai trò mới đang mở ra; hợp để thử sức.",
+          "en": "A new idea, project or role is opening; a good moment to try."
+        },
+        "rev": {
+          "vi": "Dự án khó cất cánh vì thiếu kế hoạch, thiếu động lực hoặc thời điểm chưa chín.",
+          "en": "The project struggles to launch for lack of plan, drive or ripeness."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có thể có hướng kiếm thu nhập mới; chỉ nên xem là khởi điểm cần thử nghiệm nhỏ trước.",
+          "en": "A new income angle may appear; treat it as a starting point and test small first."
+        },
+        "rev": {
+          "vi": "Kế hoạch tài chính mới bị chững vì chưa rõ ràng hoặc thiếu theo đuổi đến cùng.",
+          "en": "A new money plan stalls from vagueness or lack of follow-through."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang có một ý muốn làm gì đó mới và thấy người sáng lên khi nghĩ tới nó.",
+          "en": "You have an urge to start something new and light up when you think of it."
+        },
+        "rev": {
+          "vi": "Bạn có ý tưởng nhưng cứ gác lại, rồi tự hỏi sao mình không có động lực.",
+          "en": "You have an idea but keep shelving it, then wonder why the drive is missing."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Làm một bước nhỏ, cụ thể ngay trong tuần này để ý tưởng không nguội đi.",
+        "en": "Take one small concrete step this week so the idea does not cool."
+      },
+      "rev": {
+        "vi": "Tìm xem điều gì đang chặn, rồi chọn một việc nhỏ làm lại từ đầu.",
+        "en": "Find what is blocking you, then pick one small task to restart."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "w02",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 2,
+    "element": "fire",
+    "name": {
+      "vi": "Hai Gậy",
+      "en": "Two of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "lập kế hoạch",
+          "lựa chọn",
+          "tầm nhìn",
+          "quyết định",
+          "tầm xa"
+        ],
+        "en": [
+          "planning",
+          "choice",
+          "vision",
+          "decision",
+          "long view"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "sợ thay đổi",
+          "kế hoạch dở dang",
+          "ở yên vùng an toàn",
+          "do dự"
+        ],
+        "en": [
+          "fear of change",
+          "unfinished plans",
+          "comfort zone",
+          "hesitation"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người đứng trên lan can lâu đài, tay cầm quả cầu, nhìn ra biển: bạn đã có chút thành tựu và đang cân nhắc bước lớn hơn.",
+        "en": "A figure on a castle wall holds a globe and looks out to sea: you already have something and are weighing a bigger step."
+      },
+      "rev": {
+        "vi": "Người ấy vẫn đứng trên tường: kế hoạch có sẵn nhưng nỗi sợ hoặc sự thoải mái giữ bạn ở lại.",
+        "en": "The figure still stands on the wall: plans exist but fear or comfort keeps you in place."
+      }
+    },
+    "light": {
+      "vi": "Tầm nhìn rộng và khả năng chọn hướng; bạn có nền để mở rộng.",
+      "en": "Wide vision and the ability to pick a direction; you have a base to expand from."
+    },
+    "shadow": {
+      "vi": "Quá thoải mái với cái đang có, hoặc cân nhắc mãi mà không bước ra.",
+      "en": "Too comfortable with what you have, or deliberating forever without stepping out."
+    },
+    "caution": {
+      "vi": "Lá nói về lúc chọn hướng, không nói hướng nào đúng; cần thông tin cụ thể trước khi quyết.",
+      "en": "The card shows the moment of choosing, not which way is right; get concrete information before deciding."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cân nhắc hướng đi chung hoặc mở rộng thế giới ngoài mối quan hệ.",
+          "en": "Weighing a shared direction, or widening life beyond the relationship."
+        },
+        "rev": {
+          "vi": "Sợ bước tiếp hoặc hai người nhìn hai hướng khác nhau mà chưa nói ra.",
+          "en": "Fear of the next step, or two people facing different ways without saying so."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Đang lập kế hoạch mở rộng, cân nhắc vị trí hay hướng đi nghề mới.",
+          "en": "Planning expansion or weighing a new role or path."
+        },
+        "rev": {
+          "vi": "Kế hoạch thiếu tính toán, hoặc ngại rời khỏi vị trí quen thuộc.",
+          "en": "A plan with weak calculation, or reluctance to leave the familiar spot."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Bạn có vốn nhất định để cân nhắc đầu tư thời gian, công sức; cần ước lượng rủi ro kỹ.",
+          "en": "You have some base to weigh investing time and effort; estimate risk carefully."
+        },
+        "rev": {
+          "vi": "Né quyết định tài chính vì sợ rủi ro, hoặc lập kế hoạch thiếu số liệu.",
+          "en": "Avoiding money decisions out of fear of risk, or planning without figures."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đã có chút nền và đang nhìn xem bước lớn tiếp theo là gì.",
+          "en": "You have a bit of a base and are looking at what the next big step is."
+        },
+        "rev": {
+          "vi": "Bạn biết mình muốn gì nhưng cứ ở lại chỗ quen vì chưa dám bước.",
+          "en": "You know what you want but stay in the familiar spot because you have not dared to step."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Viết ra hai hoặc ba hướng, chọn một tiêu chí rồi đặt hạn quyết định.",
+        "en": "Write down two or three options, pick one criterion and set a decision deadline."
+      },
+      "rev": {
+        "vi": "Gọi tên nỗi sợ cụ thể, rồi thử một bước nhỏ ngoài vùng quen thuộc.",
+        "en": "Name the specific fear, then try one small step outside the familiar."
+      }
+    },
+    "notes": {
+      "vi": "Biddy Tarot, Labyrinthos: lập kế hoạch/ chọn hướng (đa số, đã theo). Learn Tarot đọc là quyền lực cá nhân và sự táo bạo. Waite gốc nghiêng về giàu sang kèm nỗi buồn, ít dùng ngày nay.",
+      "en": "Biddy Tarot and Labyrinthos: planning and choosing a direction (majority, followed). Learn Tarot reads personal power and boldness. Waite's original leans to wealth with melancholy, little used now."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w03",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 3,
+    "element": "fire",
+    "name": {
+      "vi": "Ba Gậy",
+      "en": "Three of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "mở rộng",
+          "chờ kết quả",
+          "nhìn xa",
+          "hợp tác ngoài xa",
+          "tiến triển"
+        ],
+        "en": [
+          "expansion",
+          "awaiting results",
+          "foresight",
+          "distant ventures",
+          "progress"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "trì hoãn",
+          "trở ngại",
+          "kế hoạch lỡ nhịp",
+          "thiếu tầm nhìn"
+        ],
+        "en": [
+          "delays",
+          "obstacles",
+          "plans off schedule",
+          "short sight"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người đứng quay lưng trên vách đá, nhìn các thuyền ra khơi: bạn đã gieo việc và đang chờ nó trở về.",
+        "en": "A figure with back turned on a cliff watches ships sail out: you have set things going and wait for their return."
+      },
+      "rev": {
+        "vi": "Thuyền chưa về hoặc đi lạc hướng: trì hoãn, thông tin chậm, hoặc kỳ vọng lệch với thực tế.",
+        "en": "The ships are late or off course: delays, slow news, or expectations out of step with reality."
+      }
+    },
+    "light": {
+      "vi": "Kế hoạch đã chạy và có tầm nhìn xa; đây là lúc kiên nhẫn theo dõi và mở rộng.",
+      "en": "The plan is running and has long vision; time to be patient and extend."
+    },
+    "shadow": {
+      "vi": "Sốt ruột, hoặc đặt cược quá nhiều vào thứ nằm ngoài tầm kiểm soát của bạn.",
+      "en": "Impatience, or staking too much on what is outside your control."
+    },
+    "caution": {
+      "vi": "Chờ đợi không có nghĩa là thụ động; lá không hứa các thuyền sẽ về đúng hẹn.",
+      "en": "Waiting is not passivity; the card does not promise the ships return on time."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ từ xa hoặc đang chờ đối phương; nhìn về tương lai chung.",
+          "en": "Long distance or waiting on the other person; looking toward a shared future."
+        },
+        "rev": {
+          "vi": "Khoảng cách, chờ đợi dài khiến cả hai mệt; kỳ vọng và thực tế chưa khớp.",
+          "en": "Distance and long waiting wear both down; expectations and reality do not match."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Công việc có yếu tố quốc tế hoặc dài hạn, đang mở rộng; cần kiên nhẫn.",
+          "en": "Work with international or long-term reach, expanding; needs patience."
+        },
+        "rev": {
+          "vi": "Dự án lỡ tiến độ, đối tác chậm, hoặc mở rộng quá sớm.",
+          "en": "Project behind schedule, a slow partner, or expanding too early."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Việc bạn đầu tư trước đó có thể dần có kết quả; nên theo dõi thay vì can thiệp liên tục.",
+          "en": "Earlier effort may slowly pay off; monitor rather than meddle."
+        },
+        "rev": {
+          "vi": "Lợi nhuận chậm hơn kỳ vọng; đừng chi tiêu trước khi tiền về.",
+          "en": "Returns slower than hoped; do not spend before it arrives."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đã gieo việc và đang kiên nhẫn chờ, đồng thời nghĩ xa hơn.",
+          "en": "You have set things in motion and wait patiently while thinking further ahead."
+        },
+        "rev": {
+          "vi": "Bạn sốt ruột vì việc chậm hơn dự tính và bắt đầu nghi ngờ cả kế hoạch.",
+          "en": "You grow impatient as things run slower than planned and start doubting the plan itself."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đã gieo thì hãy kiên nhẫn, đồng thời chuẩn bị bước tiếp thay vì ngồi chờ.",
+        "en": "You have sown, so be patient, and prepare the next step rather than just wait."
+      },
+      "rev": {
+        "vi": "Kiểm lại kế hoạch có hở ở đâu, liên hệ lại bên liên quan để biết tiến độ thật.",
+        "en": "Check where the plan leaks and contact the people involved for real progress."
+      }
+    },
+    "notes": {
+      "vi": "Waite: sức mạnh vững, thương mại; ngược là hết khó khăn. Đa số hiện đại: mở rộng, nhìn xa, chờ kết quả; ngược là trì hoãn. Đã theo hiện đại; yếu tố du lịch/ kinh doanh xa chỉ là biến thể.",
+      "en": "Waite: established strength and trade; reversed ends troubles. Most modern sources: expansion, foresight, awaiting results; reversed means delay. Modern followed; distant travel/trade is a variant only."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w04",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 4,
+    "element": "fire",
+    "name": {
+      "vi": "Bốn Gậy",
+      "en": "Four of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "ăn mừng",
+          "ổn định",
+          "cộng đồng",
+          "mái nhà",
+          "cột mốc"
+        ],
+        "en": [
+          "celebration",
+          "stability",
+          "community",
+          "home",
+          "milestone"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bất ổn nhà cửa",
+          "thiếu gắn kết",
+          "ăn mừng sớm",
+          "căng thẳng nền móng"
+        ],
+        "en": [
+          "home instability",
+          "weak bonds",
+          "premature celebration",
+          "shaky foundations"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bốn cây gậy dựng cổng hoa, người nhảy múa bên dưới và lâu đài phía sau: một cột mốc đáng ăn mừng cùng người thân.",
+        "en": "Four wands carry a floral canopy, people dance beneath and a castle stands behind: a milestone worth celebrating together."
+      },
+      "rev": {
+        "vi": "Cổng hoa vẫn dựng nhưng nền chưa chắc: căng thẳng gia đình, thiếu người chung vui hoặc vội ăn mừng.",
+        "en": "The canopy stands but the base is shaky: family tension, nobody to share it with, or celebrating too soon."
+      }
+    },
+    "light": {
+      "vi": "Nền móng vững và cảm giác thuộc về; thành quả có người cùng chia sẻ.",
+      "en": "Solid ground and belonging; results are shared."
+    },
+    "shadow": {
+      "vi": "Ngưng lại ở đây quá lâu có thể thành tự mãn, hoặc niềm vui chỉ là vẻ bề ngoài.",
+      "en": "Lingering here can become complacency, or the joy may be just surface."
+    },
+    "caution": {
+      "vi": "Lá nói về cột mốc, không hứa mọi chuyện sẽ yên; đừng bỏ qua việc còn dở sau ăn mừng.",
+      "en": "It marks a milestone, not lasting calm; do not skip unfinished work after the party."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Bước tiến chính thức của mối quan hệ như sống chung, đính hôn hay gặp gia đình.",
+          "en": "A formal step such as moving in, engagement or meeting family."
+        },
+        "rev": {
+          "vi": "Mối quan hệ thiếu nền chắc, hoặc xung đột gia đình làm hai người căng.",
+          "en": "Weak foundation, or family conflict straining the pair."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Hoàn thành một cột mốc và được ghi nhận bởi nhóm.",
+          "en": "A milestone reached and acknowledged by the team."
+        },
+        "rev": {
+          "vi": "Nhóm lục đục hoặc chốt việc chưa chắc đã ăn mừng.",
+          "en": "The team is shaky, or you celebrate before the work is secure."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tình hình tài chính nhà cửa ổn hơn; có thể cân nhắc bước mua sắm lớn có tính toán.",
+          "en": "Household finances steadier; a considered big purchase may be on the table."
+        },
+        "rev": {
+          "vi": "Chi tiêu cho lễ hội hay nhà cửa vượt khả năng; nền tài chính chưa vững.",
+          "en": "Spending on events or home beyond means; finances not yet solid."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang thấy yên ổn và muốn ăn mừng cùng những người thân thuộc.",
+          "en": "You feel settled and want to celebrate with familiar people."
+        },
+        "rev": {
+          "vi": "Bạn thấy mình lạc chỗ ở nhà hoặc nhóm quen, dù ngoài mặt vẫn vui.",
+          "en": "You feel out of place at home or in your usual circle, though outwardly cheerful."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Tổ chức một dịp nhỏ để ghi nhận thành quả, rồi quay lại việc tiếp theo.",
+        "en": "Mark the achievement with something small, then return to the next task."
+      },
+      "rev": {
+        "vi": "Củng cố nền tảng trước: nói chuyện thẳng với người trong nhà hoặc nhóm.",
+        "en": "Strengthen the base first: speak frankly with household or team."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Waite giữ nguyên nghĩa tốt (thịnh vượng); Biddy/Labyrinthos đọc là ăn mừng riêng tư hoặc nền bất ổn. Ở đây theo hiện đại.",
+      "en": "Reversed: Waite keeps the happy meaning; Biddy and Labyrinthos read private celebration or shaky foundation. Modern followed here."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w05",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 5,
+    "element": "fire",
+    "name": {
+      "vi": "Năm Gậy",
+      "en": "Five of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "xung đột",
+          "cạnh tranh",
+          "bất đồng",
+          "hỗn độn",
+          "thử sức"
+        ],
+        "en": [
+          "conflict",
+          "competition",
+          "disagreement",
+          "chaos",
+          "testing"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "né tránh va chạm",
+          "xung đột âm ỉ",
+          "hòa giải",
+          "kiệt sức vì tranh cãi"
+        ],
+        "en": [
+          "avoiding clashes",
+          "simmering conflict",
+          "resolution",
+          "worn out by arguing"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Năm người mỗi người một gậy, đánh nhau lộn xộn, không có người thắng rõ: nhiều ý kiến và cái tôi va vào nhau.",
+        "en": "Five figures each swing a staff in a muddle with no clear winner: many views and egos colliding."
+      },
+      "rev": {
+        "vi": "Cuộc cãi lắng xuống hoặc bị né: có thể là hòa giải, cũng có thể là mâu thuẫn bị đẩy xuống ngầm.",
+        "en": "The fight cools or is dodged: this may be resolution, or conflict pushed underground."
+      }
+    },
+    "light": {
+      "vi": "Cạnh tranh lành mạnh có thể làm bạn sắc hơn và bộc lộ khác biệt thật.",
+      "en": "Healthy rivalry can sharpen you and bring real differences into the open."
+    },
+    "shadow": {
+      "vi": "Cãi vì cái tôi, tốn sức mà không đi tới đâu; mọi người cùng mệt.",
+      "en": "Arguing from ego burns energy and goes nowhere; everyone tires."
+    },
+    "caution": {
+      "vi": "Hình ảnh là hỗn loạn chứ chưa hẳn thù địch; đôi khi chỉ là thiếu phối hợp, không phải ác ý.",
+      "en": "The image is disorder rather than hostility; often it is poor coordination, not malice."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Va chạm, bất đồng thường xuyên; cần nói rõ nhu cầu thay vì thắng thua.",
+          "en": "Frequent friction; state needs plainly rather than aim to win."
+        },
+        "rev": {
+          "vi": "Cãi vặt bị dồn nén, hoặc cả hai tránh nói điều thật.",
+          "en": "Bottled-up squabbles, or both avoiding the real talk."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Môi trường cạnh tranh, nhiều ý kiến trái chiều; cần làm rõ vai trò.",
+          "en": "A competitive setting with clashing opinions; clarify roles."
+        },
+        "rev": {
+          "vi": "Xung đột trong nhóm âm ỉ hoặc được dàn xếp; nên có người điều phối.",
+          "en": "Team conflict simmering or being settled; someone should coordinate."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Tranh giành nguồn lực hoặc không thống nhất trong chi tiêu chung.",
+          "en": "Competing for resources or disagreeing over shared spending."
+        },
+        "rev": {
+          "vi": "Né bàn chuyện tiền vì sợ cãi; vấn đề không tự mất đi.",
+          "en": "Avoiding money talk to avoid a fight; the issue will not vanish."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang bị kéo vào nhiều ý kiến trái nhau, cả bên ngoài lẫn trong đầu.",
+          "en": "You are pulled between clashing opinions, outside and inside your head."
+        },
+        "rev": {
+          "vi": "Bạn né tranh cãi để yên thân, hoặc mệt vì những xung đột kéo dài.",
+          "en": "You dodge arguments to keep peace, or are tired from long-running conflict."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nêu rõ bạn muốn gì, nghe người kia, và đặt chung một mục tiêu.",
+        "en": "State what you want, listen to the other side and set a shared aim."
+      },
+      "rev": {
+        "vi": "Chọn một cuộc nói chuyện cần thiết thay vì để nó âm ỉ.",
+        "en": "Choose the one conversation that needs to happen instead of letting it fester."
+      }
+    },
+    "notes": {
+      "vi": "Waite: trận giả, cạnh tranh mưu sinh; hiện đại: xung đột, bất đồng. Ngược chia: né tránh vs hòa giải. Cân bằng bằng cách nêu cả hai.",
+      "en": "Waite: mock battle, the struggle for livelihood; modern: conflict, disagreement. Reversed splits: avoiding vs resolving. Both stated."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w06",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 6,
+    "element": "fire",
+    "name": {
+      "vi": "Sáu Gậy",
+      "en": "Six of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "chiến thắng",
+          "công nhận",
+          "tự tin",
+          "thành tựu",
+          "được ủng hộ"
+        ],
+        "en": [
+          "victory",
+          "recognition",
+          "confidence",
+          "achievement",
+          "public support"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "cái tôi lớn",
+          "thất bại công khai",
+          "thiếu ghi nhận",
+          "tự nghi ngờ"
+        ],
+        "en": [
+          "inflated ego",
+          "public setback",
+          "no recognition",
+          "self-doubt"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người cưỡi ngựa đội vòng nguyệt quế, cầm gậy phủ vòng hoa, đám đông đi bộ xung quanh: thành tựu được thấy và ghi nhận.",
+        "en": "A rider wearing a laurel wreath with a garlanded wand, crowd on foot around: an achievement seen and acknowledged."
+      },
+      "rev": {
+        "vi": "Vinh quang chưa đến hoặc bị mất: không được ghi nhận, hoặc thất bại diễn ra nơi đông người.",
+        "en": "Glory is missing or lost: no recognition, or a failure in public view."
+      }
+    },
+    "light": {
+      "vi": "Thành quả thật được thừa nhận, tạo đà và niềm tin.",
+      "en": "Real results are acknowledged, giving momentum and confidence."
+    },
+    "shadow": {
+      "vi": "Phụ thuộc vào sự khen của người khác, hoặc kiêu ngạo khi đứng trên cao.",
+      "en": "Depending on others' praise, or arrogance at the height."
+    },
+    "caution": {
+      "vi": "Chiến thắng này có thể ngắn ngủi; đỉnh cao cũng kéo theo kỳ vọng và sự soi xét.",
+      "en": "This win can be brief; height brings expectations and scrutiny."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cảm giác tự hào về mối quan hệ hoặc bạn đang thu hút sự chú ý tích cực.",
+          "en": "Pride in the relationship, or you are drawing positive attention."
+        },
+        "rev": {
+          "vi": "Cạnh tranh cái tôi trong cặp đôi, hoặc thấy mình không được trân trọng.",
+          "en": "Ego rivalry within the pair, or feeling unappreciated."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Được ghi nhận, thăng tiến hoặc hoàn thành việc nổi bật.",
+          "en": "Recognised, promoted or finishing something visible."
+        },
+        "rev": {
+          "vi": "Công lao không được thấy, hoặc thất bại công khai làm lung lay uy tín.",
+          "en": "Effort goes unseen, or a public failure dents your standing."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Thành quả tài chính từ nỗ lực rõ ràng; nên giữ khiêm tốn trong chi tiêu.",
+          "en": "Financial results from visible effort; stay modest in spending."
+        },
+        "rev": {
+          "vi": "Kỳ vọng thu nhập chưa đạt, hoặc chi để chứng tỏ.",
+          "en": "Income below hopes, or spending to prove yourself."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn vừa làm được việc khó và cho phép mình tự hào một chút.",
+          "en": "You just did something hard and allow yourself a little pride."
+        },
+        "rev": {
+          "vi": "Bạn nghi ngờ thành tích của mình vì chưa ai khen, hoặc sợ bị tụt khỏi vị trí.",
+          "en": "You doubt your achievement because nobody praised it, or fear slipping from your spot."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Ghi nhận cả đội, rồi dùng đà này cho việc kế tiếp.",
+        "en": "Credit the whole team, then use the momentum for the next job."
+      },
+      "rev": {
+        "vi": "Tự đo giá trị bằng chuẩn của mình thay vì chờ ai khen.",
+        "en": "Judge your worth by your own standard instead of waiting for praise."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Waite nghiêng về sợ hãi, phản bội, trì hoãn; hiện đại đọc là thiếu ghi nhận, tự phụ hoặc thành công riêng tư. Đã theo hiện đại.",
+      "en": "Reversed: Waite leans to fear, disloyalty and delay; modern reads missing recognition, ego or private success. Modern followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w07",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 7,
+    "element": "fire",
+    "name": {
+      "vi": "Bảy Gậy",
+      "en": "Seven of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "giữ lập trường",
+          "bảo vệ",
+          "kiên trì",
+          "thử thách",
+          "thế thượng phong"
+        ],
+        "en": [
+          "holding ground",
+          "defence",
+          "persistence",
+          "challenge",
+          "advantage"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "kiệt sức",
+          "bỏ cuộc",
+          "bị áp đảo",
+          "phòng thủ quá mức"
+        ],
+        "en": [
+          "exhaustion",
+          "giving up",
+          "overwhelm",
+          "over-defensiveness"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người đứng trên đồi dùng gậy chống sáu cây từ dưới đâm lên: bạn đang giữ vị thế của mình trước nhiều áp lực.",
+        "en": "A figure on a hill fends off six wands thrusting from below: you are defending your position against many pressures."
+      },
+      "rev": {
+        "vi": "Người đứng trên đồi chùn bước: bạn mệt, bị áp đảo, hoặc đang đánh nhiều trận không cần thiết.",
+        "en": "The defender wavers: you are tired, overwhelmed, or fighting battles that need not be fought."
+      }
+    },
+    "light": {
+      "vi": "Bạn có lợi thế cao hơn và đủ can đảm bảo vệ điều quan trọng.",
+      "en": "You hold the high ground and the nerve to defend what matters."
+    },
+    "shadow": {
+      "vi": "Thấy ai cũng là đối thủ; phòng thủ quá mức làm bạn cô lập.",
+      "en": "Seeing everyone as a rival; heavy defence isolates you."
+    },
+    "caution": {
+      "vi": "Hãy xét xem điều mình đang giữ có đáng; kiên trì khác với cố chấp.",
+      "en": "Ask whether what you defend is worth it; persistence is not stubbornness."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Bảo vệ mối quan hệ trước chỉ trích bên ngoài, hoặc phải đứng về lập trường của mình.",
+          "en": "Defending the relationship from outside criticism, or holding your own position."
+        },
+        "rev": {
+          "vi": "Dễ nổi giận, thấy bị tấn công trong mối quan hệ, hoặc muốn buông.",
+          "en": "Quick to anger, feeling attacked in the relationship, or ready to let go."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Cạnh tranh gay gắt, bạn đang giữ vị thế nhờ kỹ năng.",
+          "en": "Fierce competition; you hold your place through skill."
+        },
+        "rev": {
+          "vi": "Kiệt sức vì liên tục chống đỡ; xem lại có nên tiếp tục trận này.",
+          "en": "Worn down by constant defence; reconsider whether to fight on."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giữ vững nguồn thu trước sức ép; không cần chi để thắng.",
+          "en": "Hold income steady under pressure; no need to spend to win."
+        },
+        "rev": {
+          "vi": "Áp lực tài chính làm bạn mất bình tĩnh và khó chọn cách nào.",
+          "en": "Money pressure shakes your calm and your choices."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang giữ lập trường và biết rõ mình không muốn nhượng điều gì.",
+          "en": "You are holding a position and know what you will not give up."
+        },
+        "rev": {
+          "vi": "Bạn mệt vì phải giải thích và bảo vệ mình hoài, và có lúc muốn bỏ cho xong.",
+          "en": "You are tired of explaining and defending yourself and sometimes want to drop it all."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói rõ giới hạn và chọn đúng trận cần đứng lại.",
+        "en": "State your limits and pick the fights worth standing for."
+      },
+      "rev": {
+        "vi": "Nghỉ, nhờ hỗ trợ, buông những trận không quan trọng.",
+        "en": "Rest, ask for help, drop the fights that do not matter."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "w08",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 8,
+    "element": "fire",
+    "name": {
+      "vi": "Tám Gậy",
+      "en": "Eight of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tốc độ",
+          "tin tức",
+          "chuyển động",
+          "hành động nhanh",
+          "thông suốt"
+        ],
+        "en": [
+          "speed",
+          "news",
+          "movement",
+          "swift action",
+          "clear path"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "trì hoãn",
+          "vội vàng",
+          "rối ren",
+          "bị chặn",
+          "chậm lại"
+        ],
+        "en": [
+          "delay",
+          "rushing",
+          "confusion",
+          "blocked",
+          "slowdown"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Tám cây gậy bay chéo trên trời quang, không có ai cầm: mọi việc bắt đầu chuyển nhanh, theo một hướng.",
+        "en": "Eight wands fly across a clear sky with no one holding them: things start to move fast in one direction."
+      },
+      "rev": {
+        "vi": "Các cây gậy rối hoặc rơi xuống: bạn vội, tin tức lộn xộn, hoặc việc bị chặn giữa chừng.",
+        "en": "The wands tangle or fall: rushing, scrambled news, or work blocked halfway."
+      }
+    },
+    "light": {
+      "vi": "Việc thông suốt, liên lạc nhanh, đà tiến rõ rệt.",
+      "en": "Things flow, communication is quick, momentum is clear."
+    },
+    "shadow": {
+      "vi": "Nhanh quá thì sót chi tiết; không kịp kiểm soát hướng đi.",
+      "en": "Too fast and details slip; direction may get away from you."
+    },
+    "caution": {
+      "vi": "Lá nói về tốc độ chứ không về hướng đến; kiểm tra mục tiêu trước khi tăng tốc.",
+      "en": "It describes speed, not destination; check the target before accelerating."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ tiến nhanh hoặc tin nhắn qua lại dồn dập; nên để cảm xúc theo kịp.",
+          "en": "The relationship moves fast or messages fly; let feelings keep pace."
+        },
+        "rev": {
+          "vi": "Quá vội trong tình cảm, hoặc liên lạc bị tắc, hiểu lầm vì nhắn nhanh.",
+          "en": "Rushing romance, or blocked contact and misreads from quick messaging."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Công việc dồn dập, có thông tin hoặc cơ hội đến nhanh.",
+          "en": "Work speeds up with fresh news or openings."
+        },
+        "rev": {
+          "vi": "Lịch gấp gây sai sót, kế hoạch bị trễ không rõ lý do.",
+          "en": "A rushed schedule causes errors, or plans delay for unclear reasons."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giao dịch hoặc dòng thu chi thông suốt; chậm một nhịp để xác minh.",
+          "en": "Transactions flow; slow down once to verify."
+        },
+        "rev": {
+          "vi": "Quyết định tiền vội vàng hoặc thanh toán bị trễ, bị kẹt.",
+          "en": "Hasty money decisions, or payments late and stuck."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn muốn ra quyết định nhanh và thấy mọi việc đang khớp lại.",
+          "en": "You want to decide quickly and see things falling into place."
+        },
+        "rev": {
+          "vi": "Bạn bị đẩy đi nhanh hơn mức mình thoải mái, hoặc chờ trong sốt ruột.",
+          "en": "You are pushed faster than you are comfortable with, or wait restlessly."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Tận dụng nhịp này để hoàn tất việc tồn đọng, nhưng kiểm tra kỹ chi tiết.",
+        "en": "Use this pace to finish backlog, but check details."
+      },
+      "rev": {
+        "vi": "Chậm lại, sắp xếp ưu tiên, rồi tăng tốc một việc duy nhất.",
+        "en": "Slow down, rank priorities, then speed up one thing."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Waite là ghen tuông, cãi vã; hiện đại là chậm trễ, vội, rối. Đã theo hiện đại.",
+      "en": "Reversed: Waite gives jealousy and quarrels; modern gives delay, rushing, tangle. Modern followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w09",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 9,
+    "element": "fire",
+    "name": {
+      "vi": "Chín Gậy",
+      "en": "Nine of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "kiên cường",
+          "cảnh giác",
+          "sức bền",
+          "vết thương cũ",
+          "cố gắng lần cuối"
+        ],
+        "en": [
+          "resilience",
+          "wariness",
+          "stamina",
+          "old wounds",
+          "last push"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "kiệt sức",
+          "đa nghi",
+          "bỏ cuộc sát đích",
+          "tự vệ quá mức"
+        ],
+        "en": [
+          "burnout",
+          "suspicion",
+          "quitting near the end",
+          "excess guard"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người băng đầu, tựa vào cây gậy, sau lưng tám gậy dựng như hàng rào: đã qua nhiều trận, còn một đoạn nữa.",
+        "en": "A bandaged figure leans on a wand, eight more stand behind like a fence: many battles passed, one stretch left."
+      },
+      "rev": {
+        "vi": "Bạn mệt đến mức nghi ngờ mọi thứ, hoặc đã định bỏ khi gần xong.",
+        "en": "So tired you doubt everything, or about to quit when nearly done."
+      }
+    },
+    "light": {
+      "vi": "Sức bền và kinh nghiệm từ những lần vấp; bạn gần đến đích.",
+      "en": "Stamina and experience from past knocks; you are close to the end."
+    },
+    "shadow": {
+      "vi": "Cảnh giác đến mức khó tin ai, mang vết cũ vào mọi tình huống mới.",
+      "en": "Guarded to the point of trusting no one, carrying old wounds into new situations."
+    },
+    "caution": {
+      "vi": "Đây là dấu hiệu cần nghỉ, không phải bắt buộc cố thêm; cố gắng mãi có cái giá thực.",
+      "en": "A sign to rest, not to push on blindly; constant effort has a real cost."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Vẫn giữ mối quan hệ dù từng tổn thương; cần lòng tin chậm rãi.",
+          "en": "Staying in the relationship despite past hurt; trust needs to come slowly."
+        },
+        "rev": {
+          "vi": "Đề phòng quá mức làm người kia không lại gần được.",
+          "en": "Excess guard keeps the other from getting close."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Sắp xong việc khó, cần thêm một nỗ lực nữa.",
+          "en": "A hard job is nearly done; one more push."
+        },
+        "rev": {
+          "vi": "Kiệt sức, nên xin hỗ trợ trước khi hỏng việc.",
+          "en": "Burnout; seek help before it breaks the work."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giữ lại quỹ dự phòng sau giai đoạn khó.",
+          "en": "Keep reserves after a tough stretch."
+        },
+        "rev": {
+          "vi": "Căng thẳng tài chính làm bạn đa nghi hoặc chi tiêu vì lo.",
+          "en": "Money stress breeds suspicion or worry spending."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn mệt nhưng vẫn không chịu bỏ, vì đã đi quá xa để quay lại.",
+          "en": "You are tired but will not quit, having come too far to turn back."
+        },
+        "rev": {
+          "vi": "Bạn đề phòng mọi thứ và khó tin người sau những lần bị tổn thương.",
+          "en": "You guard against everything and trust little after past hurts."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nghỉ thật sự ngắn rồi hoàn tất đoạn cuối; đừng bỏ khi còn gần đích.",
+        "en": "Take a real short rest and finish the last stretch; do not quit this close."
+      },
+      "rev": {
+        "vi": "Cho phép mình nghỉ và nhận hỗ trợ trước khi đánh giá lại.",
+        "en": "Let yourself rest and accept help before reassessing."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "w10",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 10,
+    "element": "fire",
+    "name": {
+      "vi": "Mười Gậy",
+      "en": "Ten of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "gánh nặng",
+          "trách nhiệm",
+          "quá tải",
+          "nỗ lực",
+          "sắp xong"
+        ],
+        "en": [
+          "burden",
+          "responsibility",
+          "overload",
+          "effort",
+          "nearly there"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "buông gánh",
+          "ủy thác",
+          "kiệt sức",
+          "sụp đổ",
+          "từ chối bớt việc"
+        ],
+        "en": [
+          "dropping the load",
+          "delegating",
+          "burnout",
+          "collapse",
+          "refusing to share work"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người cúi gập vác mười cây gậy, hướng về thị trấn ở phía trước: bạn ôm quá nhiều việc dù đích đã gần.",
+        "en": "A figure bent double carries ten wands toward a town ahead: you carry too much though the goal is near."
+      },
+      "rev": {
+        "vi": "Gánh được đặt xuống, theo hai hướng: bạn ủy thác và nhẹ đi, hoặc quá tải buộc bạn phải dừng.",
+        "en": "The load comes down, in two ways: you delegate and feel lighter, or overload forces a stop."
+      }
+    },
+    "light": {
+      "vi": "Bạn đang làm một việc lớn thật; đích đã ở trong tầm mắt.",
+      "en": "You are doing something genuinely big; the goal is in sight."
+    },
+    "shadow": {
+      "vi": "Ôm hết vì khó nói không hoặc không tin người khác; mệt có thể kéo sang sức khỏe và các mối quan hệ.",
+      "en": "Taking it all because saying no or trusting others is hard; fatigue can spill into health and relationships."
+    },
+    "caution": {
+      "vi": "Lá không nói vất vả là đáng; hãy tự hỏi trong gánh này việc nào có thể trao đi hoặc bỏ.",
+      "en": "The card does not say the toil is worth it; ask which parts of the load can be shared or dropped."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một người gánh hết việc của mối quan hệ; cần chia sẻ để không cạn.",
+          "en": "One person carries all the load in the relationship; share it or run dry."
+        },
+        "rev": {
+          "vi": "Mệt mỏi vì gánh một mình, hoặc buông bỏ một phần trách nhiệm trong tình cảm.",
+          "en": "Tired from carrying alone, or letting go of part of the duty in love."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Khối lượng công việc quá lớn; cần ưu tiên và phân việc.",
+          "en": "Workload is too big; prioritise and delegate."
+        },
+        "rev": {
+          "vi": "Cần học cách ủy thác, hoặc đã gục vì quá tải.",
+          "en": "Learn to delegate, or you have already collapsed under overload."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Nghĩa vụ tài chính nặng nề; nên rà lại từng khoản thay vì gánh hết.",
+          "en": "Heavy financial obligations; review each item instead of carrying all."
+        },
+        "rev": {
+          "vi": "Nợ nần hoặc trách nhiệm tiền bạc làm bạn quá sức; tìm cách chia bớt.",
+          "en": "Debts or money duties overwhelm you; find ways to spread them."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn nhận hết mọi việc vì nghĩ không ai làm tốt bằng mình.",
+          "en": "You take on everything because you think no one does it as well as you."
+        },
+        "rev": {
+          "vi": "Bạn đã quá tải, hoặc đang cân nhắc đặt bớt việc xuống.",
+          "en": "You are overloaded, or considering putting some tasks down."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Liệt kê mọi việc, bỏ hoặc giao ít nhất ba việc trong đó.",
+        "en": "List everything, then drop or hand off at least three."
+      },
+      "rev": {
+        "vi": "Nhờ người khác nhận một phần, dù cách làm của họ khác bạn.",
+        "en": "Ask someone to take a part, even if they do it differently."
+      }
+    },
+    "notes": {
+      "vi": "Waite thừa nhận nhiều nghĩa không dung hòa (thành công cũng là sự đè nặng). Hiện đại đồng thuận ở gánh nặng/ quá tải. Đã theo hiện đại.",
+      "en": "Waite admits meanings that do not reconcile (success is also oppression). Modern consensus is burden and overload. Modern followed."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w11",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 11,
+    "element": "fire",
+    "name": {
+      "vi": "Thị Đồng Gậy",
+      "en": "Page of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tò mò",
+          "hứng khởi",
+          "thông điệp",
+          "thử nghiệm",
+          "nhiệt huyết trẻ"
+        ],
+        "en": [
+          "curiosity",
+          "enthusiasm",
+          "message",
+          "experiment",
+          "youthful drive"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bốc đồng",
+          "thiếu kiên nhẫn",
+          "thiếu định hướng",
+          "tin xấu",
+          "nhiệt huyết tản mạn"
+        ],
+        "en": [
+          "impulsiveness",
+          "impatience",
+          "lack of direction",
+          "bad news",
+          "scattered drive"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người trẻ đứng giữa sa mạc, ngắm cây gậy đang nảy lá: tò mò trước một khả năng mới.",
+        "en": "A youth in a desert studies a budding wand: curiosity before a new possibility."
+      },
+      "rev": {
+        "vi": "Nhiệt huyết nhiều nhưng dàn trải: chạy theo mới mà không theo đến cùng.",
+        "en": "Plenty of drive, scattered: chasing the new without following through."
+      }
+    },
+    "light": {
+      "vi": "Sẵn lòng thử, học nhanh, mang năng lượng tươi cho mọi việc.",
+      "en": "Willing to try, quick to learn, brings fresh energy."
+    },
+    "shadow": {
+      "vi": "Hay hứng khởi rồi chán, thiếu kinh nghiệm cho việc lớn.",
+      "en": "Quick to get excited then bored, short on experience for big jobs."
+    },
+    "caution": {
+      "vi": "Đây là tiềm năng chứ chưa phải thành thạo; đừng đòi hỏi quá mức ở người hoặc ở mình.",
+      "en": "Potential, not mastery; do not demand too much of yourself or others."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Hứng thú mới mẻ, tán tỉnh vui; chưa rõ độ nghiêm túc.",
+          "en": "Fresh interest and playful flirting; seriousness unclear."
+        },
+        "rev": {
+          "vi": "Tình cảm nông, hứa nhanh quên nhanh, hoặc giao tiếp thiếu chín chắn.",
+          "en": "Shallow feeling, quick promises quickly forgotten, immature communication."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Cơ hội, ý tưởng mới, vai trò khởi đầu; hợp để học.",
+          "en": "A new opening, idea or starter role; good for learning."
+        },
+        "rev": {
+          "vi": "Thiếu tập trung, bỏ dở dự án mới.",
+          "en": "Lack of focus, dropping a new project."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Ý tưởng kiếm tiền mới đáng thử ở quy mô nhỏ.",
+          "en": "A new money idea worth a small-scale try."
+        },
+        "rev": {
+          "vi": "Quyết định tiền theo cảm hứng, thiếu tính toán.",
+          "en": "Money moves on impulse without calculation."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn muốn thử cái chưa biết và thấy tò mò thật sự về nó.",
+          "en": "You want to try the unknown and feel real curiosity about it."
+        },
+        "rev": {
+          "vi": "Bạn nhảy từ ý này sang ý khác và ít khi đi hết một việc.",
+          "en": "You jump from idea to idea and seldom finish one."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Thử một dự án nhỏ trong vài tuần và ghi lại bài học.",
+        "en": "Run a small project for a few weeks and note lessons."
+      },
+      "rev": {
+        "vi": "Chọn một việc để theo, hoàn thành trước khi mở thêm việc mới.",
+        "en": "Pick one thing, finish it before opening another."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người trẻ tuổi hoặc trẻ lòng, hăng hái, hay nảy ý mới, nói nhanh làm nhanh; có thể là người đưa tin.",
+        "en": "A young or young-at-heart person, eager, full of new ideas, quick to speak and act; may be a messenger."
+      },
+      "asAspect": {
+        "vi": "Bản thân khám phá hứng thú mới bằng thử nghiệm nhỏ, hay một thái độ còn học hỏi, chưa chín.",
+        "en": "Exploring new interests through small experiments, or a still-learning, unripe attitude."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "w12",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 12,
+    "element": "fire",
+    "name": {
+      "vi": "Hiệp Sĩ Gậy",
+      "en": "Knight of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "hành động",
+          "phiêu lưu",
+          "táo bạo",
+          "nhanh",
+          "đam mê"
+        ],
+        "en": [
+          "action",
+          "adventure",
+          "boldness",
+          "speed",
+          "passion"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bốc đồng",
+          "nóng nảy",
+          "liều lĩnh",
+          "trì hoãn",
+          "bỏ dở"
+        ],
+        "en": [
+          "impulsiveness",
+          "temper",
+          "recklessness",
+          "delay",
+          "abandoning"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hiệp sĩ giáp vàng lao đi trên con ngựa chồm lên: lao vào việc mới với tốc độ và tự tin.",
+        "en": "A knight in golden armour charges on a rearing horse: diving in with speed and confidence."
+      },
+      "rev": {
+        "vi": "Ngựa lồng không người điều khiển: nóng vội, nổi giận, hoặc hứng thú tắt giữa chừng.",
+        "en": "The horse bolts uncontrolled: rushing, temper, or interest dying midway."
+      }
+    },
+    "light": {
+      "vi": "Dũng cảm, quyết đoán, mang lại chuyển động nhanh.",
+      "en": "Courageous, decisive, creates quick movement."
+    },
+    "shadow": {
+      "vi": "Hấp tấp, thiếu cân nhắc hậu quả, dễ đốt cháy giai đoạn.",
+      "en": "Hasty, ignores consequences, skips stages."
+    },
+    "caution": {
+      "vi": "Năng lượng mạnh chưa đồng nghĩa với kết quả bền; tốc độ không thay cho kế hoạch.",
+      "en": "Strong energy is not lasting results; speed is no substitute for planning."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Sôi nổi, đam mê, dễ cuốn vào; cần xem độ bền.",
+          "en": "Intense, passionate, easily swept up; check staying power."
+        },
+        "rev": {
+          "vi": "Nồng nhiệt rồi lạnh, mập mờ hoặc biến mất đột ngột.",
+          "en": "Hot then cold, mixed signals or sudden disappearing."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Đẩy mạnh dự án, chuyển việc, thích hợp môi trường nhanh.",
+          "en": "Pushing a project, a job switch, fits fast-paced settings."
+        },
+        "rev": {
+          "vi": "Nghỉ việc nóng vội, bỏ dở, tranh cãi vì hấp tấp.",
+          "en": "A rash resignation, abandoned work, rows from haste."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Chấp nhận rủi ro tài chính có chủ ý; cần giới hạn rõ.",
+          "en": "Deliberate financial risk-taking; needs clear limits."
+        },
+        "rev": {
+          "vi": "Chi hoặc đầu tư bốc đồng.",
+          "en": "Impulsive spending or investing."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn muốn hành động ngay, không muốn ngồi cân nhắc thêm.",
+          "en": "You want to act now and not sit weighing it further."
+        },
+        "rev": {
+          "vi": "Bạn dễ cáu khi bị cản và hay làm trước rồi mới nghĩ.",
+          "en": "You get irritable when blocked and often act before thinking."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Hành động ngay việc đã rõ, nhưng đặt một bước kiểm tra trước khi cam kết lớn.",
+        "en": "Act on what is clear, but add a check before any big commitment."
+      },
+      "rev": {
+        "vi": "Giải tỏa năng lượng bằng vận động rồi mới quyết định.",
+        "en": "Burn off energy through activity before deciding."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người táo bạo, thích phiêu lưu, sôi nổi, quyến rũ nhưng có thể thiếu kiên nhẫn và kém bền.",
+        "en": "A bold, adventurous, magnetic person, but possibly impatient and short on follow-through."
+      },
+      "asAspect": {
+        "vi": "Cách hành xử nhanh, đam mê, ưa lao vào; tốt cho khởi động, cần phanh khi cần.",
+        "en": "A fast, passionate, plunge-in way of acting; great to start things, needs a brake."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "w13",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 13,
+    "element": "fire",
+    "name": {
+      "vi": "Hoàng Hậu Gậy",
+      "en": "Queen of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tự tin",
+          "ấm áp",
+          "quyết đoán",
+          "thu hút",
+          "độc lập"
+        ],
+        "en": [
+          "confidence",
+          "warmth",
+          "decisiveness",
+          "charisma",
+          "independence"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "ghen tị",
+          "kiểm soát",
+          "nóng tính",
+          "bất an",
+          "thu mình"
+        ],
+        "en": [
+          "jealousy",
+          "controlling",
+          "temper",
+          "insecurity",
+          "withdrawal"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hoàng hậu ngồi ngai khắc sư tử, tay cầm hoa hướng dương, mèo đen dưới chân: ấm áp, tự tin, và có cái bóng riêng.",
+        "en": "A queen on a lion-carved throne holds a sunflower, a black cat at her feet: warm, confident, with a shadow of her own."
+      },
+      "rev": {
+        "vi": "Nét ấm áp chuyển thành đòi hỏi: ghen, bất an hoặc dùng sức hút để kiểm soát.",
+        "en": "Warmth turns demanding: jealousy, insecurity, or using charm to control."
+      }
+    },
+    "light": {
+      "vi": "Truyền cảm hứng, tự tin vào bản thân, dẫn dắt bằng sự ấm áp.",
+      "en": "Inspires, self-assured, leads through warmth."
+    },
+    "shadow": {
+      "vi": "Dễ nóng và áp đặt, khó chấp nhận bị phản bác.",
+      "en": "Quick temper, imposing, hard to contradict."
+    },
+    "caution": {
+      "vi": "Lá cung đình có thể là một người hoặc một mặt của bạn; chọn cách đọc hợp với tình huống.",
+      "en": "A court card can be a person or an aspect of you; pick the reading that fits."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Quyến rũ, chủ động, tự tin trong tình cảm.",
+          "en": "Charming, proactive and self-assured in love."
+        },
+        "rev": {
+          "vi": "Ghen tuông, bất an, hoặc kiểm soát người kia.",
+          "en": "Jealousy, insecurity or controlling the partner."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Dẫn dắt nhóm với nhiệt huyết; hợp vai trò đứng đầu hoặc tự làm chủ.",
+          "en": "Leads a team with spirit; suits leadership or self-employment."
+        },
+        "rev": {
+          "vi": "Áp đặt phong cách, nóng tính ảnh hưởng quan hệ làm việc.",
+          "en": "Imposing style and temper strain working relations."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Chủ động trong tài chính, quản lý sáng tạo.",
+          "en": "Takes initiative in finances and creative management."
+        },
+        "rev": {
+          "vi": "Chi tiêu theo cảm xúc hoặc để giữ thể diện.",
+          "en": "Spending on feelings or to save face."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy mạnh nhất khi dám là chính mình trước đông người.",
+          "en": "You feel strongest when daring to be yourself in front of others."
+        },
+        "rev": {
+          "vi": "Bạn cố tỏ ra tự tin trong khi bên trong thấy bất an hoặc ghen.",
+          "en": "You act confident while feeling insecure or jealous inside."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Dùng sức hút để truyền cảm hứng và giao việc, không để ép người khác.",
+        "en": "Use your charm to inspire and delegate, not to press others."
+      },
+      "rev": {
+        "vi": "Hỏi bản thân điều gì thật sự khiến mình bất an trước khi phản ứng.",
+        "en": "Ask what really unsettles you before reacting."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người nồng hậu, tự tin, hay là trung tâm của nhóm; có thể độc lập mạnh, thẳng tính và hơi chiếm ưu thế.",
+        "en": "A warm, self-assured person often at the centre of a group; strongly independent, forthright, a little dominant."
+      },
+      "asAspect": {
+        "vi": "Thái độ dẫn dắt bằng sức hút và sự ấm áp; mặt trái là ghen, kiểm soát khi bất an.",
+        "en": "A leading attitude through charm and warmth; the flip side is jealousy and control when insecure."
+      }
+    },
+    "notes": {
+      "vi": "Ngược: Biddy nghiêng về nội hướng/ tự tin lại; Labyrinthos về ích kỷ, ghen, bất an. Đã nêu phía bóng (ghen, bất an) vì Waite cũng ghi ghen tuông.",
+      "en": "Reversed: Biddy leans introverted/ rebuilding confidence; Labyrinthos selfishness, jealousy, insecurity. Shadow side stated since Waite also names jealousy."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "w14",
+    "arcana": "minor",
+    "suit": "wands",
+    "number": 14,
+    "element": "fire",
+    "name": {
+      "vi": "Quốc Vương Gậy",
+      "en": "King of Wands"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "lãnh đạo",
+          "tầm nhìn",
+          "quyết đoán",
+          "can đảm",
+          "sáng tạo"
+        ],
+        "en": [
+          "leadership",
+          "vision",
+          "decisiveness",
+          "courage",
+          "creativity"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "độc đoán",
+          "nóng nảy",
+          "kỳ vọng quá cao",
+          "bốc đồng",
+          "kiêu căng"
+        ],
+        "en": [
+          "domineering",
+          "hot-tempered",
+          "unrealistic demands",
+          "impulsiveness",
+          "arrogance"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Nhà vua ngồi ngai khắc sư tử và kỳ nhông, tay cầm gậy nảy lộc: người dẫn đầu có tầm nhìn và sức hút.",
+        "en": "A king on a throne carved with lions and salamanders holds a leafing wand: a leader with vision and presence."
+      },
+      "rev": {
+        "vi": "Quyền lực thành áp đặt: lời nói nóng, chuẩn quá cao và ít chịu nghe.",
+        "en": "Authority becomes imposition: hot words, impossible standards and little listening."
+      }
+    },
+    "light": {
+      "vi": "Dẫn đầu bằng tầm nhìn, biến ý tưởng thành đội nhóm và hành động.",
+      "en": "Leads with vision, turns ideas into team and action."
+    },
+    "shadow": {
+      "vi": "Cái tôi lớn, đòi hỏi cao, ít lắng nghe, dễ gây áp lực.",
+      "en": "Big ego, high demands, poor listening, pressure on others."
+    },
+    "caution": {
+      "vi": "Tầm nhìn lớn nhưng cần kiểm tra khả thi; đừng nhầm sức hút với tính đúng đắn.",
+      "en": "Big vision still needs a feasibility check; charisma is not correctness."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Chủ động, hào phóng, bảo vệ; cần đề phòng cái tôi lấn át.",
+          "en": "Proactive, generous, protective; watch for ego overruling."
+        },
+        "rev": {
+          "vi": "Áp đặt, khó nhượng bộ hoặc kiểm soát mối quan hệ.",
+          "en": "Imposing, hard to yield or controlling the relationship."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Lãnh đạo, khởi nghiệp, đưa ra quyết định chiến lược.",
+          "en": "Leadership, starting a venture, strategic decisions."
+        },
+        "rev": {
+          "vi": "Quản lý độc đoán, đòi hỏi vô lý hoặc chạy theo tham vọng lớn thiếu nền.",
+          "en": "Autocratic management, unreasonable demands, ambition outrunning foundations."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có tầm nhìn đầu tư thời gian và công sức; cần tính toán thực tế.",
+          "en": "A vision for investing time and effort; needs practical numbers."
+        },
+        "rev": {
+          "vi": "Quyết định tài chính vì cái tôi hoặc ham mê, kỳ vọng phi thực tế.",
+          "en": "Money decisions out of ego, thrill or unrealistic hopes."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang ở vai người dẫn dắt và có tầm nhìn khá rõ.",
+          "en": "You are in the leader's seat with a fairly clear vision."
+        },
+        "rev": {
+          "vi": "Bạn kỳ vọng cao đến mức người xung quanh thấy áp lực.",
+          "en": "Your expectations are so high that people around you feel pressured."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đặt tầm nhìn thành mục tiêu cụ thể, rồi lắng nghe người thực hiện.",
+        "en": "Turn the vision into concrete goals, then listen to those who deliver."
+      },
+      "rev": {
+        "vi": "Hạ chuẩn xuống mức khả thi và hỏi ý kiến thật trước khi chốt.",
+        "en": "Lower standards to what is feasible and get honest input before deciding."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người có tầm nhìn, uy tín tự nhiên, quyết đoán, hay làm chủ; có thể nóng nảy và kỳ vọng cao.",
+        "en": "A visionary with natural authority, decisive, often their own boss; may be fiery and demanding."
+      },
+      "asAspect": {
+        "vi": "Cách hành xử như người dẫn dắt tự tin; nhắc cần lắng nghe và không để cái tôi lấn át.",
+        "en": "Acting as a confident leader; a reminder to listen and keep ego in check."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  }
+]

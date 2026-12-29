@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarot — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Xem Tarot với bộ Rider–Waite–Smith: tự xáo, tự chọn, đọc cả mặt sáng lẫn mặt tối.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/tarot.css">
+<script src="/js/boot.js"></script>
+</head>
+<body class="tarot">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="scene" aria-hidden="true"><div class="velvet"></div><i class="candle"></i><i class="candle"></i><b></b><b></b><b></b><b></b><b></b><b></b></div>
+
+<main id="main" tabindex="-1">
+<nav class="nav" data-i18n-attr="aria-label:tr.steps">
+  <button type="button" class="nb" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span data-i18n="tr.prev">Quay lại</span></button>
+  <ol class="phases" id="phases">
+    <li data-for="setup"><button type="button"><i aria-hidden="true">I</i><span data-i18n="tr.step.1">Chọn</span></button></li>
+    <li data-for="ask"><button type="button"><i aria-hidden="true">II</i><span data-i18n="tr.step.2">Hỏi</span></button></li>
+    <li data-for="deck"><button type="button"><i aria-hidden="true">III</i><span data-i18n="tr.step.3">Xáo</span></button></li>
+    <li data-for="table"><button type="button"><i aria-hidden="true">IV</i><span data-i18n="tr.step.4">Đọc</span></button></li>
+  </ol>
+  <div class="nr">
+    <button type="button" class="nb" id="restart" data-i18n-attr="aria-label:tr.restart;title:tr.restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.300-5.200M5 4.500v4h4"/></svg><span data-i18n="tr.restart">Bắt đầu lại</span></button>
+    <a class="nb" href="/" data-i18n-attr="aria-label:tr.home;title:tr.home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.500L12 5l8 6.500M6.500 10v9h11v-9"/></svg><span data-i18n="tr.home">Trang chủ</span></a>
+  </div>
+</nav>
+<p class="notice" id="load" role="status" data-i18n="tr.loading">Đang lấy bộ bài…</p>
+
+<section class="step setup" data-step="setup" aria-labelledby="h-setup">
+  <header class="t-hero" id="t-hero">
+    <div class="t-copy">
+      <a class="t-back" href="/#tay" data-i18n="tr.back">Cổng Tây</a>
+      <h1 id="h-setup" tabindex="-1" data-i18n="tr.h1">Tarot</h1>
+      <p data-i18n="tr.lede">Bảy mươi tám bức tranh, một câu hỏi của bạn.</p>
+    </div>
+    <div class="t-fan" aria-hidden="true">
+      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m02.webp" alt="" width="480" height="824"></i></div>
+      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m18.webp" alt="" width="480" height="824"></i></div>
+      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m17.webp" alt="" width="480" height="824"></i></div>
+      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m19.webp" alt="" width="480" height="824"></i></div>
+      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m16.webp" alt="" width="480" height="824"></i></div>
+    </div>
+  </header>
+  <fieldset class="topics"><legend data-i18n="tr.topic.h">Bạn muốn nhìn vào chuyện gì?</legend><div id="topics"></div></fieldset>
+  <fieldset class="spreads"><legend data-i18n="tr.spread.h">Chọn một trải bài</legend><div id="spreads"></div></fieldset>
+  <fieldset class="modes" id="modes-box" hidden><legend data-i18n="tr.mode.h">Ba lá, chia thế nào?</legend><div id="modes"></div></fieldset>
+  <div class="cta"><span id="summary"></span><button type="button" class="btn" id="to-ask" data-i18n="tr.next" disabled>Tiếp tục</button></div>
+</section>
+
+<section class="step ask" data-step="ask" aria-labelledby="h-ask" hidden>
+  <p class="meta" data-meta></p>
+  <h2 id="h-ask" tabindex="-1" data-i18n="tr.ask.h">Bạn muốn hỏi điều gì?</h2>
+  <p class="sub" data-i18n="tr.ask.p">Để trống cũng được.</p>
+  <form id="ask-form">
+    <div class="qbox"><textarea id="q" rows="2" maxlength="140" autocomplete="off" aria-describedby="q-note" data-i18n-attr="aria-label:tr.ask.label;placeholder:tr.ask.ph"></textarea><span id="q-n" aria-hidden="true">0/140</span></div>
+    <div id="q-note" class="notes" role="status"></div>
+    <p class="try" id="try-h" data-i18n="tr.ask.try">Thử hỏi</p>
+    <div class="chips" id="chips" role="group" aria-labelledby="try-h"></div>
+    <label class="switch"><input type="checkbox" role="switch" id="rev"><i class="sw" aria-hidden="true"></i><span><b data-i18n="tr.rev">Dùng lá ngược</b><small data-i18n="tr.rev.d">Lá rơi ngược thường nói về điều bị chặn, chậm lại hoặc diễn ra bên trong.</small></span></label>
+    <div class="row"><button type="submit" class="btn" data-i18n="tr.ask.go">Tới bàn bài</button></div>
+  </form>
+</section>
+
+<section class="step deck" data-step="deck" aria-labelledby="h-deck" hidden>
+  <p class="meta" data-meta></p>
+  <h2 id="h-deck" tabindex="-1"></h2>
+  <p class="sub" id="deck-sub" aria-live="polite"></p>
+  <ol class="tray" id="tray" aria-hidden="true"></ol>
+  <div class="stage" id="stage"><div class="cloth" aria-hidden="true"></div><div class="felt" id="felt"><div class="pack" id="pack" role="group"></div></div></div>
+  <div class="row" id="deck-row">
+    <button type="button" class="btn ghost" id="cut" data-i18n="tr.cut" hidden>Cắt bài</button>
+    <button type="button" class="btn" id="shuffle" data-i18n="tr.shuffle">Xáo bài</button>
+    <button type="button" class="btn" id="fan" data-i18n="tr.spreadout" hidden>Trải bài ra</button>
+    <button type="button" class="btn ghost" id="auto" data-i18n="tr.auto" hidden>Để bài tự chọn</button>
+  </div>
+</section>
+
+<section class="step table" data-step="table" aria-labelledby="h-table" hidden>
+  <p class="meta" id="table-meta"></p>
+  <h2 id="h-table" tabindex="-1"></h2>
+  <p class="asked" id="asked"></p>
+  <p class="sub" id="table-sub"></p>
+  <div class="board"><div class="cloth" aria-hidden="true"></div><div class="spots" id="spots"></div></div>
+  <div class="row"><button type="button" class="btn" id="read"></button></div>
+  <div class="reading" id="reading" hidden></div>
+</section>
+
+<section class="log" id="log" aria-labelledby="h-log" hidden>
+  <h2 id="h-log" data-i18n="tr.log.h">Đã xem trong phiên này</h2>
+  <ul id="log-list"></ul>
+  <p class="fine" data-i18n="tr.log.p">Đóng tab là mất. Đăng nhập để lưu lâu dài: sắp có.</p>
+</section>
+</main>
+
+<dialog class="confirm" id="confirm" role="alertdialog" aria-labelledby="c-h" aria-describedby="c-p">
+  <h2 id="c-h" data-i18n="tr.drop.h">Bỏ lượt này?</h2>
+  <p id="c-p" data-i18n="tr.drop.p">Quay lại sẽ bỏ các lá đã rút. Lượt mới sẽ xáo và rút lại từ đầu.</p>
+  <div class="row"><button type="button" class="btn ghost" id="c-yes" data-i18n="tr.drop.yes">Bỏ và quay lại</button><button type="button" class="btn" id="c-no" data-i18n="tr.drop.no" autofocus>Ở lại</button></div>
+</dialog>
+
+<dialog class="detail" id="detail" aria-labelledby="d-name">
+  <div class="d-art"><img id="d-img" alt="" width="480" height="824"></div>
+  <div class="d-text" id="d-text" tabindex="-1"></div>
+  <div class="d-nav">
+    <button type="button" id="d-prev" data-i18n-attr="aria-label:tr.d.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" id="d-next" data-i18n-attr="aria-label:tr.d.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button type="button" id="d-close" data-i18n-attr="aria-label:tr.d.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="foot.disc">Nội dung mang tính giải trí và tham khảo, không thay thế tư vấn y tế, pháp lý hay tài chính.</p>
+  <p data-i18n="tr.credit">Tranh Rider–Waite–Smith (1909), Pamela Colman Smith vẽ. Thuộc phạm vi công cộng, nguồn Wikimedia Commons.</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/tarot-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/tarot-core.js"></script>
+<script src="/js/tarot.js"></script>
+</body>
+</html>

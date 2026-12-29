@@ -1,0 +1,695 @@
+{
+ "version": 1,
+ "note": "Vị trí theo cách phổ biến nhất; không có chuẩn thống nhất giữa các nguồn.",
+ "spreads": [
+  {
+   "id": "one",
+   "count": 1,
+   "name": {
+    "vi": "Một lá",
+    "en": "Single card"
+   },
+   "desc": {
+    "vi": "Một thông điệp nhanh.",
+    "en": "One quick message."
+   },
+   "positions": [
+    {
+     "id": "message",
+     "label": {
+      "vi": "Thông điệp",
+      "en": "Message"
+     },
+     "prompt": {
+      "vi": "Điều đáng chú ý nhất lúc này",
+      "en": "What deserves your attention right now"
+     }
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "count": 3,
+   "name": {
+    "vi": "Ba lá",
+    "en": "Three cards"
+   },
+   "desc": {
+    "vi": "Trải bài vạn năng, chọn một cách chia.",
+    "en": "The all-purpose spread; pick how to divide it."
+   },
+   "modes": [
+    {
+     "id": "timeline",
+     "name": {
+      "vi": "Dòng thời gian",
+      "en": "Timeline"
+     },
+     "positions": [
+      {
+       "id": "past",
+       "label": {
+        "vi": "Quá khứ",
+        "en": "Past"
+       },
+       "prompt": {
+        "vi": "Điều đã góp phần tạo nên tình huống",
+        "en": "What shaped the situation"
+       }
+      },
+      {
+       "id": "present",
+       "label": {
+        "vi": "Hiện tại",
+        "en": "Present"
+       },
+       "prompt": {
+        "vi": "Tình hình hiện nay",
+        "en": "Where things stand"
+       }
+      },
+      {
+       "id": "future",
+       "label": {
+        "vi": "Xu hướng sắp tới",
+        "en": "Coming trend"
+       },
+       "prompt": {
+        "vi": "Hướng đi nếu mọi thứ giữ nguyên",
+        "en": "Where this heads if nothing changes"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sao",
+     "name": {
+      "vi": "Tình huống – Hành động – Kết quả",
+      "en": "Situation – Action – Outcome"
+     },
+     "positions": [
+      {
+       "id": "situation",
+       "label": {
+        "vi": "Tình huống",
+        "en": "Situation"
+       },
+       "prompt": {
+        "vi": "Bạn đang đối diện điều gì",
+        "en": "What you are facing"
+       }
+      },
+      {
+       "id": "action",
+       "label": {
+        "vi": "Hành động",
+        "en": "Action"
+       },
+       "prompt": {
+        "vi": "Điều có thể làm",
+        "en": "What you can do"
+       }
+      },
+      {
+       "id": "outcome",
+       "label": {
+        "vi": "Kết quả có thể",
+        "en": "Possible outcome"
+       },
+       "prompt": {
+        "vi": "Khả năng nếu theo hướng đó",
+        "en": "What may follow from that path"
+       }
+      }
+     ]
+    },
+    {
+     "id": "relation",
+     "name": {
+      "vi": "Bạn – Người kia – Mối quan hệ",
+      "en": "You – Other – Connection"
+     },
+     "positions": [
+      {
+       "id": "you",
+       "label": {
+        "vi": "Bạn",
+        "en": "You"
+       },
+       "prompt": {
+        "vi": "Vai trò, cảm xúc của bạn",
+        "en": "Your part and feelings"
+       }
+      },
+      {
+       "id": "other",
+       "label": {
+        "vi": "Người kia",
+        "en": "The other"
+       },
+       "prompt": {
+        "vi": "Điều có thể đang diễn ra ở phía họ",
+        "en": "What may be going on for them"
+       }
+      },
+      {
+       "id": "link",
+       "label": {
+        "vi": "Mối quan hệ",
+        "en": "The connection"
+       },
+       "prompt": {
+        "vi": "Điều đang nối hai người",
+        "en": "What lies between you"
+       }
+      }
+     ],
+     "fitsTopics": [
+      "love",
+      "career",
+      "general"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "count": 5,
+   "name": {
+    "vi": "Tổng quan đời sống",
+    "en": "Life overview"
+   },
+   "desc": {
+    "vi": "Mỗi lá một mảng: tình cảm, công việc, tiền bạc, bản thân và lời khuyên chung.",
+    "en": "One card per area: love, work, money, yourself, and overall guidance."
+   },
+   "topicLocked": true,
+   "positions": [
+    {
+     "id": "love",
+     "lens": "love",
+     "label": {
+      "vi": "Tình cảm",
+      "en": "Love"
+     },
+     "prompt": {
+      "vi": "Chuyện tim và các mối quan hệ gần gũi",
+      "en": "Heart matters and close relationships"
+     }
+    },
+    {
+     "id": "career",
+     "lens": "career",
+     "label": {
+      "vi": "Công việc",
+      "en": "Work"
+     },
+     "prompt": {
+      "vi": "Sự nghiệp, học tập, hướng đi",
+      "en": "Career, study and direction"
+     }
+    },
+    {
+     "id": "money",
+     "lens": "money",
+     "label": {
+      "vi": "Tiền bạc",
+      "en": "Money"
+     },
+     "prompt": {
+      "vi": "Cách bạn nhìn và dùng tiền, an toàn vật chất",
+      "en": "How you see and handle money, material security"
+     }
+    },
+    {
+     "id": "self",
+     "lens": "self",
+     "label": {
+      "vi": "Bản thân",
+      "en": "Yourself"
+     },
+     "prompt": {
+      "vi": "Nội tâm, thói quen, sự trưởng thành",
+      "en": "Inner life, habits, growth"
+     }
+    },
+    {
+     "id": "advice",
+     "lens": "advice",
+     "label": {
+      "vi": "Lời khuyên chung",
+      "en": "Overall guidance"
+     },
+     "prompt": {
+      "vi": "Điều nên giữ trong đầu cho thời gian tới",
+      "en": "What to keep in mind going forward"
+     }
+    }
+   ],
+   "fitsTopics": [
+    "general"
+   ]
+  },
+  {
+   "id": "twopaths",
+   "count": 5,
+   "name": {
+    "vi": "Hai con đường",
+    "en": "Two paths"
+   },
+   "desc": {
+    "vi": "Khi phải chọn giữa hai hướng.",
+    "en": "When you must choose between two directions."
+   },
+   "positions": [
+    {
+     "id": "now",
+     "label": {
+      "vi": "Hiện trạng",
+      "en": "Where you are"
+     },
+     "prompt": {
+      "vi": "Điều đang khiến bạn phải chọn",
+      "en": "What forces the choice"
+     }
+    },
+    {
+     "id": "a",
+     "label": {
+      "vi": "Con đường A",
+      "en": "Path A"
+     },
+     "prompt": {
+      "vi": "Điều có thể xảy ra nếu chọn A",
+      "en": "What may happen if you choose A"
+     }
+    },
+    {
+     "id": "b",
+     "label": {
+      "vi": "Con đường B",
+      "en": "Path B"
+     },
+     "prompt": {
+      "vi": "Điều có thể xảy ra nếu chọn B",
+      "en": "What may happen if you choose B"
+     }
+    },
+    {
+     "id": "hidden",
+     "label": {
+      "vi": "Điều cần cân nhắc",
+      "en": "To weigh"
+     },
+     "prompt": {
+      "vi": "Yếu tố dễ bị bỏ qua",
+      "en": "A factor easily overlooked"
+     }
+    },
+    {
+     "id": "advice",
+     "label": {
+      "vi": "Lời khuyên",
+      "en": "Guidance"
+     },
+     "prompt": {
+      "vi": "Cách đưa ra quyết định",
+      "en": "How to approach the decision"
+     }
+    }
+   ]
+  },
+  {
+   "id": "love",
+   "count": 6,
+   "name": {
+    "vi": "Tình cảm",
+    "en": "Relationship"
+   },
+   "desc": {
+    "vi": "Nhìn vào một mối quan hệ từ hai phía.",
+    "en": "Look at a relationship from both sides."
+   },
+   "positions": [
+    {
+     "id": "you",
+     "label": {
+      "vi": "Bạn",
+      "en": "You"
+     },
+     "prompt": {
+      "vi": "Điều bạn mang vào mối quan hệ",
+      "en": "What you bring"
+     }
+    },
+    {
+     "id": "other",
+     "label": {
+      "vi": "Người kia",
+      "en": "The other"
+     },
+     "prompt": {
+      "vi": "Điều họ mang vào",
+      "en": "What they bring"
+     }
+    },
+    {
+     "id": "link",
+     "label": {
+      "vi": "Mối nối",
+      "en": "The bond"
+     },
+     "prompt": {
+      "vi": "Điều đang gắn kết hai người",
+      "en": "What holds you together"
+     }
+    },
+    {
+     "id": "challenge",
+     "label": {
+      "vi": "Thử thách",
+      "en": "Challenge"
+     },
+     "prompt": {
+      "vi": "Điều đang cản trở",
+      "en": "What is in the way"
+     }
+    },
+    {
+     "id": "advice",
+     "label": {
+      "vi": "Lời khuyên",
+      "en": "Guidance"
+     },
+     "prompt": {
+      "vi": "Điều nên làm",
+      "en": "What to do"
+     }
+    },
+    {
+     "id": "direction",
+     "label": {
+      "vi": "Hướng đi",
+      "en": "Direction"
+     },
+     "prompt": {
+      "vi": "Xu hướng nếu giữ nguyên",
+      "en": "The trend if unchanged"
+     }
+    }
+   ],
+   "fitsTopics": [
+    "love"
+   ]
+  },
+  {
+   "id": "horseshoe",
+   "count": 7,
+   "name": {
+    "vi": "Móng ngựa",
+    "en": "Horseshoe"
+   },
+   "desc": {
+    "vi": "Quyết định hoặc tình huống cần chiều sâu.",
+    "en": "A decision or situation needing depth."
+   },
+   "positions": [
+    {
+     "id": "past",
+     "label": {
+      "vi": "Quá khứ",
+      "en": "Past"
+     },
+     "prompt": {
+      "vi": "Nguồn gốc",
+      "en": "Origins"
+     }
+    },
+    {
+     "id": "present",
+     "label": {
+      "vi": "Hiện tại",
+      "en": "Present"
+     },
+     "prompt": {
+      "vi": "Tình hình hiện nay",
+      "en": "Current state"
+     }
+    },
+    {
+     "id": "hidden",
+     "label": {
+      "vi": "Ảnh hưởng ngầm",
+      "en": "Hidden influences"
+     },
+     "prompt": {
+      "vi": "Điều chưa lộ rõ",
+      "en": "What is not yet visible"
+     }
+    },
+    {
+     "id": "obstacle",
+     "label": {
+      "vi": "Trở ngại",
+      "en": "Obstacles"
+     },
+     "prompt": {
+      "vi": "Điều cản đường",
+      "en": "What blocks the way"
+     }
+    },
+    {
+     "id": "others",
+     "label": {
+      "vi": "Môi trường xung quanh",
+      "en": "Surroundings"
+     },
+     "prompt": {
+      "vi": "Thái độ của người khác, hoàn cảnh",
+      "en": "Others' attitudes and circumstances"
+     }
+    },
+    {
+     "id": "advice",
+     "label": {
+      "vi": "Lời khuyên",
+      "en": "Advice"
+     },
+     "prompt": {
+      "vi": "Điều nên làm",
+      "en": "What to do"
+     }
+    },
+    {
+     "id": "outcome",
+     "label": {
+      "vi": "Kết quả có thể",
+      "en": "Likely outcome"
+     },
+     "prompt": {
+      "vi": "Xu hướng nếu theo hướng đã chọn",
+      "en": "Where it leads"
+     }
+    }
+   ]
+  },
+  {
+   "id": "celtic",
+   "count": 10,
+   "name": {
+    "vi": "Thập tự Celtic",
+    "en": "Celtic Cross"
+   },
+   "desc": {
+    "vi": "Bức tranh toàn cảnh, 10 lá.",
+    "en": "The full picture in ten cards."
+   },
+   "positions": [
+    {
+     "id": "present",
+     "label": {
+      "vi": "Hiện tại",
+      "en": "Present"
+     },
+     "prompt": {
+      "vi": "Cốt lõi của tình huống",
+      "en": "The heart of the matter"
+     }
+    },
+    {
+     "id": "challenge",
+     "label": {
+      "vi": "Thách thức",
+      "en": "Challenge"
+     },
+     "prompt": {
+      "vi": "Điều cắt ngang",
+      "en": "What crosses you"
+     }
+    },
+    {
+     "id": "foundation",
+     "label": {
+      "vi": "Nền tảng",
+      "en": "Foundation"
+     },
+     "prompt": {
+      "vi": "Gốc rễ, điều tiềm thức",
+      "en": "Roots and the subconscious"
+     }
+    },
+    {
+     "id": "recent",
+     "label": {
+      "vi": "Quá khứ gần",
+      "en": "Recent past"
+     },
+     "prompt": {
+      "vi": "Điều vừa qua đi",
+      "en": "What is passing"
+     }
+    },
+    {
+     "id": "conscious",
+     "label": {
+      "vi": "Ý thức / mục tiêu",
+      "en": "Conscious / goal"
+     },
+     "prompt": {
+      "vi": "Điều bạn hướng tới hoặc nghĩ đến",
+      "en": "What you aim at or think about"
+     }
+    },
+    {
+     "id": "near",
+     "label": {
+      "vi": "Tương lai gần",
+      "en": "Near future"
+     },
+     "prompt": {
+      "vi": "Điều sắp đến",
+      "en": "What is approaching"
+     }
+    },
+    {
+     "id": "self",
+     "label": {
+      "vi": "Bản thân",
+      "en": "Yourself"
+     },
+     "prompt": {
+      "vi": "Thái độ của bạn",
+      "en": "Your stance"
+     }
+    },
+    {
+     "id": "environment",
+     "label": {
+      "vi": "Môi trường",
+      "en": "Environment"
+     },
+     "prompt": {
+      "vi": "Người khác và hoàn cảnh",
+      "en": "Others and circumstances"
+     }
+    },
+    {
+     "id": "hopes",
+     "label": {
+      "vi": "Hy vọng và nỗi sợ",
+      "en": "Hopes and fears"
+     },
+     "prompt": {
+      "vi": "Điều bạn mong và điều bạn lo",
+      "en": "What you hope for and dread"
+     }
+    },
+    {
+     "id": "outcome",
+     "label": {
+      "vi": "Kết quả có thể",
+      "en": "Possible outcome"
+     },
+     "prompt": {
+      "vi": "Xu hướng tổng thể",
+      "en": "The overall trend"
+     }
+    }
+   ]
+  },
+  {
+   "id": "year",
+   "count": 13,
+   "name": {
+    "vi": "Năm tới",
+    "en": "Year ahead"
+   },
+   "desc": {
+    "vi": "Chủ đề của từng tháng trong 12 tháng tới.",
+    "en": "The theme of each of the next 12 months."
+   },
+   "positions": [
+    {
+     "id": "theme",
+     "label": {
+      "vi": "Chủ đề chung",
+      "en": "Overall theme"
+     },
+     "prompt": {
+      "vi": "Tinh thần của cả năm",
+      "en": "The spirit of the year"
+     }
+    },
+    {
+     "id": "m1",
+     "monthOffset": 0
+    },
+    {
+     "id": "m2",
+     "monthOffset": 1
+    },
+    {
+     "id": "m3",
+     "monthOffset": 2
+    },
+    {
+     "id": "m4",
+     "monthOffset": 3
+    },
+    {
+     "id": "m5",
+     "monthOffset": 4
+    },
+    {
+     "id": "m6",
+     "monthOffset": 5
+    },
+    {
+     "id": "m7",
+     "monthOffset": 6
+    },
+    {
+     "id": "m8",
+     "monthOffset": 7
+    },
+    {
+     "id": "m9",
+     "monthOffset": 8
+    },
+    {
+     "id": "m10",
+     "monthOffset": 9
+    },
+    {
+     "id": "m11",
+     "monthOffset": 10
+    },
+    {
+     "id": "m12",
+     "monthOffset": 11
+    }
+   ]
+  }
+ ],
+ "fitsNote": "fitsTopics vắng = dùng được cho mọi chủ đề (general/love/career/money/self)."
+}

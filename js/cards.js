@@ -285,7 +285,7 @@
     el.addEventListener("focus", function () { if (el.matches(":focus-visible")) pick(k); });
     el.addEventListener("blur", function () { if (cur === k && !k.ptr) pick(null); });
     el.addEventListener("click", function (e) {      // chạm: bật / tắt; ở dải vuốt thì kéo thẻ vào giữa
-      if (e.pointerType !== "touch") return;
+      if (e.pointerType !== "touch" || el.href) return;      // thẻ đã mở là liên kết: chạm là vào
       if (swipe.matches) { el.scrollIntoView({ inline: "center", block: "nearest", behavior: still.matches ? "auto" : "smooth" }); pick(k); } else pick(cur === k ? null : k);
     });
   });

@@ -1,6 +1,6 @@
 window.I18N = {
  vi: {
-  brand:"Nhòm Ngó Tương Lai", skip:"Bỏ qua tới nội dung", login:"Đăng nhập", "login.soon":"Sắp có",
+  brand:"Nhòm Ngó Tương Lai", "page.title":"Nhòm Ngó Tương Lai — Á Đông · Phương Tây", skip:"Bỏ qua tới nội dung", login:"Đăng nhập", "login.soon":"Sắp có",
   "guest.chip":"Khách", "guest.tip":"Bạn đang là khách: dữ liệu chỉ lưu trong phiên này và sẽ mất khi đóng tab.",
   "lang.label":"Ngôn ngữ", "theme.label":"Giao diện", "theme.auto":"Tự động theo thiết bị", "theme.light":"Sáng", "theme.dark":"Tối",
   "hero.title":"Mở cổng, hỏi điều lòng bạn muốn biết", "hero.scroll":"Cuộn xuống",
@@ -8,7 +8,7 @@ window.I18N = {
   "west.eyebrow":"Phương Tây", "west.title":"Sao · Bài · Con số", "west.lede":"Tarot, Bói bài, Thần số học, Hoàng đạo.", "west.cta":"Vào cổng Tây",
   "east.h":"Cổng Đông — nơi mệnh được gọi tên", "east.p":"Theo Can Chi và lịch âm. Chỉ cần nhập ngày giờ sinh một lần, các môn đều dùng chung.",
   "west.h":"Cổng Tây — nơi sao và bài lên tiếng", "west.p":"Sao trên trời, lá bài trên tay, con số trong ngày sinh.",
-  "tag.birth":"Theo ngày sinh", "tag.ask":"Hỏi một việc", "tag.look":"Hình tướng", "soon":"Sắp ra mắt",
+  "tag.birth":"Theo ngày sinh", "tag.ask":"Hỏi một việc", "tag.look":"Hình tướng", "soon":"Sắp ra mắt", "open":"Mở bộ bài",
   "m.tuvi":"Tử vi", "m.tuvi.d":"Mười hai cung, một lá số của riêng bạn.",
   "m.batu":"Bát tự", "m.batu.d":"Bốn trụ, năm hành, một bản mệnh.",
   "m.kinhdich":"Kinh Dịch", "m.kinhdich.d":"Gieo một quẻ cho điều đang băn khoăn.",
@@ -25,7 +25,7 @@ window.I18N = {
   "foot.disc":"Nội dung mang tính giải trí và tham khảo, không thay thế tư vấn y tế, pháp lý hay tài chính."
  },
  en: {
-  brand:"Peek Into the Future", skip:"Skip to content", login:"Sign in", "login.soon":"Coming soon",
+  brand:"Peek Into the Future", "page.title":"Peek Into the Future — The East · The West", skip:"Skip to content", login:"Sign in", "login.soon":"Coming soon",
   "guest.chip":"Guest", "guest.tip":"You are a guest: data stays in this session only and is lost when you close the tab.",
   "lang.label":"Language", "theme.label":"Appearance", "theme.auto":"Match device", "theme.light":"Light", "theme.dark":"Dark",
   "hero.title":"Open a gate. Ask what your heart wants to know.", "hero.scroll":"Scroll",
@@ -33,7 +33,7 @@ window.I18N = {
   "west.eyebrow":"The West", "west.title":"Stars · Cards · Numbers", "west.lede":"Tarot, Card reading, Numerology, Zodiac.", "west.cta":"Enter the Western gate",
   "east.h":"The Eastern Gate — where fate is named", "east.p":"Built on the Stems and Branches and the lunar calendar. Enter your birth date and time once; every reading shares it.",
   "west.h":"The Western Gate — where stars and cards speak", "west.p":"Stars above, cards in hand, numbers in your birth date.",
-  "tag.birth":"From birth date", "tag.ask":"Ask one question", "tag.look":"Physiognomy", "soon":"Coming soon",
+  "tag.birth":"From birth date", "tag.ask":"Ask one question", "tag.look":"Physiognomy", "soon":"Coming soon", "open":"Open the deck",
   "m.tuvi":"Zi Wei Dou Shu", "m.tuvi.d":"Twelve palaces, a chart that is yours alone.",
   "m.batu":"Ba Zi", "m.batu.d":"Four pillars, five elements, one destiny.",
   "m.kinhdich":"I Ching", "m.kinhdich.d":"Cast a hexagram for what weighs on you.",

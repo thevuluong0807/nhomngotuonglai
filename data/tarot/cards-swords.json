@@ -1,0 +1,1704 @@
+[
+  {
+    "id": "s01",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 1,
+    "element": "air",
+    "name": {
+      "vi": "Ace Kiếm",
+      "en": "Ace of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "sáng rõ",
+          "sự thật",
+          "quyết đoán",
+          "đột phá tư duy"
+        ],
+        "en": [
+          "clarity",
+          "truth",
+          "decisiveness",
+          "mental breakthrough"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "mù mờ",
+          "phán xét vội",
+          "lời lẽ sắc làm đau",
+          "ý tưởng chưa chín"
+        ],
+        "en": [
+          "confusion",
+          "hasty judgment",
+          "cutting words",
+          "half-formed ideas"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bàn tay từ đám mây nâng thanh kiếm xuyên qua vương miện: một ý nghĩ hoặc sự thật rõ ràng vừa cắt qua mớ rối.",
+        "en": "A hand from the cloud lifts a sword through a crown: a clear thought or truth has just cut through the tangle."
+      },
+      "rev": {
+        "vi": "Thanh kiếm vẫn ở đó nhưng tay cầm chưa vững: ý nghĩ còn mờ, hoặc sự thẳng thắn bị dùng sai chỗ.",
+        "en": "The sword is there but the grip is unsteady: the thought is still blurry, or bluntness is being used in the wrong place."
+      }
+    },
+    "light": {
+      "vi": "Cho bạn khả năng gọi tên đúng vấn đề và quyết định dứt khoát.",
+      "en": "It gives you the ability to name the problem accurately and decide cleanly."
+    },
+    "shadow": {
+      "vi": "Kiếm hai lưỡi: sự thật nói thiếu tinh tế có thể làm tổn thương người nghe.",
+      "en": "The blade cuts both ways: truth delivered without tact can wound the listener."
+    },
+    "caution": {
+      "vi": "Sáng rõ không đồng nghĩa với đúng hoàn toàn; hãy kiểm lại dữ kiện trước khi hành động.",
+      "en": "Clarity is not the same as being fully right; check the facts before acting."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một cuộc nói chuyện thẳng thắn có thể làm rõ chuyện hai người vẫn né tránh.",
+          "en": "A frank conversation can clear up what both of you have been avoiding."
+        },
+        "rev": {
+          "vi": "Lời nói gay gắt hoặc hiểu lầm đang làm khoảng cách lớn hơn mức cần thiết.",
+          "en": "Harsh words or a misunderstanding are widening the distance more than necessary."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Một hướng đi hoặc cách giải quyết rõ ràng xuất hiện cho bài toán công việc.",
+          "en": "A clear direction or solution appears for a work problem."
+        },
+        "rev": {
+          "vi": "Ý tưởng còn mờ hoặc quyết định bị trì hoãn vì thiếu thông tin.",
+          "en": "The idea is still fuzzy, or a decision stalls for lack of information."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Nhìn thẳng vào các con số thật giúp bạn lập kế hoạch tỉnh táo hơn.",
+          "en": "Looking squarely at the real numbers helps you plan with a clear head."
+        },
+        "rev": {
+          "vi": "Quyết định tiền bạc đang dựa trên cảm giác thay vì dữ kiện.",
+          "en": "A money decision is resting on feeling rather than facts."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn nhìn ra điều mình đã biết mà chưa chịu thừa nhận.",
+          "en": "You see what you already knew but had not admitted."
+        },
+        "rev": {
+          "vi": "Đầu óc bị sương mù; bạn chưa nói được mình thực sự nghĩ gì.",
+          "en": "Your mind is foggy; you cannot yet say what you actually think."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Viết ra điều bạn thấy là sự thật, rồi mới quyết định bước tiếp.",
+        "en": "Write down what you see as true, then decide the next step."
+      },
+      "rev": {
+        "vi": "Hoãn việc chốt quyết định cho đến khi bạn có thêm dữ kiện và bớt nóng.",
+        "en": "Hold off on deciding until you have more facts and a cooler head."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "s02",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 2,
+    "element": "air",
+    "name": {
+      "vi": "Hai Kiếm",
+      "en": "Two of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "thế giằng co",
+          "bế tắc",
+          "né tránh",
+          "cân nhắc"
+        ],
+        "en": [
+          "stalemate",
+          "standoff",
+          "avoidance",
+          "weighing up"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bối rối",
+          "quá tải thông tin",
+          "thế bế tắc lộ ra",
+          "lo âu quá mức"
+        ],
+        "en": [
+          "confusion",
+          "information overload",
+          "stalemate surfacing",
+          "overwhelming anxiety"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người phụ nữ bịt mắt ngồi bắt chéo hai kiếm trước ngực, lưng quay về mặt nước: không muốn nhìn, cũng không muốn chọn.",
+        "en": "A blindfolded woman holds two swords crossed over her chest, back to the water: she would rather not look, and not choose."
+      },
+      "rev": {
+        "vi": "Dải bịt mắt bắt đầu lỏng: điều bị né tránh lộ ra, hoặc áp lực buộc phải chọn.",
+        "en": "The blindfold slips: what was avoided comes to light, or pressure forces a choice."
+      }
+    },
+    "light": {
+      "vi": "Cho bạn khoảng dừng để cân nhắc kỹ khi cả hai lựa chọn đều có lý.",
+      "en": "It gives you a pause to weigh things carefully when both options have merit."
+    },
+    "shadow": {
+      "vi": "Bế tắc kéo dài dễ biến thành né tránh, và không chọn cũng là một lựa chọn có hậu quả.",
+      "en": "A long stalemate turns easily into avoidance, and not choosing is itself a choice with consequences."
+    },
+    "caution": {
+      "vi": "Lá này mô tả trạng thái đang giằng co, không nói bạn nên chọn bên nào.",
+      "en": "This card describes being stuck between two things; it does not say which to pick."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Hai bên đang giữ khoảng cách bằng cách không nói ra điều quan trọng.",
+          "en": "Both sides keep their distance by not saying what matters."
+        },
+        "rev": {
+          "vi": "Sự im lặng bị phá vỡ, hoặc bạn bị đẩy vào lúc phải trả lời.",
+          "en": "The silence breaks, or you are pushed to the moment of answering."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Hai lựa chọn ngang nhau khiến bạn đứng yên; thiếu thông tin cũng góp phần.",
+          "en": "Two evenly matched options keep you standing still; missing information adds to it."
+        },
+        "rev": {
+          "vi": "Việc bị trì hoãn nay buộc phải ngã ngũ, hoặc bạn quá tải vì cân nhắc mãi.",
+          "en": "The delayed matter must now be settled, or you are overloaded from weighing it endlessly."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Khoản chi hoặc cam kết bị gác lại vì chưa muốn nhìn kỹ sổ sách.",
+          "en": "A spending decision is shelved because you would rather not look closely at the books."
+        },
+        "rev": {
+          "vi": "Một khoản chi hoặc cam kết đến hạn buộc bạn phải nhìn vào sổ sách và quyết.",
+          "en": "A payment or commitment falls due and forces you to look at the books and decide."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn thấy rõ mình đang né gì, và có thể bắt đầu sắp xếp lại.",
+          "en": "You see what you have been dodging and can start to sort it out."
+        },
+        "rev": {
+          "vi": "Giữ thế phòng thủ để khỏi cảm nhận gì cả; bạn tự khép mình lại.",
+          "en": "Staying guarded to avoid feeling anything; you have closed yourself off."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Mở dải bịt mắt: liệt kê điều bạn sợ nếu chọn từng bên, rồi đặt hạn chót cho mình.",
+        "en": "Lift the blindfold: list what you fear in each choice, then set a deadline."
+      },
+      "rev": {
+        "vi": "Đừng để áp lực chọn thay bạn; hỏi thêm một thông tin còn thiếu rồi quyết.",
+        "en": "Do not let pressure choose for you; ask for the one missing piece of information, then decide."
+      }
+    },
+    "notes": {
+      "vi": "Waite đọc lá này là thế cân bằng/ hòa hợp trong căng thẳng; các nguồn hiện đại (Biddy Tarot) đọc là bế tắc, khó chọn, né tránh. Ta theo cách đọc hiện đại. Khi xuôi/ngược: nhiều nguồn coi ngược là rối quyết định hoặc quá tải thông tin, số khác coi là thoát bế tắc; ta nêu cả hai.",
+      "en": "Waite reads this as poise or concord under tension; modern sources (Biddy Tarot) read it as stalemate and avoidance. We follow the modern reading. Reversed splits: confusion and information overload in some sources, a stalemate breaking in others; both are stated."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s03",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 3,
+    "element": "air",
+    "name": {
+      "vi": "Ba Kiếm",
+      "en": "Three of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "đau lòng",
+          "mất mát",
+          "chia ly",
+          "nỗi buồn"
+        ],
+        "en": [
+          "heartbreak",
+          "loss",
+          "separation",
+          "grief"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "hồi phục chậm",
+          "kìm nén nỗi đau",
+          "buông bỏ",
+          "tha thứ"
+        ],
+        "en": [
+          "slow healing",
+          "suppressed grief",
+          "letting go",
+          "forgiveness"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Ba thanh kiếm đâm xuyên trái tim dưới cơn mưa: nỗi đau là có thật và nên được thừa nhận, không cần làm nhẹ đi.",
+        "en": "Three swords pierce a heart under falling rain: the pain is real and deserves acknowledging, not smoothing over."
+      },
+      "rev": {
+        "vi": "Vết thương đang lành chậm, hoặc nỗi đau bị nén lại và vẫn âm ỉ.",
+        "en": "The wound is healing slowly, or the pain is pressed down and still smoldering."
+      }
+    },
+    "light": {
+      "vi": "Nỗi đau được gọi đúng tên thường là bước đầu của việc lành lại.",
+      "en": "Pain named honestly is often the first step toward healing."
+    },
+    "shadow": {
+      "vi": "Có thể là mất mát, phản bội hoặc lời nói gây tổn thương; cơn đau này thường không đi nhanh.",
+      "en": "This can be a loss, a betrayal, or a wounding word; the ache usually does not pass quickly."
+    },
+    "caution": {
+      "vi": "Lá không báo trước một mất mát mới; nó thường nói về nỗi đau đang có hoặc vừa xảy ra.",
+      "en": "The card rarely predicts a new loss; it usually speaks of pain that is present or just happened."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Tổn thương trong quan hệ, như chia tay, bị phản bội hoặc lời nói không rút lại được.",
+          "en": "A hurt within a relationship: a breakup, a betrayal, or words that cannot be unsaid."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu thôi ôm vết thương, hoặc đang gạt nỗi đau sang bên chưa xử lý.",
+          "en": "You are starting to release the wound, or pushing the hurt aside unprocessed."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Thất vọng lớn, bị loại hoặc mất một vai trò; cần thời gian trước khi quyết định lớn.",
+          "en": "A major disappointment, rejection, or loss of a role; allow time before big decisions."
+        },
+        "rev": {
+          "vi": "Bạn đang dần lấy lại nhịp, hoặc tránh nhắc chuyện cũ nên nó cứ âm ỉ.",
+          "en": "You are regaining your footing, or avoiding the old subject so it keeps simmering."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Mất mát về tiền thường kéo theo nỗi buồn; đừng ra quyết định tài chính lúc đau nhất.",
+          "en": "A money loss often carries grief; avoid big financial decisions at your lowest point."
+        },
+        "rev": {
+          "vi": "Bạn đang cố quên một khoản hụt thay vì kiểm kê nó, nên cảm giác nặng vẫn còn.",
+          "en": "You are trying to forget a shortfall instead of tallying it, so the weight lingers."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Cho phép mình buồn là một phần của việc phục hồi, không phải yếu đuối.",
+          "en": "Allowing yourself to grieve is part of recovery, not weakness."
+        },
+        "rev": {
+          "vi": "Nỗi buồn bị giữ kín đang nặng thêm; bạn có thể cần nói ra với ai đó.",
+          "en": "Grief kept hidden is getting heavier; you may need to say it to someone."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Cho nỗi đau chỗ để tồn tại: nói với người tin cậy hoặc viết ra, rồi nghỉ ngơi.",
+        "en": "Give the pain room to exist: tell someone you trust or write it out, then rest."
+      },
+      "rev": {
+        "vi": "Đừng ép mình vượt qua cho nhanh; chọn một việc nhỏ chăm sóc bản thân mỗi ngày.",
+        "en": "Do not rush yourself to get over it; choose one small act of self-care each day."
+      }
+    },
+    "notes": {
+      "vi": "Waite, Biddy Tarot và Trusted Tarot đều đọc là nỗi đau, mất mát, chia tách; Waite thêm 'trì hoãn, vắng mặt'. Khi ngược: hiện đại nghiêng về buông nỗi đau và tha thứ.",
+      "en": "Waite, Biddy Tarot, and Trusted Tarot all read pain, loss, separation; Waite adds delay and absence. Reversed: modern sources lean toward releasing pain and forgiveness."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s04",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 4,
+    "element": "air",
+    "name": {
+      "vi": "Bốn Kiếm",
+      "en": "Four of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "nghỉ ngơi",
+          "hồi sức",
+          "rút lui tạm thời",
+          "suy ngẫm"
+        ],
+        "en": [
+          "rest",
+          "recovery",
+          "temporary retreat",
+          "contemplation"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "kiệt sức",
+          "không chịu nghỉ",
+          "quay lại sớm",
+          "thức tỉnh"
+        ],
+        "en": [
+          "burnout",
+          "refusing rest",
+          "returning too soon",
+          "reawakening"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hiệp sĩ nằm trên nấm mộ đá, tay chắp lại; ba kiếm treo tường, một kiếm nằm dưới: đây là lúc ngừng chiến để hồi sức.",
+        "en": "A knight lies on a stone tomb, hands folded; three swords hang on the wall, one lies beneath: a pause in the fight to recover."
+      },
+      "rev": {
+        "vi": "Nghỉ không đủ hoặc không dám nghỉ, nên mệt mỏi dồn lại; cũng có thể là lúc bạn sắp trở dậy.",
+        "en": "Rest is too short or refused, so exhaustion piles up; it can also mean you are about to rise again."
+      }
+    },
+    "light": {
+      "vi": "Cho cơ thể và đầu óc thời gian phục hồi sau căng thẳng, để sau đó nhìn việc rõ hơn.",
+      "en": "Gives body and mind time to recover from strain so you can see things clearer afterward."
+    },
+    "shadow": {
+      "vi": "Nghỉ lâu quá có thể thành trốn tránh; yên lặng không tự giải quyết vấn đề.",
+      "en": "Rest that drags on can become avoidance; stillness does not solve the problem by itself."
+    },
+    "caution": {
+      "vi": "Lá này nói về nghỉ như một quyết định chủ động, không phải đầu hàng hay bỏ cuộc.",
+      "en": "This card is about rest as a deliberate choice, not surrender or quitting."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cần khoảng lặng để cả hai bình tĩnh; đừng hiểu khoảng nghỉ là hết tình cảm.",
+          "en": "Space is needed for both to cool down; do not read a pause as the end of feeling."
+        },
+        "rev": {
+          "vi": "Mối quan hệ cạn sức vì bạn dồn hết cho việc khác, hoặc ai đó không chịu dừng để nói chuyện.",
+          "en": "The relationship is drained because you pour everything elsewhere, or someone refuses to pause and talk."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Giai đoạn tạm lui để nạp lại sức, nhất là sau một đợt dồn dập.",
+          "en": "A stretch of stepping back to recharge, especially after a heavy push."
+        },
+        "rev": {
+          "vi": "Dấu hiệu quá tải: bạn đang gượng làm việc dù đã cạn sức.",
+          "en": "Signs of overload: you keep pushing on while already depleted."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giữ ngân sách ổn định, tạm không mở thêm khoản mới trong lúc bạn chưa tỉnh táo.",
+          "en": "Keep your budget steady and avoid new commitments while you are not thinking clearly."
+        },
+        "rev": {
+          "vi": "Chi tiêu để cố bù cho sự mệt mỏi, hoặc quá mệt nên bỏ bê việc quản lý tiền.",
+          "en": "Spending to compensate for exhaustion, or being too tired to manage money."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cần yên tĩnh để nghe lại chính mình, và điều đó là chính đáng.",
+          "en": "You need quiet to hear yourself again, and that is legitimate."
+        },
+        "rev": {
+          "vi": "Cơ thể đã báo hiệu nhiều lần mà bạn vẫn lờ đi; hoặc bạn sắp trở lại sau thời gian nghỉ.",
+          "en": "Your body has signaled repeatedly and you have ignored it; or you are about to return from time out."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đặt lịch nghỉ cụ thể, kèm ngày quay lại, để nghỉ không thành trốn việc.",
+        "en": "Schedule a concrete rest with a return date, so rest does not become avoidance."
+      },
+      "rev": {
+        "vi": "Đừng đợi đến lúc gục; nghỉ trước một chút và tắt bớt việc không thiết yếu.",
+        "en": "Do not wait until you collapse; rest a little earlier and drop what is not essential."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "s05",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 5,
+    "element": "air",
+    "name": {
+      "vi": "Năm Kiếm",
+      "en": "Five of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "chiến thắng đắt giá",
+          "xung đột",
+          "ích kỷ",
+          "thua thiệt"
+        ],
+        "en": [
+          "hollow victory",
+          "conflict",
+          "self-interest",
+          "defeat"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "hối hận",
+          "hòa giải",
+          "từ bỏ cuộc tranh",
+          "gây hấn kéo dài"
+        ],
+        "en": [
+          "remorse",
+          "reconciliation",
+          "dropping the fight",
+          "lingering hostility"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Một người cầm ba kiếm nhếch mép nhìn hai người bỏ đi gục đầu dưới trời giông: thắng được cuộc tranh nhưng mất cả thiện cảm.",
+        "en": "One figure grins holding three swords while two others walk off dejected under a stormy sky: the argument is won, goodwill is lost."
+      },
+      "rev": {
+        "vi": "Cơn nóng qua đi, bạn thấy cái giá của việc thắng bằng mọi giá; có thể là lúc xin lỗi hoặc rút lui.",
+        "en": "The heat fades and you see the price of winning at any cost; it may be time to apologize or step back."
+      }
+    },
+    "light": {
+      "vi": "Nhận ra khi nào một cuộc tranh không đáng để theo đến cùng cũng là sức mạnh.",
+      "en": "Recognizing when a fight is not worth finishing is a strength too."
+    },
+    "shadow": {
+      "vi": "Thắng bằng cách làm người khác thua có thể để lại quan hệ rạn nứt và danh tiếng xấu.",
+      "en": "Winning by making others lose can leave damaged relations and a poor reputation."
+    },
+    "caution": {
+      "vi": "Có chỗ chia rẽ về nghĩa: một số nguồn thấy kẻ thắng là kẻ mưu mẹo, số khác thấy là chiến thắng rỗng; điểm chung là cái giá phải trả.",
+      "en": "Sources split a little on whether the winner is cunning or merely hollow; all agree on the cost."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cãi nhau để thắng lý thay vì hiểu nhau; thắng lý mà mất tình.",
+          "en": "Arguing to be right rather than to understand; winning the point, losing the warmth."
+        },
+        "rev": {
+          "vi": "Có thể là lúc làm lành, hoặc thù hằn cũ vẫn chưa buông.",
+          "en": "It may be time to make peace, or an old grudge has not been dropped."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Cạnh tranh gay gắt hoặc chuyện đồng nghiệp chơi không đẹp; cân nhắc có đáng đánh đổi không.",
+          "en": "Sharp competition or a colleague playing dirty; weigh whether the fight is worth it."
+        },
+        "rev": {
+          "vi": "Bạn thôi chạy đua, hoặc xung đột cũ vẫn tiếp tục dù không còn mục tiêu.",
+          "en": "You stop racing, or an old conflict continues though its purpose is gone."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Lợi thế chiếm được bằng cách chèn ép có thể làm hỏng quan hệ lâu dài.",
+          "en": "An advantage taken by squeezing others can spoil a long-term relationship."
+        },
+        "rev": {
+          "vi": "Mất tiền vì tranh chấp hoặc bất đồng; xem lại xem thắng có đáng với chi phí không.",
+          "en": "Money lost to a dispute; reconsider whether winning is worth the cost."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang đặt chuyện thắng thua trên cả sự bình yên của mình.",
+          "en": "You are putting winning above your own peace."
+        },
+        "rev": {
+          "vi": "Bạn mệt vì cuộc đấu kéo dài, hoặc đang đón nhận hậu quả từ cách mình đã cư xử.",
+          "en": "You are weary from a long contest, or facing the consequences of how you behaved."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Hỏi mình: điều mình thật sự cần là thắng hay là giải quyết; chọn mục tiêu thứ hai.",
+        "en": "Ask whether you need to win or to resolve; choose the second."
+      },
+      "rev": {
+        "vi": "Nếu có lỗi, xin lỗi cụ thể một lần; nếu không, rút lui có chủ đích thay vì cố đánh tiếp.",
+        "en": "If you were at fault, apologize once and specifically; if not, step away on purpose rather than fighting on."
+      }
+    },
+    "notes": {
+      "vi": "Waite nhấn vào sự nhục nhã, mất mát; các nguồn hiện đại nhấn vào xung đột và thắng bằng mọi giá (Biddy Tarot). Ta theo cách đọc hiện đại, giữ ý về cái giá phải trả.",
+      "en": "Waite stresses dishonour and loss; modern sources stress conflict and winning at all costs (Biddy Tarot). We follow the modern reading and keep the point about the cost."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s06",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 6,
+    "element": "air",
+    "name": {
+      "vi": "Sáu Kiếm",
+      "en": "Six of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "chuyển tiếp",
+          "rời xa khó khăn",
+          "hành trình",
+          "bình tâm dần"
+        ],
+        "en": [
+          "transition",
+          "moving on",
+          "journey",
+          "gradual calm"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "kẹt lại",
+          "chưa buông được",
+          "hành trang nặng",
+          "chuyển đi gấp"
+        ],
+        "en": [
+          "stuck",
+          "cannot let go",
+          "heavy baggage",
+          "rushed departure"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người chèo thuyền đưa một người lớn và một đứa trẻ qua mặt nước; sáu kiếm chở theo: họ rời nơi đau để đến vùng yên hơn.",
+        "en": "A ferryman poles a woman and child across the water, six swords upright in the boat: they leave a place of pain for calmer shores."
+      },
+      "rev": {
+        "vi": "Thuyền chưa dám rời bến hoặc khó khăn bị mang theo; đi mà chưa buông.",
+        "en": "The boat will not leave shore, or the troubles travel with you; moving without letting go."
+      }
+    },
+    "light": {
+      "vi": "Có hướng đi ra khỏi thời kỳ khó và sự bình tĩnh dần quay lại.",
+      "en": "There is a way out of a hard period and calm slowly returns."
+    },
+    "shadow": {
+      "vi": "Rời đi không xóa được những thanh kiếm trong thuyền: nỗi đau vẫn đi cùng và cần được xử lý.",
+      "en": "Leaving does not remove the swords in the boat: the pain travels along and still needs working through."
+    },
+    "caution": {
+      "vi": "Lá nói về chuyển đổi dần, không phải thoát hẳn; mặt nước phía trước êm hơn nhưng chưa trọn vẹn.",
+      "en": "The card is about gradual transition, not a clean escape; the water ahead is calmer but not perfect."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Rời khỏi giai đoạn căng thẳng cùng nhau, hoặc một người bước ra để tìm sự yên ổn.",
+          "en": "Leaving a tense stretch together, or one person stepping away to find calm."
+        },
+        "rev": {
+          "vi": "Mang nguyên chuyện cũ sang mối quan hệ mới, hoặc chưa dám rời khỏi nơi không ổn.",
+          "en": "Carrying old issues into a new relationship, or not daring to leave an unhealthy place."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Chuyển việc, chuyển hướng hoặc rời một môi trường căng thẳng sang nơi ổn hơn.",
+          "en": "A job change, shift in direction, or leaving a tense workplace for a calmer one."
+        },
+        "rev": {
+          "vi": "Bạn ngập ngừng vì chưa sẵn sàng, hoặc chuyển đi quá vội mà chưa chuẩn bị.",
+          "en": "You hesitate because you are not ready, or move too hastily without preparing."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Giai đoạn tài chính khó đang dịu dần; vẫn cần kế hoạch thay vì chỉ trông vào thời gian.",
+          "en": "A tight financial period is easing; still make a plan instead of relying on time alone."
+        },
+        "rev": {
+          "vi": "Chuyển đi mà chưa giải quyết gốc rễ nên khó khăn có thể quay lại.",
+          "en": "Moving without dealing with the root cause means trouble can return."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang dần tách khỏi điều làm mình đau, và cần cho mình thời gian.",
+          "en": "You are gradually separating from what hurt you; give yourself time."
+        },
+        "rev": {
+          "vi": "Bạn nắm chặt điều đã qua, nên dù ở chỗ mới vẫn thấy nặng.",
+          "en": "You clutch the past, so even in a new place you feel weighed down."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đi từng bước và nhìn lại hành trang: giữ bài học, bỏ phần chỉ còn là gánh.",
+        "en": "Go step by step and check your baggage: keep the lessons, drop what is only a burden."
+      },
+      "rev": {
+        "vi": "Trước khi đi, giải quyết một việc dang dở quan trọng; sau đó đừng quay đầu liên tục.",
+        "en": "Before leaving, settle one important loose end; afterward, stop constantly looking back."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "s07",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 7,
+    "element": "air",
+    "name": {
+      "vi": "Bảy Kiếm",
+      "en": "Seven of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "mưu mẹo",
+          "lén lút",
+          "chiến lược",
+          "tránh né"
+        ],
+        "en": [
+          "strategy",
+          "stealth",
+          "deception",
+          "evasion"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "bị lộ",
+          "lương tâm cắn rứt",
+          "thú nhận",
+          "tự dối mình"
+        ],
+        "en": [
+          "exposure",
+          "guilty conscience",
+          "confession",
+          "self-deception"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người đàn ông rón rén rời trại với năm kiếm, bỏ lại hai: hành động bằng sự khéo léo, né tránh hoặc giấu giếm.",
+        "en": "A man tiptoes from a camp with five swords, leaving two: acting by cunning, evasion, or concealment."
+      },
+      "rev": {
+        "vi": "Điều giấu có nguy cơ lộ ra, hoặc đến lúc thú nhận và sửa lại.",
+        "en": "What was hidden risks surfacing, or it is time to confess and make amends."
+      }
+    },
+    "light": {
+      "vi": "Biết dùng chiến lược và linh hoạt thay vì đối đầu trực diện khi tình thế không cho phép.",
+      "en": "Using strategy and flexibility rather than a head-on clash when circumstances call for it."
+    },
+    "shadow": {
+      "vi": "Có thể là lừa dối, người khác hoặc chính mình; lấy được mà không dám đối diện thường kéo theo bất an.",
+      "en": "It may be deception of others or yourself; taking without facing up usually brings unease."
+    },
+    "caution": {
+      "vi": "Lá không nhất thiết có kẻ trộm; nó cũng có thể là sự khôn khéo hợp lý hoặc việc đang làm một mình.",
+      "en": "The card does not always mean a thief; it can be legitimate cunning or going it alone."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Có điều giấu giếm hoặc không nói thật trong quan hệ; cũng có thể là bạn đang tự lừa mình về tình cảm.",
+          "en": "Something is concealed or not told straight in the relationship; or you are fooling yourself about your feelings."
+        },
+        "rev": {
+          "vi": "Sự thật lộ ra, hoặc đến lúc thành thật và trả lại điều đã lấy.",
+          "en": "The truth comes out, or it is time to come clean and give back what was taken."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Đi đường vòng, làm việc một mình hoặc dùng mưu; coi chừng ai đó không minh bạch.",
+          "en": "Taking a workaround, working alone, or using tactics; watch for someone not being transparent."
+        },
+        "rev": {
+          "vi": "Sự gian dối bị phát hiện, hoặc bạn thôi cố lách và chịu trách nhiệm.",
+          "en": "A deception is found out, or you stop dodging and take responsibility."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có lợi ích chiếm được bằng cách lách; kiểm tra xem mình có minh bạch không.",
+          "en": "Gains obtained by cutting corners; check whether you are being transparent."
+        },
+        "rev": {
+          "vi": "Bị phát hiện chi tiêu hoặc khoản giấu giếm, hoặc bạn quyết thành thật về tài chính.",
+          "en": "A hidden expense or arrangement is discovered, or you decide to be honest about finances."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang tìm cách thoát nhanh thay vì đối diện, và có thể đang tự biện hộ.",
+          "en": "You look for a quick exit rather than facing things, and may be rationalizing."
+        },
+        "rev": {
+          "vi": "Cảm giác tội lỗi hoặc lo bị lộ đè nặng; thú nhận có thể nhẹ hơn tiếp tục giấu.",
+          "en": "Guilt or fear of exposure weighs on you; confessing may be lighter than hiding."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Hỏi thẳng: mình đang tránh điều gì; nếu khôn khéo, chắc là nó vẫn trung thực.",
+        "en": "Ask plainly what you are avoiding; if you are being clever, make sure it is still honest."
+      },
+      "rev": {
+        "vi": "Nói ra phần sự thật bạn đang giấu với một người cần biết, rồi sửa nếu có thể.",
+        "en": "Tell the person who needs to know the part you are hiding, then repair if you can."
+      }
+    },
+    "notes": {
+      "vi": "Waite ghi nghĩa rất mâu thuẫn (kế hoạch, hy vọng, nhưng cũng cãi vã, có thể thất bại); các nguồn hiện đại đồng thuận hơn ở: lừa dối/ lén lút hoặc hành động khôn khéo. Ta nêu cả hai.",
+      "en": "Waite lists contradictory meanings (design, hope, but also quarrels and possible failure); modern sources agree more on deception or stealth, or acting strategically. Both are stated."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s08",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 8,
+    "element": "air",
+    "name": {
+      "vi": "Tám Kiếm",
+      "en": "Eight of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "bị mắc kẹt",
+          "tự trói mình",
+          "lo âu",
+          "nhìn hạn hẹp"
+        ],
+        "en": [
+          "trapped",
+          "self-binding",
+          "anxiety",
+          "limited view"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "tự giải thoát",
+          "thấy lối ra",
+          "bớt sợ",
+          "chịu trách nhiệm"
+        ],
+        "en": [
+          "freeing yourself",
+          "seeing a way out",
+          "less fear",
+          "owning responsibility"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người phụ nữ bị bịt mắt, trói lỏng, đứng giữa vòng kiếm trên nền đất ngập nước: cảm giác bị nhốt, nhưng dây trói lỏng và lối đi không bị chắn.",
+        "en": "A blindfolded, loosely bound woman stands among swords on flooded ground: she feels trapped, yet the bindings are loose and the way is not blocked."
+      },
+      "rev": {
+        "vi": "Dải bịt mắt tụt xuống: bạn thấy rằng nhiều ràng buộc là do suy nghĩ của mình, và bắt đầu cựa quậy.",
+        "en": "The blindfold slips: you see that many of the restraints are your own thinking, and begin to move."
+      }
+    },
+    "light": {
+      "vi": "Biết được rằng có lối ra là bước đầu của việc thoát khỏi vòng lo sợ.",
+      "en": "Knowing there is a way out is the first step out of the loop of fear."
+    },
+    "shadow": {
+      "vi": "Cảm giác bế tắc có thật nhưng có thể được duy trì bởi niềm tin cũ, nỗi sợ hoặc thói quen nghĩ hạn chế.",
+      "en": "The sense of being stuck is real but may be kept up by old beliefs, fear, or limiting thought habits."
+    },
+    "caution": {
+      "vi": "Không phải ai cũng tự trói mình: có hoàn cảnh thật sự bị giới hạn; hãy phân biệt giới hạn bên ngoài và bên trong.",
+      "en": "Not everyone ties themselves up: some limits are genuine; tell apart external and internal constraints."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Cảm thấy kẹt trong mối quan hệ, hoặc không dám yêu vì sợ hãi cũ.",
+          "en": "Feeling stuck in a relationship, or not daring to love because of old fear."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu tháo dây: nói ra nhu cầu hoặc rời khỏi một thế bế tắc.",
+          "en": "You start untying: voicing a need or leaving a stuck situation."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Cảm giác không còn lựa chọn trong công việc; có thể nhiều lối hơn bạn tưởng nếu chịu nhìn.",
+          "en": "A feeling of no options at work; there may be more routes than you think if you look."
+        },
+        "rev": {
+          "vi": "Bạn chủ động nhờ giúp đỡ hoặc thử một hướng mới sau thời gian tê liệt.",
+          "en": "You ask for help or try a new route after a stretch of paralysis."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Lo lắng về tiền khiến bạn thấy mình không có đường nào; liệt kê rõ các lựa chọn thực tế.",
+          "en": "Money worry makes it feel like there are no options; list the realistic ones."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu thoát khỏi nỗi lo tiền, nhờ làm rõ con số hoặc xin lời khuyên phù hợp.",
+          "en": "You begin to escape money anxiety by clarifying numbers or seeking appropriate advice."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang tự nói với mình rằng mình bất lực; đó là câu chuyện, không hoàn toàn là sự thật.",
+          "en": "You tell yourself you are helpless; that is a story, not entirely a fact."
+        },
+        "rev": {
+          "vi": "Bạn nhận ra nỗi sợ là phần lớn sợi dây, và bắt đầu lấy lại quyền chọn.",
+          "en": "You realize fear is most of the rope and begin to reclaim choice."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Viết ra ba bước nhỏ khả thi và làm bước đầu tiên hôm nay.",
+        "en": "Write three small feasible steps and take the first one today."
+      },
+      "rev": {
+        "vi": "Nhờ một người bên ngoài nhìn tình huống để chỉ ra lối bạn chưa thấy.",
+        "en": "Ask an outside person to look at the situation and point out the exits you cannot see."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "s09",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 9,
+    "element": "air",
+    "name": {
+      "vi": "Chín Kiếm",
+      "en": "Nine of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "lo âu",
+          "mất ngủ",
+          "ác mộng",
+          "day dứt"
+        ],
+        "en": [
+          "anxiety",
+          "sleeplessness",
+          "nightmares",
+          "torment"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lo âu giảm dần",
+          "tìm giúp đỡ",
+          "nỗi sợ phóng đại",
+          "kiệt quệ"
+        ],
+        "en": [
+          "easing anxiety",
+          "seeking help",
+          "exaggerated fear",
+          "depletion"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người ngồi bật dậy trên giường, hai tay ôm mặt, chín kiếm treo trên tường: nỗi lo đêm khuya đang đè nặng và có phần được đầu óc phóng đại.",
+        "en": "A person sits bolt upright in bed, face in hands, nine swords hanging on the wall: night-time worry presses down, partly magnified by the mind."
+      },
+      "rev": {
+        "vi": "Nỗi lo vẫn nặng nhưng bắt đầu có lối: nói ra, tìm người giúp hoặc nhận ra nó lớn hơn thực tế.",
+        "en": "The worry is still heavy but finding a way through: speaking up, seeking help, or seeing it as bigger than reality."
+      }
+    },
+    "light": {
+      "vi": "Cho thấy bạn nhận ra mình đang quá tải, và đó là lúc có thể tìm sự giúp đỡ.",
+      "en": "It shows you notice you are overloaded, and that is when help can be sought."
+    },
+    "shadow": {
+      "vi": "Lo âu, tội lỗi hoặc ám ảnh có thể ăn mòn giấc ngủ và sức khỏe tinh thần nếu cứ giữ một mình.",
+      "en": "Anxiety, guilt, or rumination can erode sleep and mental health if you keep it alone."
+    },
+    "caution": {
+      "vi": "Lá chỉ phản ánh trạng thái tinh thần, không phải chẩn đoán; nếu lo âu kéo dài, nên gặp chuyên gia.",
+      "en": "The card reflects a mental state, not a diagnosis; if distress persists, see a professional."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Bạn lo mối quan hệ sẽ hỏng và thức trắng nghĩ ngợi; nỗi sợ có thể nặng hơn sự việc.",
+          "en": "You fear the relationship will fail and lie awake; the dread may outweigh the facts."
+        },
+        "rev": {
+          "vi": "Nói ra với đối phương hoặc người thân giúp nỗi lo bớt tưởng tượng.",
+          "en": "Talking to your partner or a confidant makes the worry less imagined."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Áp lực công việc tràn sang đêm; đầu óc không tắt được dù đã hết giờ.",
+          "en": "Work pressure spills into the night; your mind will not switch off after hours."
+        },
+        "rev": {
+          "vi": "Bạn bắt đầu chia việc hoặc xin hỗ trợ, nên cảm giác ngộp bớt đi.",
+          "en": "You begin to delegate or ask for support, and the sense of drowning eases."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Lo tiền chiếm hết đầu óc; việc ghi ra thực tế thường nhỏ hơn nỗi sợ trong đêm.",
+          "en": "Money worry fills your mind; writing down the facts often shows them smaller than night fears."
+        },
+        "rev": {
+          "vi": "Bạn đang cố giữ bình tĩnh về tài chính bằng việc làm rõ con số.",
+          "en": "You are steadying yourself about finances by clarifying the figures."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang tự trừng phạt mình bằng những suy nghĩ lặp lại.",
+          "en": "You are punishing yourself with repeating thoughts."
+        },
+        "rev": {
+          "vi": "Bạn kiệt vì nghĩ quá nhiều; nhưng đã bắt đầu thấy ánh sáng bên ngoài khỏi cơn lo.",
+          "en": "You are worn out from overthinking, but starting to see light beyond the worry."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói ra nỗi lo với một người, đồng thời đặt lịch ngủ và nghỉ ổn định.",
+        "en": "Say the worry out loud to one person and keep a steady sleep and rest schedule."
+      },
+      "rev": {
+        "vi": "Nếu lo âu kéo dài, tìm chuyên gia; trước mắt ghi nỗi lo ra giấy và tách phần có thể làm với phần không.",
+        "en": "If anxiety lingers, see a professional; meanwhile write the worry down and separate what you can act on from what you cannot."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  },
+  {
+    "id": "s10",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 10,
+    "element": "air",
+    "name": {
+      "vi": "Mười Kiếm",
+      "en": "Ten of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "kết thúc đau đớn",
+          "phản bội",
+          "chạm đáy",
+          "bình minh sau cùng"
+        ],
+        "en": [
+          "painful ending",
+          "betrayal",
+          "rock bottom",
+          "dawn after"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "hồi phục",
+          "không chịu buông",
+          "kéo dài đau khổ",
+          "qua điểm tồi tệ nhất"
+        ],
+        "en": [
+          "recovery",
+          "refusing to let go",
+          "prolonged suffering",
+          "past the worst"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người nằm sấp, mười kiếm cắm lưng, bầu trời đen nhưng phía chân trời đã hửng sáng: một kết thúc đau và đã hoàn tất, không còn đi xuống thêm.",
+        "en": "A figure lies face down, ten swords in the back, the sky black yet dawn glowing on the horizon: a painful ending, complete, with nowhere further to fall."
+      },
+      "rev": {
+        "vi": "Điểm tồi tệ nhất đã qua và bạn bắt đầu đứng lên, hoặc bạn bám vào tình huống đã chết và kéo dài đau khổ.",
+        "en": "The worst is behind you and you begin to rise, or you cling to a dead situation and prolong the pain."
+      }
+    },
+    "light": {
+      "vi": "Vì đã chạm đáy nên không thể tệ hơn; đây là chỗ bắt đầu lại, dù chậm.",
+      "en": "Having hit bottom, it cannot get worse; this is where a fresh start begins, however slowly."
+    },
+    "shadow": {
+      "vi": "Nỗi đau có thật và có thể là phản bội, mất mát hoặc thất bại lớn; dễ phóng đại thành bi kịch hoặc đóng vai nạn nhân.",
+      "en": "The pain is real and may be a betrayal, loss, or major failure; it is easy to dramatize it or settle into the victim role."
+    },
+    "caution": {
+      "vi": "Lá này hiếm khi nghĩa đen; thường là kết thúc của một giai đoạn, một niềm tin hoặc quan hệ, không phải báo hiệu tai họa.",
+      "en": "This card is rarely literal; it usually marks the end of a phase, belief, or relationship, not looming disaster."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một mối quan hệ kết thúc đau đớn; cần thời gian, nhưng chuyện này khép lại.",
+          "en": "A relationship ends painfully; you need time, but this chapter has closed."
+        },
+        "rev": {
+          "vi": "Bạn khó rời khỏi cái đã hết, hoặc đã qua cơn đau và dần mở lòng lại.",
+          "en": "You struggle to leave what is finished, or have passed the pain and are slowly opening again."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Một vị trí, dự án hoặc con đường nghề nghiệp sụp đổ; xem đây là điểm chốt rồi xây lại.",
+          "en": "A role, project, or career path collapses; treat it as a closing point, then rebuild."
+        },
+        "rev": {
+          "vi": "Bạn đang giữ lấy dự án đã chết, hoặc bắt đầu hồi phục sau đợt sa sút nghề nghiệp.",
+          "en": "You hold onto a dead project, or begin recovering after a professional setback."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Thua lỗ hoặc mất nguồn thu; điều cần là đối diện số liệu và dựng lại từng bước.",
+          "en": "A loss or income gone; what is needed is facing the figures and rebuilding step by step."
+        },
+        "rev": {
+          "vi": "Bạn thôi chạy theo khoản không còn khả thi, hoặc dần ổn định lại sau khủng hoảng tiền bạc.",
+          "en": "You stop chasing what is no longer viable, or gradually stabilize after a money crisis."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Cái cũ đã xong; bạn được phép nghỉ, than khóc, rồi đứng dậy khi sẵn sàng.",
+          "en": "The old is done; you may rest, grieve, then rise when ready."
+        },
+        "rev": {
+          "vi": "Cơn đau đang kéo dài vì bạn chưa chịu khép lại chuyện cũ; điều đó là bình thường và có lối ra.",
+          "en": "The pain drags on because you have not closed the old chapter; that is common and there is a way through."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Thừa nhận điều đã kết thúc, nhờ người thân đỡ bạn, và chỉ chọn một việc nhỏ cho ngày mai.",
+        "en": "Admit what has ended, let people close to you support you, and choose one small thing for tomorrow."
+      },
+      "rev": {
+        "vi": "Ngừng đào lại vết thương; đặt một dấu mốc khép lại, như một lá thư không gửi hoặc một nghi thức nhỏ.",
+        "en": "Stop reopening the wound; mark an ending with something like an unsent letter or a small ritual."
+      }
+    },
+    "notes": {
+      "vi": "Các nguồn thống nhất đây là lá đau nhất bộ Kiếm. Waite nói rõ không phải lá chết chóc, chỉ là nỗi đau, buồn, hoang tàn; nguồn hiện đại (Biddy Tarot) thêm hồi phục khi ngược. Một số trang (Trusted Tarot) viết rất định mệnh ('không thể tránh'); ta không theo hướng đó, chỉ giữ ý kết thúc và ánh bình minh.",
+      "en": "Sources agree this is the most painful Swords card. Waite says plainly it is not a card of death, only pain, sadness, desolation; modern sources (Biddy Tarot) add recovery when reversed. Some pages (Trusted Tarot) read it as fated and unavoidable; we do not follow that, keeping only the ending and the dawn."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s11",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 11,
+    "element": "air",
+    "name": {
+      "vi": "Thị Đồng Kiếm",
+      "en": "Page of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "tò mò",
+          "học hỏi",
+          "cảnh giác",
+          "nhanh trí"
+        ],
+        "en": [
+          "curiosity",
+          "learning",
+          "vigilance",
+          "quick wit"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lời lẽ gay gắt",
+          "ba hoa",
+          "hấp tấp",
+          "tin đồn"
+        ],
+        "en": [
+          "sharp words",
+          "gossip",
+          "haste",
+          "scattered thinking"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Người trẻ giơ kiếm giữa gió mạnh, mây cuộn phía sau: háo hức tìm hiểu, nhanh trí nhưng còn chưa vững.",
+        "en": "A youth raises a sword in strong wind with clouds churning behind: eager to learn and quick-minded, but not yet steady."
+      },
+      "rev": {
+        "vi": "Nói trước khi nghĩ, tò mò thành soi mói, hoặc ý tưởng nhiều mà không đi tới đâu.",
+        "en": "Speaking before thinking, curiosity turning into prying, or many ideas leading nowhere."
+      }
+    },
+    "light": {
+      "vi": "Đầu óc nhanh, thích đặt câu hỏi và sẵn sàng tiếp thu thông tin mới.",
+      "en": "A quick mind, fond of questions and ready to absorb new information."
+    },
+    "shadow": {
+      "vi": "Thiếu kinh nghiệm: dễ tranh luận để khoe, kết luận sớm và nói những điều chưa kiểm chứng.",
+      "en": "Short on experience: apt to argue for show, conclude early, and say unverified things."
+    },
+    "caution": {
+      "vi": "Đây là lá về tính cách và cách nghĩ; đừng đọc thành sự kiện cụ thể nếu bối cảnh không khớp.",
+      "en": "This is a card of temperament and thinking style; do not read it as a specific event if context does not fit."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Giao tiếp hào hứng, tò mò về nhau; cẩn thận với lời nói đùa hay chọc ghẹo vượt giới hạn.",
+          "en": "Lively, curious communication; mind jokes and teasing that overstep."
+        },
+        "rev": {
+          "vi": "Nói chuyện nhiều mà thiếu chân thành, hoặc tin đồn chen vào giữa hai người.",
+          "en": "Plenty of talk with little sincerity, or gossip creeping between two people."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Giai đoạn học hỏi, nghiên cứu hoặc nhận tin mới; hãy hỏi nhiều và ghi chép.",
+          "en": "A time of learning, research, or fresh news; ask a lot and take notes."
+        },
+        "rev": {
+          "vi": "Thông tin sai hoặc lời nói thiếu cân nhắc gây rắc rối trong công việc.",
+          "en": "Wrong information or careless words cause trouble at work."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Nên tìm hiểu kỹ trước khi quyết định chi; chú ý tới thông tin từ nguồn đáng tin.",
+          "en": "Research thoroughly before deciding to spend; mind information from reliable sources."
+        },
+        "rev": {
+          "vi": "Quyết định dựa trên tin đồn hoặc thông tin chưa kiểm chứng dễ dẫn tới sai lệch.",
+          "en": "A decision based on rumor or unverified information tends to go astray."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang tò mò, muốn hiểu mọi thứ; thử đặt câu hỏi hay hơn trước khi đưa ý kiến.",
+          "en": "You are curious and want to understand everything; try asking better questions before giving opinions."
+        },
+        "rev": {
+          "vi": "Bạn nói nhanh hơn nghĩ, hoặc đầu óc phân tán nhiều hướng.",
+          "en": "You speak faster than you think, or your mind scatters across too many directions."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Học một chủ đề mới và kiểm tra nguồn trước khi chia sẻ.",
+        "en": "Take up a new topic and check sources before sharing."
+      },
+      "rev": {
+        "vi": "Dừng lại một nhịp trước khi nhắn hay nói điều có thể gây tổn thương.",
+        "en": "Pause a beat before sending or saying anything that might hurt."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người trẻ hoặc người mới vào nghề, hay hỏi, nói nhanh, ham tranh luận; có thể thông minh nhưng còn thiếu độ chín.",
+        "en": "A young or new-to-the-field person who asks a lot, talks fast, enjoys debate; bright but not yet mature."
+      },
+      "asAspect": {
+        "vi": "Phần trong bạn muốn học và hỏi, hoặc thói quen nói trước khi cân nhắc.",
+        "en": "The part of you that wants to learn and ask, or the habit of speaking before weighing things."
+      }
+    },
+    "notes": {
+      "vi": "Waite nhấn vào cảnh giác, quan sát, thậm chí do thám; hiện đại (Biddy Tarot) nhấn vào tò mò, ý tưởng mới, giao tiếp. Ta giữ cả hai: tò mò và cảnh giác.",
+      "en": "Waite stresses vigilance, observation, even spying; modern (Biddy Tarot) stresses curiosity, new ideas, communication. We keep both: curiosity and vigilance."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s12",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 12,
+    "element": "air",
+    "name": {
+      "vi": "Hiệp Sĩ Kiếm",
+      "en": "Knight of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "quyết liệt",
+          "tốc độ",
+          "tham vọng",
+          "thẳng thừng"
+        ],
+        "en": [
+          "drive",
+          "speed",
+          "ambition",
+          "bluntness"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "hấp tấp",
+          "hung hăng",
+          "thiếu suy xét",
+          "kiệt sức"
+        ],
+        "en": [
+          "rashness",
+          "aggression",
+          "recklessness",
+          "burnout"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Hiệp sĩ phi nước đại ngược gió, cây cối cong rạp: lao thẳng đến mục tiêu, nhanh và không do dự.",
+        "en": "A knight gallops into the wind, trees bent over: charging straight at the goal, fast and without hesitation."
+      },
+      "rev": {
+        "vi": "Sự hấp tấp vấp phải hậu quả, hoặc đà lao tới cạn ngay khi gặp trở ngại.",
+        "en": "Haste meets consequences, or the charge runs dry at the first obstacle."
+      }
+    },
+    "light": {
+      "vi": "Cho bạn sự dứt khoát, khả năng hành động nhanh và dám nói thẳng.",
+      "en": "Gives decisiveness, quick action, and willingness to speak plainly."
+    },
+    "shadow": {
+      "vi": "Lao tới mà không nhìn quanh dễ gây va chạm, đối đầu và bỏ qua cảm xúc người khác; quên kiểm tra chi tiết.",
+      "en": "Charging without looking around invites collisions and confrontation and overlooks others' feelings; details go unchecked."
+    },
+    "caution": {
+      "vi": "Lá nói về tốc độ và hướng đi, không tự bảo đảm kết quả tốt hoặc xấu.",
+      "en": "The card speaks of speed and direction; it guarantees neither a good nor a bad outcome."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Theo đuổi nhanh và thẳng; có thể làm đối phương choáng ngợp hoặc nóng rồi nguội.",
+          "en": "Pursuit that is fast and direct; can overwhelm the other person or run hot then cold."
+        },
+        "rev": {
+          "vi": "Lời nói thiếu tế nhị, hoặc bạn rút đi đột ngột giữa chừng.",
+          "en": "Tactless words, or a sudden withdrawal midway."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Đẩy dự án rất nhanh và rất tập trung; chú ý phối hợp với đồng đội.",
+          "en": "Pushing a project hard and focused; watch coordination with teammates."
+        },
+        "rev": {
+          "vi": "Làm ẩu vì vội, hoặc đồng nghiệp hung hăng gây xáo trộn.",
+          "en": "Sloppy work from rushing, or an aggressive colleague causing disruption."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Có xu hướng quyết nhanh về tiền; dừng để kiểm lại trước khi cam kết.",
+          "en": "A tendency to decide fast about money; pause to double-check before committing."
+        },
+        "rev": {
+          "vi": "Quyết định tiền bạc bốc đồng hoặc bỏ dở kế hoạch chưa xong.",
+          "en": "Impulsive money decisions or abandoning an unfinished plan."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn đang rất hăng và tập trung vào một mục tiêu; hãy để mắt đến hậu quả đi kèm.",
+          "en": "You are driven and focused on one goal; keep an eye on the side effects."
+        },
+        "rev": {
+          "vi": "Năng lượng bị xả vào tranh cãi, hoặc bạn đột ngột chùn lại giữa đường.",
+          "en": "Energy is spent on arguments, or you suddenly stall midway."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Đặt mục tiêu rõ, rồi dừng một nhịp để xem điều mình đang bỏ qua.",
+        "en": "Set a clear goal, then pause once to see what you are overlooking."
+      },
+      "rev": {
+        "vi": "Giảm tốc trước khi phản hồi; kiểm tra sự việc trước khi phản ứng.",
+        "en": "Slow down before replying; verify the facts before reacting."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người nhanh nhảu, thẳng, tham vọng, nói là làm; dễ lấn lướt hoặc nóng nảy.",
+        "en": "A fast, direct, ambitious person who acts on their word; may steamroll others or run hot."
+      },
+      "asAspect": {
+        "vi": "Phần trong bạn lao vào hành động dứt khoát, hoặc thói quen phản ứng gấp không suy xét.",
+        "en": "The part of you that charges into decisive action, or the habit of reacting without thought."
+      }
+    },
+    "notes": {
+      "vi": "Biddy Tarot đọc là quyết liệt, nhanh, hướng mục tiêu; Waite và Trusted Tarot nhấn dũng cảm nhưng cũng đối đầu, thù địch. Ta nêu cả mặt xung đột trong bóng tối.",
+      "en": "Biddy Tarot reads driven, fast, goal-oriented; Waite and Trusted Tarot add bravery but also confrontation and enmity. We include the conflict side in the shadow."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s13",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 13,
+    "element": "air",
+    "name": {
+      "vi": "Hoàng Hậu Kiếm",
+      "en": "Queen of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "sắc sảo",
+          "độc lập",
+          "thẳng thắn",
+          "trải đời"
+        ],
+        "en": [
+          "perceptive",
+          "independent",
+          "direct",
+          "experienced"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "lạnh lùng",
+          "cay nghiệt",
+          "dễ bị chi phối",
+          "chỉ trích"
+        ],
+        "en": [
+          "cold",
+          "bitter",
+          "easily influenced",
+          "critical"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Bà ngồi nghiêng, giơ một tay và một kiếm thẳng đứng trên nền trời thoáng: nhìn rõ, nói thẳng, không bị lời ngọt đánh lừa.",
+        "en": "She sits in profile, one hand raised, sword upright against open sky: seeing clearly, speaking directly, not swayed by flattery."
+      },
+      "rev": {
+        "vi": "Sự sắc sảo biến thành cay nghiệt, hoặc nỗi đau cũ khiến bạn dựng tường quanh mình.",
+        "en": "Perceptiveness turns to bitterness, or old hurt makes you build walls."
+      }
+    },
+    "light": {
+      "vi": "Có tư duy rõ ràng, trung thực và biết giữ ranh giới mà không bị cảm xúc kéo đi.",
+      "en": "Clear thinking, honesty, and boundaries held without being swept by emotion."
+    },
+    "shadow": {
+      "vi": "Có thể lạnh hoặc quá phê phán, giữ khoảng cách vì từng bị tổn thương.",
+      "en": "Can be cold or overly critical, keeping distance because of past hurt."
+    },
+    "caution": {
+      "vi": "Lá nói về phẩm chất lý trí và thẳng thắn, không nhất thiết là một phụ nữ; đừng đồng nhất nó với vô cảm.",
+      "en": "This is a quality of reason and directness, not necessarily a woman; do not equate it with coldness."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Một mối quan hệ cần sự thẳng thắn và ranh giới rõ; tình cảm thể hiện qua sự trung thực.",
+          "en": "A relationship that needs directness and clear boundaries; affection shown through honesty."
+        },
+        "rev": {
+          "vi": "Bạn che cảm xúc bằng sự mỉa mai, hoặc dùng lý lẽ để giữ người khác ở xa.",
+          "en": "You hide feeling behind sarcasm, or use logic to keep others at a distance."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Năng lực phân tích và giao tiếp rõ ràng giúp bạn xử lý tình huống khó trong công việc.",
+          "en": "Analytical skill and clear communication help you handle tricky work situations."
+        },
+        "rev": {
+          "vi": "Phê bình quá khắt khe hoặc lạnh lùng với đồng nghiệp làm xấu không khí làm việc.",
+          "en": "Over-harsh criticism or coldness toward colleagues sours the working atmosphere."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Quản lý tiền với đầu óc tỉnh táo và biết nói không với khoản không cần thiết.",
+          "en": "Managing money with a clear head and saying no to the unnecessary."
+        },
+        "rev": {
+          "vi": "Quá khắt khe hoặc bi quan về tiền khiến bạn bỏ lỡ chỗ cần linh hoạt.",
+          "en": "Being too strict or pessimistic about money makes you miss where flexibility is needed."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn cần sự thật rõ ràng và sẵn sàng đặt ranh giới; tin vào quan sát của mình.",
+          "en": "You want clear truth and are ready to set limits; trust your observations."
+        },
+        "rev": {
+          "vi": "Bạn đang chọn cứng rắn để tự bảo vệ; thử mềm đi một chút ở nơi an toàn.",
+          "en": "You are choosing hardness to protect yourself; try softening a little where it is safe."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói thẳng điều bạn cần, bằng giọng rõ ràng và không đổ lỗi.",
+        "en": "State plainly what you need, in a clear voice without blame."
+      },
+      "rev": {
+        "vi": "Nhắc mình rằng ranh giới không cần đi cùng sự lạnh nhạt; thử nói một câu ấm hơn.",
+        "en": "Remind yourself that boundaries do not require coldness; try saying one warmer sentence."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người sắc sảo, độc lập, nói thẳng, từng trải qua mất mát nên khó bị dụ; có thể lạnh với người chưa quen.",
+        "en": "A sharp, independent, direct person shaped by loss and hard to fool; may seem cold to those who do not know them."
+      },
+      "asAspect": {
+        "vi": "Khía cạnh lý trí, rõ ràng, biết giữ ranh giới; hoặc mặt cay nghiệt khi bạn tự bảo vệ quá mức.",
+        "en": "The reasoned, clear, boundary-keeping side of you; or the bitter side when you over-protect yourself."
+      }
+    },
+    "notes": {
+      "vi": "Waite gắn lá với nỗi buồn, mất mát, sự từng trải; hiện đại (Biddy Tarot) nhấn vào độc lập, phán đoán khách quan, ranh giới. Ta kết hợp: sắc sảo vì đã trải qua mất mát. Khi ngược, Biddy nói dễ bị tác động, quá cảm xúc hoặc lạnh lùng.",
+      "en": "Waite ties the card to sorrow, loss, and experience; modern (Biddy Tarot) stresses independence, unbiased judgment, boundaries. We combine them: perceptive because of past loss. Reversed, Biddy cites being easily influenced, over-emotional, or cold."
+    },
+    "review": "ai-draft"
+  },
+  {
+    "id": "s14",
+    "arcana": "minor",
+    "suit": "swords",
+    "number": 14,
+    "element": "air",
+    "name": {
+      "vi": "Quốc Vương Kiếm",
+      "en": "King of Swords"
+    },
+    "keywords": {
+      "up": {
+        "vi": [
+          "công bằng",
+          "uy quyền trí tuệ",
+          "logic",
+          "kỷ luật"
+        ],
+        "en": [
+          "fairness",
+          "intellectual authority",
+          "logic",
+          "discipline"
+        ]
+      },
+      "rev": {
+        "vi": [
+          "độc đoán",
+          "thao túng",
+          "lạnh lùng",
+          "lạm dụng quyền"
+        ],
+        "en": [
+          "tyranny",
+          "manipulation",
+          "coldness",
+          "abuse of authority"
+        ]
+      }
+    },
+    "summary": {
+      "up": {
+        "vi": "Nhà vua ngồi thẳng, kiếm dựng đứng trước mặt, nhìn thẳng: quyết định bằng lý lẽ, theo nguyên tắc và chịu trách nhiệm.",
+        "en": "The king sits upright, sword raised before him, gaze direct: deciding by reason, by principle, and bearing responsibility."
+      },
+      "rev": {
+        "vi": "Quyền lực trí tuệ bị dùng để áp đặt, chê bai hoặc thao túng bằng lời lẽ.",
+        "en": "Intellectual authority is used to impose, belittle, or manipulate with words."
+      }
+    },
+    "light": {
+      "vi": "Cho bạn tư duy chiến lược, sự công bằng và khả năng quyết định bình tĩnh dưới áp lực.",
+      "en": "Gives strategic thinking, fairness, and calm decisions under pressure."
+    },
+    "shadow": {
+      "vi": "Quá lý trí có thể bỏ qua cảm xúc, thiếu thương cảm hoặc lạnh lùng với người cần sự ấm áp.",
+      "en": "Too much reason can overlook feeling, lack compassion, or be cold to those needing warmth."
+    },
+    "caution": {
+      "vi": "Đây là phẩm chất, không nhất thiết là một người đàn ông; cũng đừng đồng nhất lý trí với đúng.",
+      "en": "This is a quality, not necessarily a man; and do not equate rationality with being right."
+    },
+    "topics": {
+      "love": {
+        "up": {
+          "vi": "Mối quan hệ dựa trên tôn trọng và nguyên tắc rõ ràng; cần thêm chỗ cho cảm xúc.",
+          "en": "A relationship built on respect and clear principles; it needs more room for feeling."
+        },
+        "rev": {
+          "vi": "Kiểm soát bằng lý lẽ hoặc phê phán lạnh, khiến người kia khó chia sẻ.",
+          "en": "Control through logic or cold critique makes it hard for the other to open up."
+        }
+      },
+      "career": {
+        "up": {
+          "vi": "Có người, hoặc chính bạn, ra quyết định công bằng và có chiến lược trong công việc.",
+          "en": "Someone, or you, making fair and strategic decisions at work."
+        },
+        "rev": {
+          "vi": "Cấp trên hoặc bạn đang dùng quyền để áp đặt, hoặc ra quyết định thiếu minh bạch.",
+          "en": "A superior or yourself using authority to impose, or deciding without transparency."
+        }
+      },
+      "money": {
+        "up": {
+          "vi": "Quản lý tiền bằng nguyên tắc rõ ràng và tham khảo ý kiến đáng tin cậy.",
+          "en": "Handling money with clear rules and reliable counsel."
+        },
+        "rev": {
+          "vi": "Lạm dụng ưu thế để ép điều kiện, hoặc cứng nhắc quá mức trong chuyện tiền.",
+          "en": "Using leverage to force terms, or being excessively rigid about money."
+        }
+      },
+      "self": {
+        "up": {
+          "vi": "Bạn nhìn tình huống bằng cái đầu bình tĩnh và đặt tiêu chuẩn cho mình.",
+          "en": "You look at the situation with a calm head and set standards for yourself."
+        },
+        "rev": {
+          "vi": "Bạn nghi ngờ hoặc chỉ trích quá mức, hoặc dùng lý lẽ để tránh phải cảm.",
+          "en": "You doubt or criticize excessively, or use logic to avoid feeling."
+        }
+      }
+    },
+    "advice": {
+      "up": {
+        "vi": "Nói rõ tiêu chuẩn của mình và áp dụng đều tay cho cả bản thân.",
+        "en": "State your standards clearly and apply them evenly, including to yourself."
+      },
+      "rev": {
+        "vi": "Xem lại lần gần nhất bạn dùng lý lẽ để thắng; hỏi xem người kia có được lắng nghe không.",
+        "en": "Revisit the last time you used logic to win; ask whether the other person was heard."
+      }
+    },
+    "court": {
+      "asPerson": {
+        "vi": "Người có chuyên môn và uy quyền trí tuệ, như luật sư, nhà quản lý, người cố vấn; công bằng nhưng có thể lạnh và nghiêm.",
+        "en": "A person with expertise and intellectual authority, such as a lawyer, manager, or advisor; fair but can be cold and stern."
+      },
+      "asAspect": {
+        "vi": "Mặt có nguyên tắc, rõ ràng, quyết đoán trong bạn; hoặc mặt kiểm soát và khắt khe.",
+        "en": "The principled, clear, decisive side of you; or the controlling and exacting side."
+      }
+    },
+    "notes": null,
+    "review": "ai-draft"
+  }
+]
