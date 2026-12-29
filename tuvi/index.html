@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tử vi — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Lập lá số Tử vi mười hai cung từ ngày giờ sinh, tính ngay trong trình duyệt của bạn.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/han.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/tuvi.css">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
+</head>
+<body class="tuvi" data-step="birth">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="scene" aria-hidden="true"><i class="compass" id="compass"></i><i class="waves"></i></div>
+
+<main id="main" tabindex="-1">
+<nav class="nav" data-i18n-attr="aria-label:tv.steps">
+  <button type="button" class="nb" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span data-i18n="tv.prev">Quay lại</span></button>
+  <ol class="phases" id="phases">
+    <li data-for="birth"><button type="button"><i aria-hidden="true">1</i><span data-i18n="tv.step.1">Ngày giờ sinh</span></button></li>
+    <li data-for="chart"><button type="button"><i aria-hidden="true">2</i><span data-i18n="tv.step.2">Lá số</span></button></li>
+  </ol>
+  <div class="nr">
+    <button type="button" class="nb" id="restart" data-i18n-attr="aria-label:tv.restart;title:tv.restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.300-5.200M5 4.500v4h4"/></svg><span data-i18n="tv.restart">Nhập lại</span></button>
+    <a class="nb" href="/" data-i18n-attr="aria-label:tv.home;title:tv.home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.500L12 5l8 6.500M6.500 10v9h11v-9"/></svg><span data-i18n="tv.home">Trang chủ</span></a>
+  </div>
+</nav>
+
+<section class="step birth" data-step="birth" aria-labelledby="h-birth">
+  <form id="form" autocomplete="off" spellcheck="false" novalidate>
+    <header class="v-hero">
+      <a class="v-back" href="/#dong" data-i18n="tv.back">Cổng Đông</a>
+      <h1 id="h-birth" tabindex="-1" data-i18n="tv.h1">Tử vi</h1>
+      <p data-i18n="tv.lede">Ngày giờ bạn sinh ra, trải thành mười hai cung.</p>
+    </header>
+    <fieldset class="f-date">
+      <legend data-i18n="tv.date">Ngày sinh dương lịch</legend>
+      <div class="dmy">
+        <label><span data-i18n="tv.d">Ngày</span><input id="d" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="e-date"></label>
+        <label><span data-i18n="tv.m">Tháng</span><input id="m" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="e-date"></label>
+        <label><span data-i18n="tv.y">Năm</span><input id="y" inputmode="numeric" maxlength="4" autocomplete="off" aria-describedby="e-date"></label>
+      </div>
+      <p class="err" id="e-date" role="alert"></p>
+    </fieldset>
+    <fieldset class="f-hour">
+      <legend data-i18n="tv.hour">Giờ sinh</legend>
+      <div class="dial" id="dial"><div class="dial-c" id="lunar" aria-live="polite"></div></div>
+      <fieldset class="zi" id="zi" hidden><legend data-i18n="tv.zi">Giờ Tý vắt qua nửa đêm. Bạn sinh lúc nào?</legend>
+        <label class="pill"><input type="radio" name="zi" value="0"><span data-i18n="tv.zi.0">0h đến 1h sáng</span></label>
+        <label class="pill"><input type="radio" name="zi" value="23"><span data-i18n="tv.zi.23">23h đến nửa đêm</span></label>
+      </fieldset>
+      <div class="exact"><span id="ex-l" data-i18n="tv.exact">Biết giờ chính xác?</span>
+        <span class="hm" role="group" aria-labelledby="ex-l"><input id="hh" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="--" data-i18n-attr="aria-label:tv.hh"><b aria-hidden="true">:</b><input id="mm" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="--" data-i18n-attr="aria-label:tv.mm"></span></div>
+      <p class="hint" id="hour-hint"></p>
+      <p class="err" id="e-hour" role="alert"></p>
+    </fieldset>
+    <div class="f-who">
+      <fieldset><legend data-i18n="tv.sex">Giới tính</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="sex" value="male"><span data-i18n="tv.male">Nam</span></label>
+          <label class="pill"><input type="radio" name="sex" value="female"><span data-i18n="tv.female">Nữ</span></label>
+        </div>
+        <p class="hint" data-i18n="tv.sex.p">Chỉ dùng để xác định chiều an sao và chiều đại vận.</p>
+        <p class="err" id="e-sex" role="alert"></p>
+      </fieldset>
+      <label class="f-name"><span><b data-i18n="tv.name">Tên</b> <small data-i18n="tv.name.o">không bắt buộc</small></span><input id="name" maxlength="40" autocomplete="off"></label>
+    </div>
+    <div class="cta"><button type="submit" class="btn" data-i18n="tv.go">Lập lá số</button><p class="hint" data-i18n="tv.priv">Tính ngay trên máy bạn. Ngày giờ sinh không gửi đi đâu và mất khi đóng tab.</p></div>
+  </form>
+  <section class="log" id="log" aria-labelledby="h-log" hidden><h2 id="h-log" data-i18n="tv.log">Lá số trong phiên này</h2><ul id="log-list"></ul></section>
+  <div id="opts-birth"></div>
+</section>
+
+<section class="step chart" data-step="chart" aria-labelledby="h-chart" hidden>
+  <h2 class="vh" id="h-chart" tabindex="-1" data-i18n="tv.step.2">Lá số</h2>
+  <div class="tools">
+    <label class="t-dv"><span data-i18n="tv.dv">Đại vận</span><select id="dv"></select></label>
+    <div class="t-ln"><label class="switch"><input type="checkbox" role="switch" id="ln-on"><i class="sw" aria-hidden="true"></i><span data-i18n="tv.ln">Lưu niên</span></label>
+      <span class="yr" id="yr"><button type="button" id="yr-" data-i18n-attr="aria-label:tv.ln.prev">−</button><input id="year" inputmode="numeric" maxlength="4" autocomplete="off" data-i18n-attr="aria-label:tv.ln.year"><button type="button" id="yr+" data-i18n-attr="aria-label:tv.ln.next">+</button></span></div>
+    <p class="t-sum" id="sum" role="status"></p><p class="vh" id="sel" role="status"></p>
+  </div>
+  <div class="plate">
+    <div class="board" id="board"></div>
+    <aside class="panel" id="panel" data-i18n-attr="aria-label:tv.panel"><button type="button" class="p-close" id="p-close" data-i18n-attr="aria-label:tv.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="p-body"></div></aside>
+  </div>
+  <div id="info-m"></div>
+  <div id="opts-chart"></div>
+  <section class="flags" id="flags" aria-labelledby="h-flags"></section>
+  <p class="truth" data-i18n="tv.truth">Lá số là một mô hình tính từ giờ sinh theo quy ước của người xưa, không phải lời đoán chắc điều sẽ xảy ra.</p>
+</section>
+
+<details class="opts" id="opts"><summary data-i18n="tv.opt">Cách an sao tuỳ chọn</summary><p class="hint" data-i18n="tv.opt.p">Các phái có vài điểm tính khác nhau. Để mặc định nếu bạn không chắc.</p><div class="o-grid" id="o-grid"></div><p class="o-res" id="o-res" role="status"></p></details>
+</main>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="foot.disc">Nội dung mang tính giải trí và tham khảo, không thay thế tư vấn y tế, pháp lý hay tài chính.</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/tuvi-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/tuvi-core.js"></script>
+<script src="/js/tuvi.js"></script>
+<script src="/js/feedback.js"></script>
+</body>
+</html>
