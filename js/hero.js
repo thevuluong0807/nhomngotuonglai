@@ -428,12 +428,12 @@
     layers[2].style.transform = "translate3d(" + -x * 34 + "px," + -y * 12 + "px,0)";
     wheel.style.transform = "perspective(1100px) rotateX(" + -y * 13 + "deg) rotateY(" + x * 13 + "deg)";
   }
-  var raf = 0, last = 0, T = 0, acc = 0, odd = 0, visible = true, slow = 0, frames = 0;
+  var raf = 0, last = 0, T = 0, acc = 0, odd = 0, visible = true, slow = 0, frames = 0, wall = 0, tier = 0, skip = 0;
   function frame(now) {
     raf = requestAnimationFrame(frame);
-    var dt = clamp((now - last) / 1000 || .016, 0, .05); last = now; T += dt;
-    // máy yếu: hạ DPR + số sao một lần, không dao động qua lại
-    if (!lowQ && T > 4) { frames++; if (dt > .024) slow++; if (frames === 150) { if (slow > 75) { lowQ = true; resize(); } frames = slow = 0; } }
+    var real = (now - last) / 1000 || .016, dt = clamp(real, 0, .05); last = now; T += dt; wall += real;
+    // máy yếu: đo theo thời gian THẬT (dt bị cắt ở 0,05s nên không dùng được). Bậc 1: hạ DPR + số sao. Bậc 2: vẽ mỗi 2 khung, vật lý vẫn chạy đủ.
+    if (wall > 1.5 && tier < 2) { frames++; if (real > .024) slow++; if (frames === 40) { if (slow > 20) { tier++; root.dataset.lowq = ""; if (tier === 1) { lowQ = true; resize(); } } frames = slow = 0; } }
     // không có chuột (cảm ứng / rời trang): máy quay tự trôi
     var tx = ptr.on ? (ptr.x / heroBox.width - .5) * 2 : Math.sin(T * .23) * .55, ty = ptr.on ? (ptr.y / heroBox.height - .5) * 2 : Math.sin(T * .31 + 1) * .4, k = 1 - Math.exp(-dt * 2.6);
     par.x += (tx - par.x) * k; par.y += (ty - par.y) * k;
@@ -447,6 +447,7 @@
         if (Math.random() < .006) { var s = strands[Math.random() * strands.length | 0], i = Math.random() * s.n | 0; if (s.g[i] >= 0 && s.a[i] >= 1) shed(s, i, 0, 0); }
       }
     }
+    if (tier > 1 && (skip ^= 1)) return;
     parallax(); drawEast(); drawWest(T, dt);
   }
   function drawStill() {      // giảm chuyển động: một khung hình đã "chín"

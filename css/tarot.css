@@ -153,7 +153,7 @@
 .felt{position:relative;overflow:hidden;scrollbar-width:none}.felt::-webkit-scrollbar{display:none}
 .pack{position:relative;margin:0 auto}
 .pk{position:absolute;left:50%;top:0;width:var(--cw);aspect-ratio:480/830;margin-left:calc(var(--cw)/-2);padding:0;border:0;background:none;cursor:default;outline:none}
-.pk i,.ghost-card{display:block;width:100%;aspect-ratio:480/830;background:var(--t-back) center/100% 100%;border-radius:7px;box-shadow:0 0 1px rgba(30,8,12,.55);pointer-events:none;transition:transform .22s ease-out,opacity .3s}
+.pk i,.ghost-card{display:block;width:100%;aspect-ratio:480/830;background:var(--t-back) center/100% 100%;border-radius:7px;outline:1px solid rgba(30,8,12,.5);outline-offset:-1px;pointer-events:none;transition:transform .22s ease-out,opacity .3s}      /* viền mảnh bằng outline: box-shadow trên 48 lớp đang bay làm Firefox khựng gấp đôi */
 .mixing .pk:nth-last-child(-n+48),.glide .pk{will-change:transform}      /* mỗi lá một lớp GPU chỉ trong lúc chạy: không vẽ lại 78 lá mỗi khung */
 .glide .pk{transition:transform .62s cubic-bezier(.3,.8,.25,1)}
 .fanned .pk:not(:disabled){cursor:pointer}

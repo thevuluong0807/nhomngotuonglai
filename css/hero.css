@@ -133,3 +133,6 @@
   .cl,.cr{width:calc(50% + 7vw)}
 }
 @media(prefers-reduced-motion:reduce){.halves::before{display:none}}
+
+/* máy yếu (hero.js đo được): dừng hai vòng quay rất chậm, ảnh lớn không phải vẽ lại mỗi khung */
+:root[data-lowq] .east::after,:root[data-lowq] .wheel::after{animation:none}

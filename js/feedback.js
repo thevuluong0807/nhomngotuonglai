@@ -1,9 +1,10 @@
 // Nút góp ý nổi + hộp thoại. Tự chứa: không phụ thuộc i18n của từng trang.
 (function () {
-  var en; try { en = sessionStorage.getItem("nntl_lang") === "en"; } catch (e) { en = document.documentElement.lang === "en"; }
-  var T = en ? { btn: "Feedback", title: "Send feedback", kind: "Type", k: { idea: "Idea", bug: "Something is broken", content: "A reading seems off", other: "Other" }, ph: "Tell us what you saw or what you would like (5–1000 characters). Please do not include personal details.", send: "Send", cancel: "Close", ok: "Thank you — received.", bad: "Could not send. Try again later.", rate: "Too many messages for now. Try again later.", short: "Please write at least 5 characters." }
-             : { btn: "Góp ý", title: "Gửi góp ý", kind: "Loại", k: { idea: "Ý tưởng", bug: "Lỗi hiển thị / hoạt động", content: "Nội dung luận giải chưa ổn", other: "Khác" }, ph: "Bạn thấy gì hoặc muốn gì (5–1000 ký tự). Vui lòng không ghi thông tin cá nhân.", send: "Gửi", cancel: "Đóng", ok: "Cảm ơn, đã nhận được góp ý.", bad: "Chưa gửi được. Thử lại sau nhé.", rate: "Gửi hơi nhiều, thử lại sau nhé.", short: "Vui lòng viết ít nhất 5 ký tự." };
+  var en, T;
+  var TX = { en: { btn: "Feedback", title: "Send feedback", kind: "Type", k: { idea: "Idea", bug: "Something is broken", content: "A reading seems off", other: "Other" }, ph: "Tell us what you saw or what you would like (5–1000 characters). Please do not include personal details.", send: "Send", cancel: "Close", ok: "Thank you — received.", bad: "Could not send. Try again later.", rate: "Too many messages for now. Try again later.", short: "Please write at least 5 characters." },
+  vi: { btn: "Góp ý", title: "Gửi góp ý", kind: "Loại", k: { idea: "Ý tưởng", bug: "Lỗi hiển thị / hoạt động", content: "Nội dung luận giải chưa ổn", other: "Khác" }, ph: "Bạn thấy gì hoặc muốn gì (5–1000 ký tự). Vui lòng không ghi thông tin cá nhân.", send: "Gửi", cancel: "Đóng", ok: "Cảm ơn, đã nhận được góp ý.", bad: "Chưa gửi được. Thử lại sau nhé.", rate: "Gửi hơi nhiều, thử lại sau nhé.", short: "Vui lòng viết ít nhất 5 ký tự." } };
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
+  en = document.documentElement.lang === "en"; T = TX[en ? "en" : "vi"];
   var open = el("button", "fb-open", T.btn); open.type = "button";
   var dlg = el("dialog", "fb-dlg"), f = el("form", "fb-form"); f.method = "dialog";
   var h = el("h2", "", T.title), lb = el("label", "", T.kind), sel = el("select"); sel.name = "kind";
@@ -26,5 +27,11 @@
     } catch (x) { st.textContent = T.bad; }
     send.disabled = false;
   };
+  function relabel() {
+    en = document.documentElement.lang === "en"; T = TX[en ? "en" : "vi"];
+    open.textContent = T.btn; h.textContent = T.title; ta.placeholder = T.ph; send.textContent = T.send; close.textContent = T.cancel;
+    lb.firstChild.nodeValue = T.kind; [].forEach.call(sel.options, function (o) { o.textContent = T.k[o.value]; });
+  }
+  new MutationObserver(relabel).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   document.body.append(open, dlg);
 })();
