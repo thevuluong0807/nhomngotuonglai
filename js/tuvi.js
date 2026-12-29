@@ -56,7 +56,8 @@
     const r = read(), box = $("#lunar"), br = r.hour === undefined ? radio("br") : ((r.hour + 1) >> 1) % 12;
     if (r.exact) radio("br", br);
     $("#zi").hidden = !(String(br) === "0" && !r.exact);
-    if (br !== "") $("#compass").style.setProperty("--turn", -30 * br + "deg");
+    if (br !== "") $("#compass").style.setProperty("--turn", 90 - 30 * br + "deg");
+    $("#mark").classList.toggle("on", br !== "");
     $("#hour-hint").textContent = near(r) ? F("tv.near", (([a, b]) => ({ a, b }))(nearPair(r))) : br === "" ? t("tv.hour.no") : t("tv.hour.p");
     if (!r.date) box.replaceChildren(el("p", "wait", t("tv.l.wait")));
     else {

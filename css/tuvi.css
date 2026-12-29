@@ -3,18 +3,21 @@
 :root[data-theme=dark]{
   --v-ground:url(../assets/dark/tuvi-ground.webp);--v-compass:url(../assets/dark/tuvi-compass.svg);--v-wave:url(../assets/dark/tuvi-wave.svg);--v-fret:url(../assets/dark/tuvi-fret.svg);
   --v-bg:#120c09;--fg:#f3e7cf;--mut:#bda98a;--line:rgba(217,184,101,.3);--gt:#e8c983;--son:#ff8a6e;--seal:#a92c1c;--pane:rgba(30,19,14,.86);--pane2:#1f140f;--cell:#1a110d;--cell2:#2c1c12;--soft:rgba(217,184,101,.1);--go:#d9b865;--go-t:#1b0f06;
-  --loc:#9fd9a4;--quyen:#e6b8ff;--khoa:#9fd0ff;--ky:#ffb09c;--shade:0 24px 60px -28px #000;--compass-a:.2;--wave-a:.34;
+  --loc:#9fd9a4;--quyen:#e6b8ff;--khoa:#9fd0ff;--ky:#ffb09c;--shade:0 24px 60px -28px #000;--compass-a:.2;--mark:rgba(255,214,120,.55);--wave-a:.34;
 }
 :root[data-theme=light]{
   --v-ground:url(../assets/light/tuvi-ground.webp);--v-compass:url(../assets/light/tuvi-compass.svg);--v-wave:url(../assets/light/tuvi-wave.svg);--v-fret:url(../assets/light/tuvi-fret.svg);
   --v-bg:#efe5cd;--fg:#291f16;--mut:#635640;--line:rgba(122,88,18,.36);--gt:#74520f;--son:#9e281d;--seal:#a32a1f;--pane:rgba(253,248,234,.88);--pane2:#fdf8ea;--cell:#fbf5e5;--cell2:#f4e5c0;--soft:rgba(122,88,18,.09);--go:#a32a1f;--go-t:#fff6e6;
-  --loc:#1f6b34;--quyen:#6d2c91;--khoa:#1d5490;--ky:#9e281d;--shade:0 24px 50px -30px rgba(74,48,18,.7);--compass-a:.24;--wave-a:.5;
+  --loc:#1f6b34;--quyen:#6d2c91;--khoa:#1d5490;--ky:#9e281d;--shade:0 24px 50px -30px rgba(74,48,18,.7);--compass-a:.24;--mark:rgba(190,48,28,.42);--wave-a:.5;
 }
 .tuvi{background:var(--v-bg);--panel:var(--pane2)}
 .tuvi [hidden]{display:none!important}
 .scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--v-ground) center/640px}
 .compass{position:absolute;width:min(980px,150vw);aspect-ratio:1;left:50%;top:50%;margin:calc(min(980px,150vw)/-2) 0 0 calc(min(980px,150vw)/-2);background:var(--v-compass) center/contain no-repeat;opacity:var(--compass-a);transform:translateX(var(--at,0)) rotate(var(--turn,0deg));transition:transform 1.4s var(--ease)}
 [data-step=birth] .compass{--at:22vw}
+[data-step=birth] .mark{--at:22vw}
+.mark{position:absolute;width:84px;height:84px;left:calc(50% + var(--at,0px) + min(980px,150vw)*.346);top:50%;margin:-42px 0 0 -42px;border-radius:50%;background:radial-gradient(circle,var(--mark) 0,transparent 68%);opacity:0;transition:opacity .9s,left 1.4s var(--ease)}
+.mark.on{opacity:1}[data-step=chart] .mark{opacity:0}
 .waves{position:absolute;inset:auto 0 -20px;height:94px;background:var(--v-wave) center bottom/240px 94px repeat-x;opacity:var(--wave-a);-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
 #main{padding:71px clamp(12px,2.4vw,36px) 60px;max-width:1460px;margin:0 auto;min-height:100vh;min-height:100svh;outline:none;overflow-x:clip}
 .tuvi .foot{background:none}
@@ -173,7 +176,7 @@
 }
 @media(max-width:900px){
   #form{grid-template-columns:minmax(0,1fr);grid-template-areas:none;grid-template-rows:none;max-width:560px}#form>*{grid-area:auto}
-  [data-step=birth] .compass{--at:0}
+  [data-step=birth] .compass{--at:0}.mark{display:none}
 }
 @media(max-width:760px){
   .v-hero p{font-size:min(1.2rem,4.7vw);white-space:nowrap}      /* một dòng cả khi chữ dự phòng rộng hơn: không đẩy ô nhập lúc phông về */
@@ -191,4 +194,4 @@
   #info-m{display:block}
   .panel{position:static;max-height:none}.p-g .st{min-height:36px}
 }
-@media(prefers-reduced-motion:reduce){.compass{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.compass,.mark{transition:none!important}}
