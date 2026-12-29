@@ -113,6 +113,16 @@
         "en": "Redo the plan to firm it up: fill the gaps before investing effort."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một bàn tay từ đám mây nâng một đồng xu lớn trên khu vườn đầy hoa, có cổng vòm hoa huệ mở ra con đường dẫn tới núi. Đồng xu là biểu tượng của những thứ cụ thể như công việc, thu nhập, sức khỏe, nên lá nói về một cơ hội thực tế có thể bắt đầu xây. Ví dụ: một đề nghị hợp tác nhỏ hoặc ý tưởng kinh doanh đủ rõ để bạn thử ngay. Lưu ý đồng xu mới là hạt giống: cần chăm sóc, và lá không bảo đảm kết quả.",
+        "en": "A hand from a cloud offers a large coin above a flowering garden, with a lily arch opening onto a path to the mountains. The coin stands for concrete things like work, income, and health, so the card speaks of a real opportunity you can begin to build. For example, a small collaboration offer or a business idea clear enough to try right away. Note that the coin is a seed: it needs tending, and the card guarantees no result."
+      },
+      "rev": {
+        "vi": "Cơ hội trượt qua vì chưa chuẩn bị hoặc kế hoạch quá sơ sài. Khác lá xuôi: lá xuôi cho thấy hạt giống đã có, lá ngược cho thấy nó bị bỏ lỡ hoặc nền chưa đủ chắc. Ví dụ: bạn có ý tưởng tốt nhưng không lập kế hoạch nên để nguội. Có thể là bạn đang do dự, và việc làm được là chọn một bước đầu cụ thể.",
+        "en": "The chance slips by through lack of preparation or a flimsy plan. Unlike the upright card, where the seed is present, the reversal shows it missed or the base too weak. For example, you have a good idea but make no plan and let it go cold. You may be hesitating, and what you can do is choose one concrete first step."
+      }
+    },
     "notes": null,
     "review": "ai-draft"
   },
@@ -228,6 +238,16 @@
       "rev": {
         "vi": "Bỏ bớt một đầu việc hoặc nhờ người chia sẻ trước khi có thứ gì đó rơi.",
         "en": "Drop one task or ask someone to share it before something falls."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Một người đang tung hứng hai đồng xu nối bằng vòng vô cực, phía sau là những con tàu nhấp nhô trên sóng lớn. Vòng vô cực là sự xoay vần liên tục, còn sóng là biến động bên ngoài, nên lá nói về giữ nhiều việc cùng lúc và thích nghi từng nhịp. Ví dụ: vừa đi làm vừa học thêm vừa lo việc nhà, bạn xoay xở được nhờ sắp xếp ưu tiên. Lưu ý xoay mãi dễ thành đối phó chứ không giải quyết, và giữ lâu sẽ mệt.",
+        "en": "A figure juggles two coins looped in an infinity sign while ships ride big waves behind. The infinity loop is constant motion and the waves are outside change, so the card speaks of keeping several things in play and adjusting beat by beat. For example, you work, study, and handle household tasks, managing through prioritizing. Note that endless juggling becomes coping rather than solving, and sustaining it tires you."
+      },
+      "rev": {
+        "vi": "Một quả bóng bắt đầu rơi: quá tải, rối ưu tiên hoặc một mặt đời sống bị bỏ rơi. Khác lá xuôi: lá xuôi là còn giữ được nhịp, lá ngược là mất nhịp. Ví dụ: bạn nhận thêm việc nữa nên bỏ lỡ hạn nộp quan trọng. Một cách đọc khác là bạn đang sắp xếp lại ưu tiên, và việc làm được là cắt bớt một đầu việc.",
+        "en": "A ball begins to drop: overload, muddled priorities, or one area of life neglected. Unlike the upright card, where you keep the rhythm, the reversal loses it. For example, you take on one more task and miss an important deadline. Another reading is that you are reordering priorities, and what you can do is drop one task."
       }
     },
     "notes": null,
@@ -347,6 +367,16 @@
         "en": "State the quality standard to the team and set a joint review."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một người thợ đá đứng trên bục trong nhà thờ, hai người đứng dưới cầm bản vẽ bàn bạc cùng ông; ba đồng xu khắc trên vòm. Ba là con số của sự hợp tác, và bản vẽ là tiêu chuẩn chung, nên lá nói về tay nghề được kiểm chứng bởi phối hợp và góp ý. Ví dụ: một nhóm làm dự án mà mỗi người một phần chuyên môn và cùng rà soát trước khi bàn giao. Lưu ý làm nhóm không tự động êm ả; cần thống nhất tiêu chuẩn.",
+        "en": "A mason stands on a bench in a cathedral while two figures with plans confer with him; three coins are carved in the arch. Three is the number of collaboration and the plans are shared standards, so the card speaks of skill proven through coordination and feedback. For example, a team builds a project with each member's expertise and reviews it together before delivery. Note that teamwork is not automatically smooth; standards need agreeing."
+      },
+      "rev": {
+        "vi": "Bản vẽ không khớp, phần việc bị đổ cho nhau hoặc tay nghề chưa được nhìn nhận. Khác lá xuôi: lá xuôi là phối hợp tốt, lá ngược là lệch nhịp hoặc làm việc một mình. Ví dụ: hai đồng nghiệp hiểu yêu cầu khác nhau nên sản phẩm phải làm lại. Việc làm được là nói rõ ai làm gì và xin góp ý sớm.",
+        "en": "The plans do not match, work is shifted around, or skill goes unrecognized. Unlike the upright card, where coordination works, the reversal is misalignment or working alone. For example, two colleagues read the brief differently, so the product must be redone. What you can do is clarify who does what and ask for feedback early."
+      }
+    },
     "notes": null,
     "review": "ai-draft"
   },
@@ -462,6 +492,16 @@
       "rev": {
         "vi": "Soi lại nỗi sợ nằm dưới thói quen giữ chặt và nới tay ở một chỗ nhỏ.",
         "en": "Examine the fear beneath the tight grip and loosen it in one small place."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Một người ngồi trên ghế đá, hai tay ôm đồng xu trước ngực, một đồng đội trên đầu và hai đồng dưới chân, thành phố ở sau lưng. Mọi thứ đều được giữ chặt, vì vậy lá nói về an toàn và kiểm soát, nhưng cũng là sự tách mình khỏi người khác. Ví dụ: bạn tiết kiệm đều và có quỹ dự phòng, nhưng từ chối mọi lời mời chia sẻ vì sợ mất. Lá có hai mặt: giữ gìn lành mạnh và keo kiệt vì sợ, và bạn nên xem động cơ của mình là gì.",
+        "en": "A man sits on a stone seat clutching a coin to his chest, one coin on his head and two beneath his feet, the city behind him. Everything is held tight, so the card is about security and control, but also about shutting yourself off. For example, you save steadily and keep a reserve, but refuse every offer to share from fear of loss. The card has two sides: healthy keeping and fearful stinginess, so check your motive."
+      },
+      "rev": {
+        "vi": "Bạn nới tay: chia sẻ, tiêu xài, hoặc bỏ bớt sự kiểm soát; cũng có thể tiêu quá đà sau thời gian dồn nén. Khác lá xuôi: lá xuôi là siết, lá ngược là thả, tốt hay xấu tùy mức. Ví dụ: sau nhiều tháng cắt chi tiêu, bạn mua sắm bốc đồng để bù. Hoặc ngược lại, bạn tích trữ đến mức không dám dùng.",
+        "en": "You loosen your grip: sharing, spending, or giving up some control; it can also be overspending after a spell of restraint. Unlike the upright card, which tightens, the reversal lets go, good or bad depending on degree. For example, after months of cutting costs you shop impulsively to compensate. Or the opposite: hoarding to the point of never using."
       }
     },
     "notes": {
@@ -584,6 +624,16 @@
         "en": "Accept the help on offer; walk through the door that is lit."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Hai người rách rưới đi qua tuyết, một người chống nạng, trước ô cửa kính màu sáng đèn của nhà thờ. Họ đang thiếu thốn, nhưng chưa nhìn thấy nơi trú ngay bên cạnh, nên lá nói về khó khăn thật và cảm giác bị bỏ ngoài, đồng thời có sự giúp đỡ gần hơn họ nghĩ. Ví dụ: bạn mất việc và ngại nói với người quen vì xấu hổ. Lá không phải hình phạt hay số phận; việc có thể làm là nói ra với một người cụ thể và tìm hỗ trợ.",
+        "en": "Two ragged figures, one on crutches, trudge through snow past a lit stained-glass church window. They are in need but not seeing the shelter right beside them, so the card speaks of real hardship and feeling left out, along with help nearer than they think. For example, you lose a job and are too embarrassed to tell acquaintances. The card is neither punishment nor fate; what you can do is tell one specific person and look for support."
+      },
+      "rev": {
+        "vi": "Giai đoạn eo hẹp đang dịu đi hoặc bạn chịu nhận sự giúp đỡ. Khác lá xuôi: lá xuôi là đang trong khó khăn, lá ngược là lúc hồi phục, nhưng cũng có thể là bạn từ chối giúp đỡ vì tự ái. Ví dụ: bạn nhận lời nhờ bạn bè giới thiệu việc và việc đó mở ra hướng mới. Lá cho thấy lối ra khi bạn chịu bước vào cánh cửa đang sáng.",
+        "en": "The tight period eases or you accept help. Unlike the upright card, which is the hardship itself, the reversal is recovery, but also can mean refusing help out of pride. For example, you accept a friend's offer to refer you and it opens a new direction. The card shows a way out once you step through the lit door."
+      }
+    },
     "notes": {
       "vi": "Waite và các nguồn hiện đại (Biddy Tarot, Trusted Tarot) đều đọc là thiếu thốn tiền bạc/ tình cảm. Waite ghi thêm một cách đọc cũ về tình yêu; ta bỏ cách đó. Khi ngược: Biddy nói hồi phục, ta theo.",
       "en": "Waite and modern sources (Biddy Tarot, Trusted Tarot) all read material or emotional hardship. Waite mentions an older love reading, which we omit. Reversed: Biddy says recovery, which we follow."
@@ -704,6 +754,16 @@
         "en": "Look at who gives more in your relationships and adjust."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một thương nhân cầm cân trong tay, chia những đồng xu cho hai người quỳ trước ông; ông giữ quyền quyết định chia bao nhiêu. Lá nói về cho và nhận, nhưng cũng nhắc rằng cán cân quyền lực nằm ở người cho. Ví dụ: bạn giúp một đồng nghiệp bằng cách hướng dẫn, hoặc bạn nhận hỗ trợ từ người đi trước. Lưu ý hãy xem ai đang cho và ai đang nhận, và việc cho có kèm điều kiện nào không.",
+        "en": "A merchant holds scales, handing coins to two kneeling figures; he decides how much each receives. The card is about giving and receiving, but also reminds that the balance of power sits with the giver. For example, you help a colleague by mentoring, or you accept support from someone ahead of you. Note to see who gives and who receives, and whether the giving comes with conditions."
+      },
+      "rev": {
+        "vi": "Cho đi kèm điều kiện, hoặc cán cân lệch: một bên luôn cho, bên kia luôn nhận. Khác lá xuôi: lá xuôi là trao đổi công bằng, lá ngược là mất cân bằng và cảm giác mắc nợ. Ví dụ: một người cho vay rồi nhắc mãi nên người nhận thấy mình nợ ân tình. Việc làm được là nói rõ giới hạn và điều kiện từ đầu.",
+        "en": "Giving with strings, or an uneven scale: one always gives, the other always takes. Unlike the upright card, which is fair exchange, the reversal is imbalance and a sense of indebtedness. For example, someone lends and keeps reminding, so the receiver feels owed. What you can do is state limits and terms from the start."
+      }
+    },
     "notes": null,
     "review": "ai-draft"
   },
@@ -819,6 +879,16 @@
       "rev": {
         "vi": "Ngồi xuống nhìn dữ kiện: điều gì đang cho kết quả, điều gì không, rồi cắt bớt phần không.",
         "en": "Sit down with the data: what works, what does not, then trim the latter."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Một người nông dân tựa vào cái cuốc, đứng nhìn bụi cây mang bảy đồng xu. Anh ta dừng tay giữa chừng để xét xem công sức mình bỏ ra đang cho quả thế nào. Ví dụ: bạn theo một thói quen tập luyện ba tháng và dừng lại xem tiến bộ ra sao. Lá không hứa thu hoạch; nó nói về kiên nhẫn và việc đánh giá, kể cả khả năng cần đổi cách.",
+        "en": "A farmer leans on his hoe and gazes at a bush hung with seven coins. He has paused midway to judge what his effort is yielding. For example, you follow a training habit for three months and stop to see your progress. The card promises no harvest; it speaks of patience and assessment, including a possible change of method."
+      },
+      "rev": {
+        "vi": "Bạn nóng ruột vì thấy ít thành quả, hoặc phải nhìn lại việc mình dồn công vào có đáng không. Khác lá xuôi: lá xuôi là kiên nhẫn có theo dõi, lá ngược là sốt ruột hoặc thiếu tầm nhìn dài hạn. Ví dụ: dự án đã làm nửa năm mà ít khách, bạn băn khoăn có nên tiếp. Việc làm được là đặt một mốc đánh giá cụ thể rồi tiếp tục hoặc đổi cách.",
+        "en": "You are anxious about few results, or must ask whether the effort is worth it. Unlike the upright card, which is patient monitoring, the reversal is impatience or lack of long view. For example, a project has run half a year with few customers and you wonder whether to continue. What you can do is set a specific checkpoint, then continue or change method."
       }
     },
     "notes": {
@@ -941,6 +1011,16 @@
         "en": "Let the imperfect product out; ask again what still draws you to this work."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một người thợ ngồi trước băng ghế, đang đẽo từng hoa văn lên đồng xu, sáu đồng đã xong treo gần đó. Hình ảnh là học nghề bằng việc lặp lại cẩn thận. Ví dụ: một lập trình viên luyện đều mỗi ngày một ít và vài tháng sau thấy rõ bước tiến. Lá nhấn mạnh quá trình, không phải thành công ngay; kết quả đến từ luyện lâu.",
+        "en": "A craftsman sits at a bench carving a pattern into one coin after another, six finished coins displayed nearby. The image is mastery through careful repetition. For example, a programmer practices a little each day and a few months later sees clear progress. The card stresses process rather than instant success; results come from long practice."
+      },
+      "rev": {
+        "vi": "Việc lặp lại thành nhàm chán, bạn làm cho xong hoặc sa vào cầu toàn không dám hoàn thiện. Khác lá xuôi: lá xuôi là chuyên tâm có ý nghĩa, lá ngược là làm theo thói quen hoặc đòi hỏi quá cao. Ví dụ: bạn chỉnh sửa bài mãi mà không dám gửi. Việc làm được là cho phép sản phẩm chưa hoàn hảo ra đời.",
+        "en": "Repetition turns dull, you work just to finish, or perfectionism stops you completing. Unlike the upright card, which is meaningful dedication, the reversal is acting from habit or demanding too much. For example, you edit a piece endlessly and never send it. What you can do is let the imperfect product out."
+      }
+    },
     "notes": null,
     "review": "ai-draft"
   },
@@ -1058,6 +1138,16 @@
         "en": "Consider what you trade for safety: if it is closeness, open a small gap."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một người phụ nữ đứng giữa vườn nho, áo thêu nho, một con chim ưng đậu tay, ốc sên dưới chân, và khuôn viên có tường bao. Cô tự gây dựng thành quả và sống tự chủ, nhưng làm một mình trong vùng kín. Ví dụ: bạn tự kiếm đủ để sống thoải mái và không cần nhờ ai, nhưng ít khi chia sẻ thành quả. Lá đẹp nhưng không nói về hạnh phúc trọn vẹn; hỏi xem ai đang chia sẻ cùng bạn.",
+        "en": "A woman stands in a vineyard in a grape-embroidered gown, a falcon on her glove, a snail at her feet, within an enclosed estate. She has built her comfort and lives autonomously, but alone in a closed space. For example, you earn enough to live comfortably and need no one, but rarely share what you have. The card is pleasant but not total happiness; ask who shares it with you."
+      },
+      "rev": {
+        "vi": "Sự thoải mái chỉ ở bề ngoài, bạn làm việc quá sức để giữ nó, hoặc sự độc lập thành cô đơn. Khác lá xuôi: lá xuôi là thong thả đã kiếm được, lá ngược là phải gượng hoặc phụ thuộc. Ví dụ: bạn tăng ca liên tục để duy trì lối sống mà thấy trống rỗng. Việc làm được là xem điều gì đang đổi lấy an toàn.",
+        "en": "The comfort is mostly surface, you overwork to keep it, or independence turns lonely. Unlike the upright card, where ease is earned, the reversal is strain or dependence. For example, you work constant overtime to keep a lifestyle and feel empty. What you can do is look at what is being traded for security."
+      }
+    },
     "notes": null,
     "review": "ai-draft"
   },
@@ -1173,6 +1263,16 @@
       "rev": {
         "vi": "Nói chuyện thẳng thắn về kỳ vọng và phân chia với người trong nhà, và giữ lại phần tự do của bạn.",
         "en": "Talk frankly with family about expectations and shares, and keep your own portion of freedom."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Một ông lão ngồi cùng con chó dưới cổng vòm, một gia đình ba thế hệ đứng gần và lâu đài phía sau; mười đồng xu xếp thành hình trên lá. Lá nói về nền tảng bền lâu, của cải và sự gắn kết qua các đời. Ví dụ: gia đình cùng gây dựng một cơ sở kinh doanh nhỏ và truyền lại. Mặt tối là kỳ vọng và áp lực phải theo khuôn, an toàn đôi khi đổi bằng tự do; và không phải ai cũng có gia đình kiểu này, nên có thể hiểu là nền tảng dài hạn bạn tự dựng.",
+        "en": "An old man sits with dogs beneath an arch, a three-generation family close by and a castle behind; ten coins form a pattern on the card. The card speaks of lasting foundations, wealth, and bonds across generations. For example, a family builds a small business together and passes it on. The dark side is expectations and the pressure to conform, security sometimes traded for freedom; and not everyone has such a family, so it can mean a long-term base you build yourself."
+      },
+      "rev": {
+        "vi": "Nền tảng chung lung lay: bất đồng, cảm giác không thuộc về, hoặc một khoản của cải đang mất dần. Khác lá xuôi: lá xuôi là ổn định bền, lá ngược là nứt ở nền. Ví dụ: anh chị em tranh nhau việc chia tài sản của cha mẹ. Việc làm được là nói chuyện thẳng thắn về kỳ vọng và phần chia, và giữ lại phần tự do của bạn.",
+        "en": "The shared foundation wobbles: disagreement, not belonging, or some wealth slipping away. Unlike the upright card, which is durable stability, the reversal is cracks in the base. For example, siblings argue over dividing their parents' property. What you can do is talk frankly about expectations and shares, and keep your own portion of freedom."
       }
     },
     "notes": {
@@ -1293,6 +1393,16 @@
       "rev": {
         "vi": "Chọn một việc đã định mà bạn né, và làm 15 phút ngay hôm nay.",
         "en": "Pick one planned task you avoided and do 15 minutes of it today."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Một người trẻ đứng giữa cánh đồng xanh, hai tay nâng đồng xu và chăm chú nhìn nó. Hình ảnh là sự học hỏi kiên nhẫn hướng đến một mục tiêu cụ thể. Có thể đọc là một người trẻ hoặc người mới ham học, hoặc phần trong bạn muốn học một kỹ năng thực tế. Ví dụ: bạn đăng ký một khóa học nghề và đặt lịch học đều. Lá nói về thái độ, kết quả chưa đến.",
+        "en": "A young figure stands in a green field, raising a coin in both hands and gazing intently at it. The image is patient learning aimed at a concrete goal. It can be read as a young or new person eager to learn, or the part of you that wants to learn a practical skill. For example, you sign up for a trade course and schedule regular study. The card speaks of attitude; results are not here yet."
+      },
+      "rev": {
+        "vi": "Mục tiêu lơ lửng, kế hoạch bị bỏ dở hoặc mơ nhiều hơn làm. Khác lá xuôi: lá xuôi là bắt đầu thật, lá ngược là trì hoãn. Ví dụ: bạn mua sách học nhưng chưa mở. Có thể là một người rụt rè, hoặc thói quen của bạn; việc làm được là chia nhỏ mục tiêu và làm 15 phút hôm nay.",
+        "en": "The goal drifts, the plan is dropped, or dreaming outpaces doing. Unlike the upright card, where you truly begin, the reversal is procrastination. For example, you buy a study book and never open it. It may be a timid person or your own habit; what you can do is break the goal down and do 15 minutes today."
       }
     },
     "court": {
@@ -1425,6 +1535,16 @@
         "en": "Change one small habit to break the rut without breaking the base."
       }
     },
+    "explain": {
+      "up": {
+        "vi": "Một hiệp sĩ ngồi trên con ngựa đen nặng, đứng yên giữa cánh đồng đã cày, tay nâng đồng xu. Ngựa đứng yên là sự kiên nhẫn: tiến chậm nhưng chắc. Có thể đọc là một người đáng tin, giữ lời, hoặc cách bạn làm việc đều và có trách nhiệm. Ví dụ: bạn hoàn thành từng phần việc đúng hạn mà không cần ai nhắc. Mặt cần lưu ý là sự chậm và khó thay đổi.",
+        "en": "A knight sits on a heavy black horse standing still in a plowed field, coin held out. The still horse is patience: slow but sure progress. It can be read as a reliable person who keeps their word, or how you work steadily and responsibly. For example, you finish each task on time without being reminded. The caution is slowness and resistance to change."
+      },
+      "rev": {
+        "vi": "Nhịp độ chậm thành đình trệ, bạn cứng nhắc theo thói quen hoặc ngại thử cách mới. Khác lá xuôi: lá xuôi là bền bỉ, lá ngược là trì trệ hoặc nhàm chán. Ví dụ: làm một quy trình cũ nhiều năm dù đã có cách nhanh hơn. Việc làm được là thử đổi một thói quen nhỏ mà không phá nền.",
+        "en": "The slow pace turns to stagnation; you cling to routine or avoid new methods. Unlike the upright card, which is persistence, the reversal is stagnation or boredom. For example, you follow an old process for years though a faster way exists. What you can do is change one small habit without breaking the base."
+      }
+    },
     "court": {
       "asPerson": {
         "vi": "Người đáng tin, kiên nhẫn, thực tế, giữ lời hứa; có thể chậm và khó thay đổi quan điểm.",
@@ -1550,6 +1670,16 @@
       "rev": {
         "vi": "Đặt một giới hạn rõ ràng với việc chăm sóc để giữ sức cho mình.",
         "en": "Set one clear limit on caretaking to preserve your own energy."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Hoàng hậu ngồi trên ngai giữa vườn hoa sum suê, ôm đồng xu trong lòng, một con thỏ bên cạnh. Hình ảnh là sự ấm áp thực tế và chăm lo cho môi trường quanh mình. Có thể đọc là một người chu đáo, hoặc khía cạnh biết chăm sóc và giữ cuộc sống ngăn nắp trong bạn. Ví dụ: bạn nấu ăn và sắp xếp nhà cửa cho cả nhà. Mặt tối là ôm đồm và kiểm soát bằng sự chu đáo.",
+        "en": "The queen sits on her throne in a lush garden, cradling a coin in her lap, a rabbit nearby. The image is practical warmth and caring for her surroundings. It can be read as a caring person, or the part of you that nurtures and keeps life orderly. For example, you cook and organize the home for everyone. The dark side is overextending and controlling through caretaking."
+      },
+      "rev": {
+        "vi": "Chăm lo thành lo lắng quá mức, hoặc bạn quên bản thân. Khác lá xuôi: lá xuôi là chăm sóc hài hòa, lá ngược là kiệt sức hoặc cần tự chăm sóc và cân bằng công việc với gia đình. Ví dụ: bạn lo hết việc cho người khác và không còn thời gian cho mình. Việc làm được là đặt một giới hạn rõ ràng.",
+        "en": "Care becomes overworry, or you forget yourself. Unlike the upright card, which is balanced caretaking, the reversal is depletion, or needing self-care and balance between work and home. For example, you handle everything for others and have no time for yourself. What you can do is set one clear limit."
       }
     },
     "court": {
@@ -1680,6 +1810,16 @@
       "rev": {
         "vi": "Hỏi xem tiền và địa vị đang phục vụ cuộc sống của bạn hay đang điều khiển nó.",
         "en": "Ask whether money and status serve your life or run it."
+      }
+    },
+    "explain": {
+      "up": {
+        "vi": "Nhà vua ngồi thoải mái trên ngai khắc đầu bò giữa vườn nho, lâu đài phía sau, một tay cầm vương trượng và tay kia đặt lên đồng xu. Hình ảnh là sự thành đạt thực tế đi cùng quyền kiểm soát. Có thể đọc là một người vững vàng, đáng tin về tiền và công việc, hoặc phần trong bạn có trách nhiệm. Ví dụ: một người quản lý xây dựng đội nhóm ổn định qua nhiều năm. Mặt cần lưu ý là cứng nhắc và hay đo giá trị bằng vật chất.",
+        "en": "The king sits relaxed on a bull-carved throne in a vine garden, castle behind, sceptre in one hand and the other on a coin. The image is practical success with authority to control. It can be read as a steady, reliable person in money and work, or the responsible part of you. For example, a manager builds a stable team over many years. The caution is rigidity and measuring worth in material terms."
+      },
+      "rev": {
+        "vi": "Thành công thành tham lam hoặc bảo thủ, coi mọi thứ qua giá trị vật chất. Khác lá xuôi: lá xuôi là vững vàng có trách nhiệm, lá ngược là ám ảnh của cải hoặc cứng đầu. Ví dụ: một người dùng tiền để kiểm soát gia đình. Việc làm được là hỏi tiền và địa vị đang phục vụ cuộc sống hay đang điều khiển nó.",
+        "en": "Success turns to greed or conservatism, seeing everything in material value. Unlike the upright card, which is steady responsibility, the reversal is obsession with wealth or stubbornness. For example, a person uses money to control the family. What you can do is ask whether money and status serve your life or run it."
       }
     },
     "court": {

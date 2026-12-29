@@ -60,8 +60,15 @@ window.TarotCore = (function () {
   }
 
   // ===== Ghép luận giải =====
-  var BLOCK = { challenge: 1, obstacle: 1 }, GUIDE = { advice: 1, action: 1 },
-    WEIGHT = { outcome: 2, future: 2, direction: 2, hidden: 2, near: 1, present: 1, now: 1, theme: 2, message: 1 }, SUITS = ["wands", "cups", "swords", "pentacles"];
+  // Vai trò của vị trí -> nhóm (chọn câu theo sắc của lá). obstacle/others dùng chung câu với challenge/environment.
+  var ALIAS = { obstacle: "challenge", others: "environment" }, GUIDE = { advice: 1, action: 1 }, SUITS = ["wands", "cups", "swords", "pentacles"],
+    GROUP = { past: "back", recent: "back", foundation: "back", future: "ahead", outcome: "ahead", direction: "ahead", near: "ahead", a: "ahead", b: "ahead", month: "ahead", theme: "ahead", challenge: "block", advice: "guide", action: "guide", other: "out", link: "out", environment: "out" },
+    WEIGHT = { challenge: 3, outcome: 2, future: 2, direction: 2, hidden: 2, theme: 2, near: 1, present: 1, now: 1, message: 1 };
+  // Sắc của lá theo cách đọc phổ biến, dùng để nói "nặng/sáng". Lá không có ở đây = trung tính.
+  var HEAVY = " m13 m15 m16 m18 w10 c05 s03 s05 s08 s09 s10 p05 ", BRIGHT = " m03 m14 m17 m19 m21 w01 w04 w06 c01 c02 c03 c09 c10 p09 p10 ";
+  // Cặp lá đáng đọc cùng nhau: [khoá câu, lá trước, lá sau]. ENDS: điểm đầu, điểm cuối của mạch.
+  var PAIRS = { timeline: [["ends", 0, 2]], sao: [["sitact", 0, 1]], relation: [["sides", 0, 1]], love: [["knot", 3, 4], ["sides", 0, 1]], horseshoe: [["knot", 3, 5], ["ends", 0, 6]], twopaths: [["paths", 1, 2], ["weigh", 3, 4]], celtic: [["cross", 0, 1], ["depth", 2, 4], ["hope", 8, 9]] },
+    ENDS = { timeline: [0, 2], sao: [0, 2], love: [0, 5], horseshoe: [0, 6], celtic: [3, 9] };
   function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return k in o ? o[k] : m; }); }
   function positions(spread, modeId) { return spread.modes ? (spread.modes.filter(function (m) { return m.id === modeId; })[0] || spread.modes[0]).positions : spread.positions; }
   function monthLabel(ts, off, lang) {
@@ -71,44 +78,80 @@ window.TarotCore = (function () {
   function posLabel(p, ts, lang, t) { return p.label ? p.label[lang] : monthLabel(ts, p.monthOffset, lang); }
   function posPrompt(p, lang, t) { return p.prompt ? p.prompt[lang] : t("tr.month.prompt"); }
 
-  // r = {topic, spread, mode, ts, rev, cards:[{id,rev}]}; byId = lá theo id; t = hàm dịch
+  // r = {topic, spread, mode, ts, rev, q, cards:[{id,rev}]}; byId = lá theo id; t = hàm dịch
+  // -> { open:[đoạn], items:[{i, card, rev, label, prompt, parts:[[khoá nhãn, chữ]]}], links, patterns, careLead, cautions, actions, tally }. Cùng một lượt luôn ra cùng một bài.
   function compose(r, spread, byId, lang, t) {
-    var ps = positions(spread, r.mode), n = r.cards.length;
+    var ps = positions(spread, r.mode), n = r.cards.length, said = {}, seed = r.ts % 97, key = spread.modes ? r.mode : r.spread;
+    if (spread.modes && !PAIRS[key]) key = spread.modes[0].id;
+    function once(k) { if (said[k]) return ""; said[k] = 1; return t(k); }
     var items = r.cards.map(function (x, i) {
-      var c = byId[x.id], o = x.rev ? "rev" : "up", p = ps[i], topic = c.topics[p.lens] ? p.lens : r.topic, kind = p.monthOffset !== undefined ? "month" : topic === p.lens ? "area" : p.id;      // lens: vị trí tự mang chủ đề
-      var lens = topic !== "general" ? c.topics[topic][o][lang] : "", sum = c.summary[o][lang];
-      var body = BLOCK[kind] ? (x.rev ? [sum] : []).concat(c.shadow[lang]) : GUIDE[kind] ? [lens || sum, c.advice[o][lang]] : lens && n <= 5 ? [sum, lens] : [lens || sum];
-      return { i: i, card: c, rev: !!x.rev, kind: kind, label: posLabel(p, r.ts, lang), prompt: posPrompt(p, lang, t),
-        lead: fill(t("tr.lead." + kind), { k: c.keywords[o][lang].slice(0, 2).join(", ") }), body: body,
-        weight: (BLOCK[kind] ? 3 : 0) + (WEIGHT[kind] || 0) + (x.rev ? 1 : 0) + (c.arcana === "major" ? 1 : 0) };
+      var c = byId[x.id], o = x.rev ? "rev" : "up", p = ps[i], area = !!c.topics[p.lens], topic = area ? p.lens : r.topic, kind = p.monthOffset !== undefined ? "month" : area ? (p.lens === "self" ? "selfarea" : p.lens) : ALIAS[p.id] || p.id;      // lens: vị trí tự mang chủ đề
+      var k = c.keywords[o][lang], mood = HEAVY.indexOf(" " + c.id + " ") >= 0 ? "h" : BRIGHT.indexOf(" " + c.id + " ") >= 0 ? "l" : "", forms = t("tr.role." + kind);
+      var role = fill(forms[(seed + i) % forms.length], { a: k[0], b: k[1], A: k[0].charAt(0).toUpperCase() + k[0].slice(1) }), extra = mood ? once("tr.tone." + (x.rev ? "rev" : GROUP[kind] || "here") + "." + mood) : "";
+      var parts = [["role", extra ? role + " " + extra : role], ["explain", c.explain && c.explain[o] && c.explain[o][lang] || c.summary[o][lang]]];
+      if (topic !== "general") parts.push(["topic", c.topics[topic][o][lang], topic]); else if (!x.rev) parts.push(["light", c.light[lang]]);
+      parts.push(["watch", c.shadow[lang]], ["advice", c.advice[o][lang]]);
+      return { i: i, card: c, rev: !!x.rev, kind: kind, label: posLabel(p, r.ts, lang), prompt: posPrompt(p, lang, t), parts: parts, k: k[0], name: c.name[lang] + (x.rev ? " " + t("tr.reversed") : ""), tone: x.rev ? "" : mood,
+        weight: (WEIGHT[kind] || 0) + (x.rev ? 1 : 0) + (c.arcana === "major" ? 1 : 0) + (mood === "h" && !x.rev ? 1 : 0) };
     });
     var ranked = items.slice().sort(function (a, b) { return b.weight - a.weight || a.i - b.i; });
-    // Lưu tâm: luôn có. Lá ở vị trí trở ngại đã nói mặt tối ở trên nên ở đây dùng phần "caution".
-    var cautions = ranked.map(function (x) { return { item: x, text: n === 1 ? [x.card.shadow[lang], x.card.caution[lang]] : [BLOCK[x.kind] ? x.card.caution[lang] : x.card.shadow[lang]] }; });
-    // Gợi ý hành động: bỏ lá ở vị trí lời khuyên (đã hiện), tối đa 3
-    var actions = ranked.filter(function (x) { return !GUIDE[x.kind]; }).slice(0, 3).map(function (x) { return { item: x, text: [x.card.advice[x.rev ? "rev" : "up"][lang]] }; });
-    return { items: items, cautions: cautions, actions: actions, tally: tally(items), patterns: patterns(items, r.rev, t) };
+    var heavy = ranked.filter(function (x) { return x.tone === "h"; }), bright = ranked.filter(function (x) { return x.tone === "l"; });
+    // Ba việc nhỏ: lá lời khuyên trước, rồi các lá nặng ký nhất; bài một lá thì cả ba việc từ lá đó
+    var from = n === 1 ? [items[0], items[0], items[0]] : ranked.filter(function (x) { return GUIDE[x.kind]; }).concat(ranked.filter(function (x) { return !GUIDE[x.kind]; })).slice(0, 3);
+    return { items: items, open: opening(), links: n > 1 ? links() : [], patterns: patterns(), tally: tally(items),
+      careLead: fill(t("tr.care." + (heavy.length ? "h" : bright.length * 3 >= n ? "l" : "m")), { l: names(heavy) }), cautions: ranked.map(function (x) { return { item: x, text: x.card.caution[lang], d: echo(x) }; }).sort(function (a, b) { return a.d - b.d; }),
+      actions: from.map(function (x, i) { return { item: x, text: t("tr.do." + (x.card.suit || "major"))[i] }; }) };
+
+    // Lời lưu tâm gần trùng với phần giải thích đã đọc (từ 30% cụm bốn từ) thì xếp xuống sau
+    function echo(x) {
+      var w = function (s) { return norm(s).trim().split(" "); }, seen = norm(x.parts.map(function (p) { return p[1]; }).join(" ")), a = w(x.card.caution[lang]), hit = 0, m = a.length - 3;
+      for (var i = 0; i < m; i++) if (seen.indexOf(" " + a.slice(i, i + 4).join(" ") + " ") >= 0) hit++; return m > 0 && hit / m >= .3 ? 1 : 0;
+    }
+    function names(a) { return a.map(function (x) { return x.name; }).reduce(function (s, x, i) { return !i ? x : s + (i === a.length - 1 ? t("tr.and") : ", ") + x; }, ""); }
+    function opening() {
+      var v = { s: spread.name[lang] }, one = [], two = [], k = checkQuestion(r.q), e = ENDS[key], tn = { h: -1, l: 1 };
+      items.forEach(function (x, i) { v["c" + i] = x.name; v["k" + i] = x.k; });
+      if (r.q && !k.crisis) one.push(t("tr.o.q").replace("{q}", function () { return r.q; }) + (/[?!.…]$/.test(r.q) ? "" : "."));
+      one.push(k.closed && !k.crisis ? t("tr.o.closed") : ""); one.push(fill(t(spread.id === "life" ? "tr.o.life" : r.topic === "general" ? "tr.o.general" : "tr.o.topic"), { s: v.s, t: r.topic === "general" ? "" : t("tr.in." + r.topic) }));
+      two.push(fill(t("tr.flow." + key), v)); if (n > 1) two.push(fill(t("tr.w." + (heavy.length ? bright.length ? "both" : "heavy" : bright.length ? "light" : "none")), { h: heavy[0] && heavy[0].name, hp: heavy[0] && heavy[0].label, l: bright[0] && bright[0].name, lp: bright[0] && bright[0].label }));
+      if (e) { var d = (tn[items[e[1]].tone] || 0) - (tn[items[e[0]].tone] || 0); two.push(t("tr.bend." + (d > 0 ? "up" : d < 0 ? "down" : "flat"))); }
+      return [one, two].map(function (a) { return a.filter(Boolean).join(" "); });
+    }
+    function links() {
+      var out = [], used = {}, pairs = (PAIRS[key] || []).slice(), top;
+      if (key === "life") { top = ranked.filter(function (x) { return x.i < 4; })[0]; pairs = [["area", top.i, 4]]; }
+      if (key === "year") { top = ranked.filter(function (x) { return x.i; })[0]; pairs = [["theme", 0, top.i]]; }
+      function put(k, x, y, more) { out.push(fill(t("tr.l." + k), Object.assign({ x: x.name, y: y && y.name, kx: x.k, ky: y && y.k, xp: x.label, yp: y && y.label }, more))); used[x.i] = 1; if (y) used[y.i] = 1; }
+      pairs.forEach(function (p) { var x = items[p[1]], y = items[p[2]], z = tail(x, y); put(p[0], x, y); if (z) out.push(out.pop() + " " + z); });
+      var court = ranked.filter(function (x) { return x.card.court; })[0]; if (court && out.length < 3) put("court", court, null, { p1: court.card.court.asPerson[lang], p2: court.card.court.asAspect[lang] });
+      if (out.length < 3) SUITS.some(function (s) { var a = items.filter(function (x) { return x.card.suit === s && !used[x.i]; }); if (a.length < 2) return false; put("suit", a[0], a[1], { s: t("tr.suit." + s), m: t("tr.suit." + s + ".k") }); return true; });
+      return out;
+    }
+    function tail(x, y) {
+      var a = x.card.suit, b = y.card.suit, k = x.tone && y.tone ? x.tone + y.tone : !a && !b ? "maj2" : !a || !b ? "maj1" : a === b ? "same" : "diff";
+      return fill(once("tr.tail." + k), { z: a ? y.name : x.name, s: a && t("tr.suit." + a), m: a && t("tr.suit." + a + ".k"), m1: a && t("tr.suit." + a + ".k"), m2: b && t("tr.suit." + b + ".k") });
+    }
+    function patterns() {
+      var c = tally(items), out = [], minors = n - c.major, num = {}, back = items.filter(function (x) { return x.rev; }), court = items.filter(function (x) { return x.card.court; }).length;
+      function say(k, v) { out.push(fill(t("tr.pat." + k), Object.assign({ n: n }, v))); }
+      if (n < 3) say("one");
+      else {
+        say(!c.major ? "major0" : c.major / n >= .45 ? "majorHi" : "major", { x: c.major, l: names(items.filter(function (x) { return !x.card.suit; })) });
+        var top = SUITS.slice().sort(function (a, b) { return c[b] - c[a]; });
+        if (c[top[0]] >= 2 && c[top[0]] > c[top[1]] && c[top[0]] / n >= .3) say("suit", { s: t("tr.suit." + top[0]), x: c[top[0]], m: t("tr.suit." + top[0] + ".m") });
+        var miss = SUITS.filter(function (s) { return !c[s]; });
+        if (n >= 5 && minors >= 3 && miss.length && miss.length < 3) say("miss", { s: miss.map(function (s) { return t("tr.suit." + s) + " (" + t("tr.suit." + s + ".k") + ")"; }).join(lang === "en" ? " or " : " hay ") });
+        items.forEach(function (x) { if (x.card.suit && x.card.number < 11) (num[x.card.number] = num[x.card.number] || []).push(x); });
+        var rep = Object.keys(num).sort(function (a, b) { return num[b].length - num[a].length || a - b; })[0]; if (rep && num[rep].length > 1) say("num", { l: names(num[rep]), x: rep, m: t("tr.num")[rep] });
+        if (court >= 3 || court === 2 && n === 3) say("court", { x: court });
+      }
+      if (r.rev && n > 1) say(!back.length ? "rev0" : back.length / n >= .5 ? "revHi" : "rev", { x: back.length, l: names(back.map(function (x) { return { name: x.card.name[lang] }; })) });
+      return out;
+    }
   }
   function tally(items) {
     var o = { major: 0, wands: 0, cups: 0, swords: 0, pentacles: 0 };
     items.forEach(function (x) { o[x.card.suit || "major"]++; }); return o;
-  }
-  function patterns(items, revOn, t) {
-    var n = items.length, c = tally(items), out = [], minors = n - c.major, num = {}, court = 0, rev = items.filter(function (x) { return x.rev; }).length;
-    if (n < 3) out.push(t("tr.pat.one"));
-    else {
-      out.push(fill(t(c.major === 0 ? "tr.pat.major0" : c.major / n >= .45 ? "tr.pat.majorHi" : "tr.pat.major"), { x: c.major, n: n }));
-      var top = SUITS.slice().sort(function (a, b) { return c[b] - c[a]; });
-      if (c[top[0]] >= 2 && c[top[0]] > c[top[1]] && c[top[0]] / n >= .3) out.push(fill(t("tr.pat.suit"), { s: t("tr.suit." + top[0]), x: c[top[0]], n: n, m: t("tr.suit." + top[0] + ".m") }));
-      var miss = SUITS.filter(function (s) { return !c[s]; });
-      if (n >= 5 && minors >= 3 && miss.length && miss.length < 3) out.push(fill(t("tr.pat.miss"), { s: miss.map(function (s) { return t("tr.suit." + s) + " (" + t("tr.suit." + s + ".k") + ")"; }).join(", ") }));
-      items.forEach(function (x) { if (x.card.arcana === "minor") { if (x.card.number > 10) court++; else num[x.card.number] = (num[x.card.number] || 0) + 1; } });
-      if (num[1] >= 2) out.push(fill(t("tr.pat.ace"), { x: num[1] }));
-      if (num[10] >= 2) out.push(fill(t("tr.pat.ten"), { x: num[10] }));
-      if (court >= 3 || court === 2 && n === 3) out.push(fill(t("tr.pat.court"), { x: court }));
-    }
-    if (revOn) out.push(fill(t(!rev ? "tr.pat.rev0" : n >= 3 && rev / n >= .5 ? "tr.pat.revHi" : "tr.pat.rev"), { x: rev, n: n }));
-    return out;
   }
 
   return { RECO: RECO, fits: fits, settle: settle, rnd: rnd, shuffle: shuffle, layout: layout, LAYOUT: LAYOUT, checkQuestion: checkQuestion, norm: norm, compose: compose, positions: positions, posLabel: posLabel, posPrompt: posPrompt, fill: fill, SUITS: SUITS };

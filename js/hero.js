@@ -465,9 +465,8 @@
   // ===== Màn mở cổng: ổ khoá thái cực xoay, hai cánh la kinh | hoàng đạo tách ra =====
   function intro() {
     delete root.dataset.intro;      // cờ boot.js đặt sớm để không nháy trang trước khi JS này tải xong
-    var ss; try { ss = sessionStorage; } catch (e) { return; }
-    if (ss.getItem("nntl_intro") || still.matches || window.scrollY > 80 || location.hash || !hero.animate) return;
-    ss.setItem("nntl_intro", "1"); hero.classList.add("intro"); signT = -1.6;
+    if (still.matches || window.scrollY > 80 || location.hash || !hero.animate) return;
+    hero.classList.add("intro"); signT = -1.6;
     var cur = $(".curtain"), key = cur.querySelector(".emblem"), home = $(".hero-center .emblem"), E1 = "cubic-bezier(.22,.8,.2,1)", GATE = "cubic-bezier(.7,0,.16,1)", all = [], done = false;
     var a = home.getBoundingClientRect(), dx = a.left + a.width / 2 - innerWidth / 2, dy = a.top + a.height / 2 - innerHeight / 2, sc = a.width / 96;
     function an(el, kf, o) { if (el) { o.fill = "both"; all.push(el.animate(kf, o)); } }

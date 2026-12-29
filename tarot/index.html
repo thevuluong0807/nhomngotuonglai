@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="/css/main.css">
 <link rel="stylesheet" href="/css/tarot.css">
 <script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
 </head>
 <body class="tarot">
 <a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
@@ -57,11 +58,11 @@
       <p data-i18n="tr.lede">Bảy mươi tám bức tranh, một câu hỏi của bạn.</p>
     </div>
     <div class="t-fan" aria-hidden="true">
-      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m02.webp" alt="" width="480" height="824"></i></div>
-      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m18.webp" alt="" width="480" height="824"></i></div>
-      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m17.webp" alt="" width="480" height="824"></i></div>
-      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m19.webp" alt="" width="480" height="824"></i></div>
-      <div class="hc"><i><b></b><img src="/assets/tarot/rws/m16.webp" alt="" width="480" height="824"></i></div>
+      <div class="hc"><i><b></b><span class="cf"><img src="/assets/tarot/thumb/m02.webp" alt="" width="480" height="830"></span></i></div>
+      <div class="hc"><i><b></b><span class="cf"><img src="/assets/tarot/thumb/m18.webp" alt="" width="480" height="830"></span></i></div>
+      <div class="hc"><i><b></b><span class="cf"><img src="/assets/tarot/thumb/m17.webp" alt="" width="480" height="830"></span></i></div>
+      <div class="hc"><i><b></b><span class="cf"><img src="/assets/tarot/thumb/m19.webp" alt="" width="480" height="830"></span></i></div>
+      <div class="hc"><i><b></b><span class="cf"><img src="/assets/tarot/thumb/m16.webp" alt="" width="480" height="830"></span></i></div>
     </div>
   </header>
   <fieldset class="topics"><legend data-i18n="tr.topic.h">Bạn muốn nhìn vào chuyện gì?</legend><div id="topics"></div></fieldset>
@@ -122,7 +123,7 @@
 </dialog>
 
 <dialog class="detail" id="detail" aria-labelledby="d-name">
-  <div class="d-art"><img id="d-img" alt="" width="480" height="824"></div>
+  <div class="d-art"><span class="cf"><img id="d-img" alt="" width="480" height="830"></span></div>
   <div class="d-text" id="d-text" tabindex="-1"></div>
   <div class="d-nav">
     <button type="button" id="d-prev" data-i18n-attr="aria-label:tr.d.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -141,5 +142,6 @@
 <script src="/js/shell.js"></script>
 <script src="/js/tarot-core.js"></script>
 <script src="/js/tarot.js"></script>
+<script src="/js/feedback.js"></script>
 </body>
 </html>

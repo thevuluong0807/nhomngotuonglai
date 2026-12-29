@@ -1,0 +1,16 @@
+.fb-open{position:fixed;right:16px;bottom:16px;z-index:50;padding:9px 16px;border-radius:999px;border:1px solid var(--line,#b59a5b);background:var(--panel,#fff8);color:inherit;font:500 13px/1 "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.fb-open:hover,.fb-open:focus-visible{outline:2px solid var(--gold,#b8923a);outline-offset:2px}
+.fb-dlg{border:1px solid var(--line,#b59a5b);border-radius:14px;background:var(--bg,#fbf6ea);color:var(--ink,#241d12);padding:0;width:min(440px,92vw)}
+.fb-dlg::backdrop{background:rgba(0,0,0,.45)}
+.fb-form{display:grid;gap:12px;padding:20px;font:400 14px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
+.fb-form h2{margin:0;font:500 24px "Cormorant Garamond",serif}
+.fb-form label{display:grid;gap:4px}
+.fb-form select,.fb-form textarea{font:inherit;color:inherit;background:transparent;border:1px solid var(--line,#b59a5b);border-radius:8px;padding:8px}
+.fb-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fb-row{display:flex;gap:8px;justify-content:flex-end}
+.fb-row button{padding:8px 16px;border-radius:999px;border:1px solid var(--line,#b59a5b);background:transparent;color:inherit;font:inherit;cursor:pointer}
+.fb-row button[type=submit]{background:var(--gold,#b8923a);color:#fff}
+.fb-st{min-height:1.4em;margin:0}
+.adm main{max-width:760px;margin:40px auto;padding:0 16px;font:400 15px/1.6 "Be Vietnam Pro",system-ui,sans-serif}
+.fb-item{border:1px solid #b59a5b;border-radius:10px;padding:12px 14px;margin:12px 0}.fb-item.st-done{opacity:.5}
+.fb-item header{font-size:12px;opacity:.7}.fb-item p{white-space:pre-wrap;margin:6px 0}

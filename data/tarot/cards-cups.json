@@ -118,7 +118,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Bàn tay từ đám mây nâng chiếc cốc tràn nước, chim bồ câu thả viên bánh thánh vào, hoa súng nở trên mặt nước. Cốc là cảm xúc, nước tràn cho thấy cảm xúc đang chảy ra và được trao. Ví dụ: bạn bất chợt thấy rung động với một người, hay thấy lòng nhẹ khi làm một việc sáng tạo. Đây là khởi đầu của cảm xúc chứ chưa phải mối quan hệ bền; cần thời gian để biết nó đi về đâu.",
+        "en": "A hand from a cloud lifts an overflowing cup, a dove drops a wafer into it, water lilies on the pond. The cup is emotion, the overflow shows feeling flowing out and offered. Example: you suddenly feel drawn to someone, or feel your heart lighten while doing something creative. This is the start of feeling, not yet a lasting relationship; time shows where it goes."
+      },
+      "rev": {
+        "vi": "Ngược là chiếc cốc đầy mà không chảy: cảm xúc bị kìm, trống rỗng, hoặc bạn không để mình nhận. Khác lá xuôi ở chỗ có tình cảm nhưng bị chặn lại. Ví dụ: bạn nói 'không sao' trong khi thấy tê dại, hoặc bỏ qua một lời quan tâm. Một số nguồn đọc là hướng vào yêu thương bản thân, cũng hợp khi bạn cần chăm mình trước.",
+        "en": "Reversed is a cup full but not flowing: feeling held in, emptiness, or you will not let yourself receive. Unlike upright, the feeling exists but is blocked. Example: you say 'it is fine' while feeling numb, or brush off a kind gesture. Some sources read it as turning love inward, which also fits when you need to care for yourself first."
+      }
+    }
   },
   {
     "id": "c02",
@@ -239,7 +249,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Hai người trao nhau cốc, trên đầu là gậy hai rắn quấn quanh, có cánh và đầu sư tử. Cốc trao nhau là sự cho nhận tương hỗ, biểu tượng phía trên là sức hút và sức mạnh của mối nối. Ví dụ: một cuộc nói chuyện mà hai bên thật sự nghe nhau, hoặc một cộng sự tin cậy. Lá nói về sự tương hỗ chứ không bảo đảm lãng mạn hay lâu dài.",
+        "en": "Two people exchange cups, above them a winged lion-head with entwined serpents on a staff. The exchange is mutual give and take, the symbol above is attraction and strength of the bond. Example: a conversation where both really listen, or a trusted partner. The card is about mutuality, not a guarantee of romance or longevity."
+      },
+      "rev": {
+        "vi": "Ngược là sự cân bằng bị lệch: một bên cho nhiều hơn, hiểu lầm, hoặc giao tiếp đứt. Khác lá xuôi ở chỗ hai cốc không còn ngang nhau. Ví dụ: bạn là người luôn nhắn trước, hoặc hai người nói chuyện lệch nhau về kỳ vọng. Cũng có thể là lựa chọn độc lập có chủ ý.",
+        "en": "Reversed, balance tilts: one gives more, misunderstanding, or communication breaks. Unlike upright, the two cups are no longer level. Example: you are always the one messaging first, or you hold different expectations without saying. It can also be a deliberate choice for independence."
+      }
+    }
   },
   {
     "id": "c03",
@@ -360,7 +380,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Ba người phụ nữ nâng cốc, giữa hoa trái của mùa gặt. Hoa trái là thành quả, nâng cốc là chia sẻ niềm vui trong nhóm bạn. Ví dụ: buổi họp mặt sau khi cả nhóm xong dự án, hoặc những người bạn cùng chúc mừng bạn. Niềm vui nhóm không thay cho đối thoại riêng khi có chuyện nghiêm túc.",
+        "en": "Three women raise cups amid harvest fruit. The fruit is results, the raised cups shared joy in a circle of friends. Example: a gathering after the whole team finishes a project, or friends toasting you. Group joy does not replace private conversation when something serious is wrong."
+      },
+      "rev": {
+        "vi": "Ngược là niềm vui lệch: tiệc tùng quá đà, tin đồn, bè phái, hoặc cô đơn giữa đám đông. Khác lá xuôi ở chỗ sự vui chung trở nên rỗng hoặc có độc. Ví dụ: nhóm bạn hay nói xấu người vắng mặt, hoặc bạn bị bỏ ngoài cuộc vui. Cũng có người đọc là chủ ý dành thời gian riêng.",
+        "en": "Reversed, joy tilts: partying too far, gossip, cliques, or loneliness in a crowd. Unlike upright, group fun turns hollow or toxic. Example: friends who talk about the absent, or you are left out of the fun. Some read it as chosen time alone."
+      }
+    }
   },
   {
     "id": "c04",
@@ -484,7 +514,17 @@
       "vi": "Ngược chia: Biddy là rút lui/ nội hướng; Labyrinthos là tỉnh ra/ chọn hạnh phúc; Waite là cái mới đến. Đã theo hướng tỉnh ra.",
       "en": "Reversed splits: Biddy withdrawal; Labyrinthos awakening; Waite novelty arriving. Awakening followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người ngồi dưới cây, khoanh tay, nhìn ba cốc trước mặt; một bàn tay từ mây đưa cốc thứ tư mà anh chưa để ý. Khoanh tay và ánh nhìn xuống là sự khép lại, mải nhìn cái đã có nên bỏ lỡ cái mới. Ví dụ: bạn thấy công việc nhạt và từ chối mọi lời mời thử cái khác mà không nghĩ kỹ. Lá không nói mọi lời đề nghị đều đáng nhận, mà nhắc hãy xem xét chứ đừng từ chối theo thói quen.",
+        "en": "A figure sits under a tree, arms crossed, gazing at three cups; a hand from a cloud offers a fourth he has not noticed. The crossed arms and lowered gaze mean closing off, absorbed in what he has and missing what is new. Example: work feels flat and you decline every invitation to try something else without thinking. The card does not say every offer is worth taking, only to weigh them rather than refuse by habit."
+      },
+      "rev": {
+        "vi": "Ngược là người ấy ngẩng lên: sực tỉnh, nhận ra điều mình bỏ qua, hoặc lấy lại hứng. Khác lá xuôi ở chỗ có chuyển động thoát khỏi thờ ơ. Ví dụ: bạn bỗng trả lời một lời mời bạn cũ đã bỏ ngỏ. Một số nguồn đọc là rút lui và nội tâm; ở đây theo hướng tỉnh ra.",
+        "en": "Reversed, he looks up: waking, noticing what he overlooked, or interest returning. Unlike upright, there is movement out of apathy. Example: you finally answer an invitation you left hanging. Some sources read withdrawal and inwardness; here awakening is followed."
+      }
+    }
   },
   {
     "id": "c05",
@@ -608,7 +648,17 @@
       "vi": "Waite: mất mát nhưng còn lại hai cốc; ngược của Waite là tin tức/ quay về. Hiện đại: chấp nhận, buông bỏ.",
       "en": "Waite: loss with two cups left; his reversal is news/ return. Modern: acceptance, letting go."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Người áo choàng đen cúi nhìn ba cốc đổ, sau lưng còn hai cốc đứng và một cây cầu dẫn tới ngôi nhà. Ba cốc đổ là cái mất, hai cốc đứng là cái còn, cây cầu là đường đi tiếp. Ví dụ: sau một cuộc chia tay hay thất bại, bạn nhìn mãi vào điều đã mất. Lá không bảo nỗi buồn là sai; đau là thật, nhưng dừng mãi ở đó cũng có cái giá.",
+        "en": "A cloaked figure looks down at three spilled cups, two still stand behind him, a bridge leads to a house. The spilled cups are the loss, the standing ones what remains, the bridge a way onward. Example: after a break-up or failure you keep staring at what is lost. The card does not say grief is wrong; the pain is real, but staying there has a cost."
+      },
+      "rev": {
+        "vi": "Ngược là người ấy quay lại thấy hai cốc: bắt đầu chấp nhận, tha thứ hoặc tiến lên. Khác lá xuôi ở chỗ có chuyển hướng ra khỏi nỗi buồn. Ví dụ: bạn bắt đầu kể về điều đã mất mà không còn nghẹn. Đôi khi là chữa lành thật, đôi khi là né; hãy xem mình thật sự đã chấp nhận hay chỉ không nhắc đến.",
+        "en": "Reversed, he turns and sees the two cups: beginning to accept, forgive or move on. Unlike upright, there is a turn away from grief. Example: you begin to speak of what was lost without choking. Sometimes it is real healing, sometimes avoidance; ask whether you truly accepted it or just stopped mentioning it."
+      }
+    }
   },
   {
     "id": "c06",
@@ -730,7 +780,17 @@
       "vi": "Waite cũng ghi cách đọc theo hướng tương lai, quan hệ mới; hiện đại đồng thuận nhất là hoài niệm, ký ức.",
       "en": "Waite also gives a forward reading, new relations; modern consensus is nostalgia and memory."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một đứa trẻ trao cốc đầy hoa cho đứa khác, trong sân của một ngôi nhà cũ. Hoa trong cốc là sự tử tế giản dị, sân nhà cũ gợi ký ức. Ví dụ: gặp lại bạn thân từ nhỏ, hoặc một mùi hương gợi nhớ thời trước. Ký ức này ấm nhưng hay được tô hồng; hãy đối chiếu với thực tế.",
+        "en": "A child hands another a cup full of flowers in an old courtyard. The flowers are simple kindness, the old courtyard evokes memory. Example: meeting a childhood friend again, or a scent recalling earlier days. The memory is warm but often rose-tinted; compare it with reality."
+      },
+      "rev": {
+        "vi": "Ngược là mắc kẹt quá khứ hoặc bước ra khỏi nó. Khác lá xuôi ở chỗ ký ức không còn chỉ là ấm mà trở thành thứ giữ chân. Ví dụ: bạn so mọi người mới với người cũ, hoặc đã sẵn sàng bỏ lối cũ. Cũng có nguồn đọc là hướng về tương lai.",
+        "en": "Reversed, you are stuck in the past or stepping out of it. Unlike upright, memory is no longer just warm but holds you. Example: you compare every new person with an old one, or are ready to drop old ways. Some sources read it as looking forward."
+      }
+    }
   },
   {
     "id": "c07",
@@ -851,7 +911,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một bóng người đứng trước bảy cốc nổi trong mây, mỗi cốc chứa một thứ: lâu đài, châu báu, rắn, rồng, vòng nguyệt quế, bóng phủ khăn. Mỗi thứ là một ước muốn hay ảo ảnh, và mây cho thấy chúng chưa chắc là thật. Ví dụ: bạn mơ đủ thứ hướng đi mà chưa làm cái nào. Mỗi cốc có cả cám dỗ lẫn cái giá, nên cần tách mong muốn khỏi điều khả thi.",
+        "en": "A silhouette faces seven cups floating in clouds, each holding something: a castle, jewels, a snake, a dragon, a wreath, a veiled figure. Each is a wish or illusion, and the clouds say they may not be real. Example: you dream up many directions but act on none. Each cup holds temptation and price, so separate desire from feasibility."
+      },
+      "rev": {
+        "vi": "Ngược là mây tan: bạn thấy rõ lựa chọn nào khả thi và quyết định, hoặc vẫn choáng vì quá nhiều lựa chọn. Khác lá xuôi ở chỗ có chuyển sang thực tế hoặc chưa thoát. Ví dụ: bạn viết ra từng hướng cùng chi phí rồi bỏ nửa số đó. Lưu ý: tỉnh khỏi mơ không có nghĩa mọi điều mơ ước đều vô giá trị, chỉ là cần kiểm chứng trước khi dốc sức.",
+        "en": "Reversed, the clouds clear: you see which option is feasible and decide, or still feel overwhelmed by too many. Unlike upright, there is movement toward reality or not yet out. Example: you list each direction with its cost and cross out half. Note: waking from the dream does not make every wish worthless; it only needs testing before you commit effort."
+      }
+    }
   },
   {
     "id": "c08",
@@ -975,7 +1045,17 @@
       "vi": "Waite: sự suy giảm của một việc, ngược là niềm vui lớn; hiện đại: rời đi/ tìm ý nghĩa. Đã theo hiện đại.",
       "en": "Waite: decline of a matter, reversed great joy; modern: walking away and seeking meaning. Modern followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người cầm gậy quay lưng bỏ tám cốc xếp ngay ngắn, đi lên núi dưới ánh trăng. Cốc xếp gọn là thứ trông đầy đủ nhưng không còn thỏa lòng; con đường đi lên là tìm ý nghĩa sâu hơn. Ví dụ: bạn bỏ một công việc ổn nhưng nhạt, hoặc rời một mối quan hệ dù bề ngoài vẫn tốt. Lá không bảo bạn phải đi; cần xem mình rời vì lý do rõ ràng hay vì chạy trốn.",
+        "en": "A figure with a staff turns from eight neatly stacked cups and climbs a hill under the moon. The tidy cups look complete yet no longer satisfy; the climb is a search for deeper meaning. Example: you leave a stable but dull job, or a relationship that looks fine outside. The card does not tell you to leave; check whether you go for clear reasons or to escape."
+      },
+      "rev": {
+        "vi": "Ngược là chần chừ: ở lại vì sợ, hoặc đi rồi quay lại. Khác lá xuôi ở chỗ chưa bước hẳn. Ví dụ: bạn nộp đơn nghỉ rồi rút lại. Waite gốc đọc ngược là niềm vui; đa số hiện đại là do dự, và đó là cách đọc ở đây.",
+        "en": "Reversed is hesitation: staying from fear, or leaving and coming back. Unlike upright, the step is not fully taken. Example: you hand in notice then withdraw it. Waite's original reads joy reversed; most modern sources read indecision, followed here."
+      }
+    }
   },
   {
     "id": "c09",
@@ -1099,7 +1179,17 @@
       "vi": "Nhiều nguồn gọi là lá 'điều ước'; Waite nhấn khía cạnh vật chất, Learn Tarot nhắc một chút tự mãn. Giữ cả hai mặt.",
       "en": "Many sources call it the 'wish card'; Waite stresses the material side, Learn Tarot mentions a little smugness. Both kept."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Người đàn ông bệ vệ khoanh tay ngồi trước vòng cung chín cốc. Cốc xếp sau lưng là thành quả, dáng ngồi hài lòng nhưng hơi khép kín. Ví dụ: bạn đạt được điều đã mong và cho phép mình tận hưởng. Nhiều nguồn gọi là lá điều ước; đồng thời sự hài lòng có thể dừng phát triển.",
+        "en": "A comfortable man sits arms crossed before an arc of nine cups. The cups behind are his results; the seat shows contentment, slightly closed. Example: you achieve what you hoped for and let yourself enjoy it. Many sources call it the wish card; contentment can also halt growth."
+      },
+      "rev": {
+        "vi": "Ngược là hài lòng bề ngoài mà bên trong trống, tự mãn, hoặc chi cho vui quá mức. Khác lá xuôi ở chỗ cốc đầy mà lòng thiếu. Ví dụ: có đủ vật chất mà vẫn thấy thiếu điều gì. Hãy hỏi niềm vui ấy từ đâu và chia sẻ được không.",
+        "en": "Reversed is surface content with emptiness inside, smugness, or over-spending on fun. Unlike upright, the cups are full while the heart lacks. Example: having enough possessions yet feeling something missing. Ask where the pleasure comes from and whether it can be shared."
+      }
+    }
   },
   {
     "id": "c10",
@@ -1221,7 +1311,17 @@
       "vi": "Ngược: Waite là bất mãn/ bạo lực ở một số bản; hiện đại: rạn nứt gia đình, giá trị lệch nhau. Đã theo hiện đại.",
       "en": "Reversed: Waite gives indignation/violence in some editions; modern gives family strain and mismatched values. Modern followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Cặp đôi giang tay dưới cầu vồng mười cốc, hai đứa trẻ nhảy múa, sau là ngôi nhà. Cầu vồng là điều đẹp hiện ra sau mưa, ngôi nhà là sự ổn định. Ví dụ: một bữa cơm gia đình thật sự gần gũi, hay một nhóm hợp nhau. Hạnh phúc trong tranh là lý tưởng, không phải thực tế của mọi người; nhà nào cũng cần được vun vén.",
+        "en": "A couple spread their arms under a rainbow of ten cups, two children dance, a house beyond. The rainbow is beauty after rain, the house is stability. Example: a genuinely close family meal, or a group that fits. The happiness pictured is an ideal, not everyone's reality; every home takes tending."
+      },
+      "rev": {
+        "vi": "Ngược là cầu vồng mờ: gia đình bất hòa, hình ảnh đẹp che rạn nứt, hoặc kỳ vọng không khớp thực tế. Khác lá xuôi ở chỗ có khoảng cách giữa hình ảnh và đời thật. Ví dụ: ảnh gia đình đẹp trên mạng nhưng cả nhà ít nói chuyện. Hãy nói thẳng thay vì giữ vẻ hòa thuận.",
+        "en": "Reversed, the rainbow dims: family discord, a pretty image hiding cracks, or hopes not matching reality. Unlike upright, there is a gap between image and real life. Example: lovely family photos online but little talk at home. Speak plainly rather than keep up appearances."
+      }
+    }
   },
   {
     "id": "c11",
@@ -1352,7 +1452,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Người trẻ nhìn một chú cá nhô lên khỏi chiếc cốc, biển phía sau. Cá là điều bất ngờ nổi lên từ vô thức: trực giác, cảm hứng, ý tưởng. Ví dụ: một ý tưởng sáng tạo đến lúc bạn đang rảnh, hoặc một tin dễ thương. Đây là tiềm năng cảm xúc chưa trưởng thành; có thể đọc như một người trẻ, nhạy cảm, hoặc phần tưởng tượng trong bạn.",
+        "en": "A young person watches a fish pop out of a cup, sea behind. The fish is a surprise surfacing from the unconscious: intuition, inspiration, an idea. Example: a creative idea arriving in a quiet moment, or a sweet message. This is emotional potential not yet grown up; it can be a young sensitive person, or the imaginative part of you."
+      },
+      "rev": {
+        "vi": "Ngược là nhạy cảm thành dễ tổn thương, giận dỗi, mơ mộng quá. Khác lá xuôi ở chỗ con cá không được lắng nghe. Ví dụ: bạn hờn vì người khác không hiểu ý mình chưa nói. Có thể là một người chưa chín chắn, hoặc phản ứng của bạn khi thực tế không như tưởng tượng.",
+        "en": "Reversed, sensitivity becomes fragility, sulking, too much daydreaming. Unlike upright, the fish is not listened to. Example: you sulk because others missed what you never said. It can be an immature person, or your reaction when reality differs from imagination."
+      }
+    }
   },
   {
     "id": "c12",
@@ -1483,7 +1593,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Hiệp sĩ cưỡi ngựa trắng bước chậm, tay nâng cốc, mũ có cánh. Dáng đi chậm và cốc nâng cho thấy cách tiếp cận bằng lời đề nghị và lãng mạn, không bằng sức. Ví dụ: một lời mời đẹp, hoặc một người ngỏ lời nhẹ nhàng. Lời hay chưa bảo đảm hành động; hãy nhìn việc làm nhất quán. Có thể là người lãng mạn, hoặc cách bạn đang theo trái tim.",
+        "en": "A knight on a white horse rides slowly holding a cup, winged helm. The slow pace and raised cup show an approach by offer and romance, not by force. Example: a lovely invitation, or someone approaching gently. Fine words do not guarantee action; watch consistent behaviour. It can be a romantic person, or how you are following your heart."
+      },
+      "rev": {
+        "vi": "Ngược là lời đẹp mà thiếu việc, thất thường, hoặc lý tưởng hóa. Khác lá xuôi ở chỗ lời đề nghị không đi cùng hành động. Ví dụ: hứa hẹn nhiều mà né cam kết. Có thể là người như vậy, hoặc bạn đang tô đẹp điều mình muốn.",
+        "en": "Reversed is pretty words without deeds, moodiness, or idealising. Unlike upright, the offer does not come with action. Example: many promises while dodging commitment. It can be such a person, or you prettifying what you want."
+      }
+    }
   },
   {
     "id": "c13",
@@ -1617,7 +1737,17 @@
       "vi": "Ngược: Waite ghi các nguồn không đồng ý (từ tốt đến không đáng tin); hiện đại nghiêng về nhạy cảm quá, lệ thuộc.",
       "en": "Reversed: Waite notes sources disagree (good to untrustworthy); modern leans to over-sensitivity and dependence."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Hoàng hậu ngồi ngai ven biển, nhìn chiếc cốc có nắp, trang trí tinh xảo. Nắp đóng cho thấy cảm xúc sâu được giữ kín và nâng niu. Ví dụ: người bạn luôn lắng nghe, hoặc bạn khi hiểu cảm xúc người khác. Đồng cảm khác với đồng ý, hiểu không có nghĩa phải nhận mọi gánh. Có thể là một người thấu cảm, hoặc khả năng đồng cảm trong bạn.",
+        "en": "A queen sits on a throne at the shore, gazing at a lidded, ornate cup. The lid shows deep feeling kept private and treasured. Example: the friend who always listens, or you when you read others' feelings. Empathy is not agreement; understanding does not mean taking every burden. It can be an empathic person, or the empathic capacity in you."
+      },
+      "rev": {
+        "vi": "Ngược là ranh giới mất: gánh cảm xúc của người khác, lệ thuộc, hoặc dùng cảm xúc để níu. Khác lá xuôi ở chỗ biển lên và ngập. Ví dụ: bạn kiệt vì nghe than phiền mà không dám nói giới hạn. Có thể là người như vậy, hoặc việc bạn đang làm với chính mình.",
+        "en": "Reversed, boundaries lapse: carrying others' feelings, dependence, or using emotion to hold on. Unlike upright, the tide rises and floods. Example: you are drained from hearing complaints but cannot state a limit. It can be such a person, or what you are doing to yourself."
+      }
+    }
   },
   {
     "id": "c14",
@@ -1748,6 +1878,16 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Nhà vua ngồi ngai giữa sóng, cá nhảy bên cạnh và tàu đi xa, tay cầm cốc và quyền trượng. Ngai giữa biển động mà ông vẫn vững là sự điều tiết cảm xúc, không phải vô cảm. Ví dụ: người quản lý bình tĩnh khi nhóm hoảng loạn. Có thể là một người trưởng thành, hay làm cố vấn, hoặc cách bạn giữ cân bằng khi xung quanh rối.",
+        "en": "A king sits his throne amid waves, a fish leaping and a ship passing, cup and sceptre in hand. Steady in a churning sea, he shows regulating feeling, not feeling nothing. Example: a manager who stays calm when the team panics. It can be a mature person, often an adviser, or how you keep balance when things are chaotic."
+      },
+      "rev": {
+        "vi": "Ngược là bình tĩnh bề ngoài che sóng ngầm: nén cảm xúc, lạnh, hoặc dùng sự điềm tĩnh để kiểm soát. Khác lá xuôi ở chỗ vững chuyển thành đè nén. Ví dụ: người luôn nói ổn rồi bất ngờ nổ ra. Có thể là người như vậy, hoặc việc bạn đang nén.",
+        "en": "Reversed, outer calm hides undercurrents: suppressing feeling, coldness, or using composure to control. Unlike upright, steadiness turns into pressing down. Example: someone who always says fine then blows up. It can be such a person, or what you are holding in."
+      }
+    }
   }
 ]

@@ -6,5 +6,5 @@
   var d = document.documentElement;
   d.dataset.pref = pref; d.dataset.theme = pref === "auto" ? (dark ? "dark" : "light") : pref;
   d.lang = ss.getItem("nntl_lang") || ((navigator.language || "vi").slice(0, 2) === "vi" ? "vi" : "en");
-  if (!location.hash && !ss.getItem("nntl_intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) d.dataset.intro = "";
+  if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches) d.dataset.intro = "";
 })();

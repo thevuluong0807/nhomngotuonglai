@@ -116,7 +116,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Bàn tay từ đám mây đưa ra một cây gậy đang nảy lộc, phía xa là lâu đài. Gậy là biểu tượng của lửa: động lực, ý chí và sáng tạo; lộc non cho thấy nó chưa thành quả mà mới là mầm. Ví dụ: bạn chợt muốn mở một kênh riêng, đổi nghề, hay bắt tay vào một dự án nhỏ mà thấy người háo hức hẳn lên. Lá nói về cơ hội và sức bật ban đầu, không bảo đảm nó sẽ thành; hứng khởi mà không có bước làm cụ thể thì rất dễ nguội.",
+        "en": "A hand from a cloud offers a budding wand, a castle far behind. Wands stand for fire: drive, will and creativity, and the fresh leaves show this is a seed, not yet a harvest. Example: you suddenly want to start your own channel, switch careers, or launch a small project, and you feel noticeably energised. The card speaks of opportunity and first momentum, not a guarantee of success; enthusiasm without a concrete step cools quickly."
+      },
+      "rev": {
+        "vi": "Lá ngược vẫn là cây gậy ấy nhưng bàn tay không nắm: năng lượng có mà bị chặn, trì hoãn hoặc chưa rõ hướng. Khác lá xuôi ở chỗ cơ hội không biến mất, chỉ là bạn chưa cầm nó lên, hoặc điều kiện chưa chín. Ví dụ: bạn có ý tưởng hay nhưng cứ hẹn 'tuần sau', hoặc thấy mất hứng vì bị chê. Cần phân biệt giữa chưa đúng lúc và đang tự né; chỉ bạn mới biết mình thuộc trường hợp nào.",
+        "en": "The reversed card keeps the same wand but nobody grips it: energy exists yet is blocked, delayed or aimless. Unlike the upright card, the opportunity has not vanished; you have not picked it up, or conditions are not ripe. Example: you have a good idea but keep saying 'next week', or lost interest after a criticism. Tell apart not yet the right time from avoiding it; only you can say which applies."
+      }
+    }
   },
   {
     "id": "w02",
@@ -238,7 +248,17 @@
       "vi": "Biddy Tarot, Labyrinthos: lập kế hoạch/ chọn hướng (đa số, đã theo). Learn Tarot đọc là quyền lực cá nhân và sự táo bạo. Waite gốc nghiêng về giàu sang kèm nỗi buồn, ít dùng ngày nay.",
       "en": "Biddy Tarot and Labyrinthos: planning and choosing a direction (majority, followed). Learn Tarot reads personal power and boldness. Waite's original leans to wealth with melancholy, little used now."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người đứng trên tường lâu đài, tay cầm quả cầu, bên cạnh là cây gậy cắm sẵn, nhìn ra biển. Quả cầu tượng trưng cho thế giới hoặc phạm vi mình đang nắm, tầm mắt hướng ra xa cho thấy đang cân nhắc bước tiếp theo. Ví dụ: bạn đã ổn ở công việc hiện tại và đang phân vân giữa ở lại, chuyển công ty, hay tự làm riêng. Một số nguồn đọc lá này theo hướng quyền lực cá nhân; đa số nhấn việc lập kế hoạch và chọn hướng, và lá không nói hướng nào đúng.",
+        "en": "A figure stands on a castle wall holding a globe, a wand fixed beside him, looking out to sea. The globe stands for the domain he already has, and the far gaze shows him weighing his next move. Example: you are settled at work and torn between staying, changing employer, or going solo. Some sources read personal power; most stress planning and choosing a direction, and the card does not say which path is right."
+      },
+      "rev": {
+        "vi": "Lá ngược thường là người đứng trên tường nhưng chưa bước xuống: có kế hoạch mà sợ thay đổi, hoặc kế hoạch còn lỏng, thiếu tính toán. Khác lá xuôi, ở đây vấn đề không phải thiếu lựa chọn mà là thiếu quyết đoán hoặc thiếu thông tin. Ví dụ: bạn bàn chuyện chuyển nhà hay đổi việc nhiều tháng mà chưa viết ra một con số hay một hạn nào. Đôi khi ở lại là lựa chọn đúng, miễn là bạn chọn chứ không phải bị nỗi sợ chọn thay.",
+        "en": "Reversed, the figure is still on the wall but has not come down: plans exist yet fear of change holds, or the plan is loose and unplanned. Unlike upright, the trouble is not too few options but too little decisiveness or information. Example: you discuss moving home or changing jobs for months without writing one number or deadline. Staying can be a good choice, provided you choose it and fear is not choosing for you."
+      }
+    }
   },
   {
     "id": "w03",
@@ -360,7 +380,17 @@
       "vi": "Waite: sức mạnh vững, thương mại; ngược là hết khó khăn. Đa số hiện đại: mở rộng, nhìn xa, chờ kết quả; ngược là trì hoãn. Đã theo hiện đại; yếu tố du lịch/ kinh doanh xa chỉ là biến thể.",
       "en": "Waite: established strength and trade; reversed ends troubles. Most modern sources: expansion, foresight, awaiting results; reversed means delay. Modern followed; distant travel/trade is a variant only."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người đứng quay lưng trên mỏm đá, nhìn các con thuyền ra khơi, ba cây gậy cắm quanh. Thuyền là những việc bạn đã khởi sự và nay đang đi xa; người nhìn cho thấy sự chờ đợi có tầm nhìn. Ví dụ: bạn đã gửi hồ sơ, mở cửa hàng nhỏ hoặc nhờ đối tác đi bàn việc, và giờ chờ phản hồi trong lúc nghĩ bước kế tiếp. Chờ ở đây không đồng nghĩa với bị động, nhưng lá cũng không hứa thuyền về đúng hẹn.",
+        "en": "A figure stands with his back to us on a cliff watching ships sail out, three wands planted around. The ships are ventures you have launched that now travel on; the watcher suggests waiting with foresight. Example: you sent applications, opened a small shop or sent a partner to negotiate, and now await replies while thinking of the next step. Waiting here is not passivity, yet the card does not promise the ships return on time."
+      },
+      "rev": {
+        "vi": "Ngược lại, thuyền chậm hoặc đi lạc: kế hoạch bị trễ, thông tin đến muộn, hoặc kỳ vọng ban đầu quá lạc quan. Khác lá xuôi ở chỗ đà tiến bị gián đoạn thay vì thuận chiều. Ví dụ: dự án trễ hai tháng vì khâu đối tác, hoặc bạn mở rộng khi chưa đủ nền. Một số nguồn cổ đọc ngược là hết khó khăn, nhưng đa số hiện đại đọc là trì hoãn; tôi theo đa số.",
+        "en": "Reversed, the ships are slow or off course: plans run late, news arrives late, or early expectations were too rosy. Unlike upright, momentum is interrupted rather than flowing. Example: a project runs two months behind because of a partner, or you expanded before the base was ready. Some older sources read reversed as troubles ending, but most modern ones read delay; the majority view is followed here."
+      }
+    }
   },
   {
     "id": "w04",
@@ -482,7 +512,17 @@
       "vi": "Ngược: Waite giữ nguyên nghĩa tốt (thịnh vượng); Biddy/Labyrinthos đọc là ăn mừng riêng tư hoặc nền bất ổn. Ở đây theo hiện đại.",
       "en": "Reversed: Waite keeps the happy meaning; Biddy and Labyrinthos read private celebration or shaky foundation. Modern followed here."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Bốn cây gậy dựng thành cổng hoa, hai người giơ bó hoa mừng nhau, phía sau có cầu và lâu đài. Cổng là cột mốc đã hoàn thành, lâu đài là nền móng vững, nên lá nói về niềm vui cộng đồng và cảm giác thuộc về. Ví dụ: ngày dọn vào nhà mới, lễ cưới, hay buổi liên hoan khi nhóm bạn xong một dự án. Lá cũng gợi ý dừng lại ghi nhận thành quả, nhưng đó là một chặng nghỉ chứ không phải điểm kết thúc.",
+        "en": "Four wands hold up a floral canopy, two figures wave bouquets, a bridge and castle behind. The canopy is a milestone completed and the castle a firm base, so the card is about shared joy and belonging. Example: moving day into a new home, a wedding, or a party when your team finishes a project. It also invites you to pause and acknowledge results, but this is a resting stop, not the end."
+      },
+      "rev": {
+        "vi": "Lá ngược có thể là niềm vui không trọn: nhà cửa hoặc nhóm bất ổn, thiếu người cùng chung vui, hay ăn mừng khi nền chưa chắc. Cũng có nguồn đọc là ăn mừng riêng tư, thầm lặng, nên hãy xem ngữ cảnh. Ví dụ: tổ chức tiệc lớn trong khi gia đình đang căng, hoặc bạn đạt mục tiêu nhưng chẳng ai biết để chia sẻ. Waite gốc giữ nguyên nghĩa tốt khi ngược; ở đây theo cách đọc hiện đại.",
+        "en": "The reversed card can be joy that is not whole: an unsettled home or team, nobody to share it with, or celebrating before the ground is firm. Some sources read a private, quiet celebration, so check context. Example: throwing a big party while the family is tense, or reaching a goal nobody knows about. Waite's original keeps the happy meaning reversed; modern reading is followed here."
+      }
+    }
   },
   {
     "id": "w05",
@@ -604,7 +644,17 @@
       "vi": "Waite: trận giả, cạnh tranh mưu sinh; hiện đại: xung đột, bất đồng. Ngược chia: né tránh vs hòa giải. Cân bằng bằng cách nêu cả hai.",
       "en": "Waite: mock battle, the struggle for livelihood; modern: conflict, disagreement. Reversed splits: avoiding vs resolving. Both stated."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Năm người trẻ mỗi người vung một cây gậy, chẳng ai cùng đội và chẳng ai thắng rõ ràng. Hình ảnh là hỗn loạn, nhiều cái tôi, nhiều cách làm va vào nhau, thường không phải thù hằn thật sự. Ví dụ: cuộc họp nhóm mà ai cũng có một cách làm riêng và không ai chịu nhường, hoặc anh em trong nhà cãi nhau chuyện vặt. Nó cũng có thể là cạnh tranh lành mạnh làm bạn sắc hơn, nhưng thường báo hiệu cần làm rõ vai trò và mục tiêu chung.",
+        "en": "Five young men each swing a staff, none on the same team and none clearly winning. The image is chaos: many egos and methods colliding, usually not true hatred. Example: a team meeting where everyone has their own method and none yields, or siblings squabbling over small things. It can also be healthy rivalry that sharpens you, but it often signals the need to clarify roles and a shared aim."
+      },
+      "rev": {
+        "vi": "Ngược thường là xung đột lắng xuống, hoặc bị né, hoặc chuyển vào bên trong. Khác lá xuôi ở chỗ cuộc ồn ào bên ngoài giảm, nhưng bất đồng có thể vẫn còn. Ví dụ: hai đồng nghiệp ngừng cãi nhưng không còn nói chuyện với nhau, hoặc bạn tự giằng xé giữa hai lựa chọn mà không nói ai. Các nguồn chia giữa 'hòa giải' và 'né tránh'; hãy xem bạn đang giải quyết hay chỉ đang dồn xuống.",
+        "en": "Reversed usually means conflict quiets, is dodged, or turns inward. Unlike upright, the outer noise drops while the disagreement may remain. Example: two colleagues stop arguing but also stop talking, or you wrestle with two choices without telling anyone. Sources split between resolution and avoidance; ask whether you are solving it or just pushing it down."
+      }
+    }
   },
   {
     "id": "w06",
@@ -726,7 +776,17 @@
       "vi": "Ngược: Waite nghiêng về sợ hãi, phản bội, trì hoãn; hiện đại đọc là thiếu ghi nhận, tự phụ hoặc thành công riêng tư. Đã theo hiện đại.",
       "en": "Reversed: Waite leans to fear, disloyalty and delay; modern reads missing recognition, ego or private success. Modern followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Người cưỡi ngựa trắng đội vòng nguyệt quế, cầm gậy buộc vòng hoa, bộ hành vây quanh. Nguyệt quế là dấu hiệu chiến thắng và sự công nhận trước người khác, ngựa cho thấy đà tiến. Ví dụ: bạn hoàn thành dự án khó và được cả nhóm hoặc sếp ghi nhận. Chiến thắng này có kèm kỳ vọng mới và sự soi xét, và dễ khiến người ta chạy theo lời khen thay vì giá trị thật của việc làm.",
+        "en": "A rider on a white horse wears a laurel wreath and carries a wand tied with a garland, footmen around him. The laurel marks victory and public recognition, the horse shows momentum. Example: you finish a hard project and the team or manager acknowledges it. The win brings new expectations and scrutiny, and it is easy to chase praise instead of the real value of the work."
+      },
+      "rev": {
+        "vi": "Ngược nghĩa là sự công nhận không đến hoặc bị mất: công lao không được thấy, thất bại nơi đông người, hoặc cái tôi quá lớn. Khác lá xuôi ở chỗ bạn không còn đứng trên lưng ngựa. Ví dụ: bạn làm nhiều mà người khác nhận hết công, hoặc bạn vội khoe rồi sai. Cũng có người đọc là thành công riêng tư, không cần ai khen, và hợp khi bạn tự đo giá trị.",
+        "en": "Reversed means recognition does not come or is lost: effort goes unseen, a public failure, or an oversized ego. Unlike upright, you are no longer up on the horse. Example: you did the work and someone else took the credit, or you boasted too early and were wrong. Some read it as private success needing no one's praise, which fits if you measure your own worth."
+      }
+    }
   },
   {
     "id": "w07",
@@ -845,7 +905,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người đứng trên đồi, tay cầm gậy, chống đỡ sáu cây gậy đâm lên từ bên dưới; chân đi hai chiếc giày khác nhau. Điểm cao cho thấy anh ta có lợi thế, còn nhiều gậy là áp lực từ nhiều phía. Ví dụ: bạn bảo vệ một quyết định trước nhiều ý kiến phản đối trong nhóm, và có cơ sở để giữ. Câu hỏi quan trọng là điều mình giữ có đáng không, vì kiên trì khác với cố chấp.",
+        "en": "A man on a hill holds a staff and fends off six wands thrusting up from below; his shoes do not match. The high ground gives him an edge, the many wands are pressure from several sides. Example: you defend a decision against several objections in the team, and you have grounds to hold. The key question is whether what you hold is worth it, because persistence differs from stubbornness."
+      },
+      "rev": {
+        "vi": "Ngược là người đứng trên đồi mệt hoặc buông: kiệt sức vì phải liên tục phòng thủ, bị áp đảo, hoặc đánh những trận không cần. Khác lá xuôi ở chỗ lợi thế đã mòn. Ví dụ: bạn giải thích mãi một việc với người không chịu nghe và thấy muốn bỏ. Đôi khi buông là khôn ngoan, đôi khi là bỏ cuộc sớm; hãy cân nhắc điều mình đang bảo vệ.",
+        "en": "Reversed, the defender is tired or gives way: worn out from constant defence, overwhelmed, or fighting unnecessary fights. Unlike upright, the advantage has worn thin. Example: you keep explaining the same thing to someone who will not listen and feel like quitting. Letting go can be wise or can be quitting early; weigh what you are protecting."
+      }
+    }
   },
   {
     "id": "w08",
@@ -969,7 +1039,17 @@
       "vi": "Ngược: Waite là ghen tuông, cãi vã; hiện đại là chậm trễ, vội, rối. Đã theo hiện đại.",
       "en": "Reversed: Waite gives jealousy and quarrels; modern gives delay, rushing, tangle. Modern followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Tám cây gậy bay chéo qua bầu trời quang, bên dưới là đồng và sông; không có người nào cầm. Đây là lá hiếm không có nhân vật: chuyển động tự nó là chủ đề. Ví dụ: tin nhắn dồn dập, nhiều việc cùng chốt trong vài ngày, hoặc một mối quan hệ tiến nhanh. Tốc độ không đồng nghĩa với đúng hướng, vì vậy kiểm tra mục tiêu trước khi tăng tốc.",
+        "en": "Eight wands fly diagonally through a clear sky above fields and a river; nobody holds them. This is a rare card without a person: motion itself is the theme. Example: messages flooding in, several tasks closing within days, or a relationship moving quickly. Speed does not mean the right direction, so check the target before speeding up."
+      },
+      "rev": {
+        "vi": "Ngược là chuyển động bị rối hoặc dừng: gậy chạm nhau, rơi, hoặc bạn vội đến mức sót chi tiết. Khác lá xuôi ở chỗ nhanh biến thành hỗn loạn hoặc chậm trễ. Ví dụ: bạn gửi vội một email có lỗi quan trọng, hoặc hợp đồng kẹt chờ chữ ký. Waite gốc đọc ngược là ghen tuông, cãi vã; đa số hiện đại đọc là trì hoãn, vội, và đó là cách đọc ở đây.",
+        "en": "Reversed, motion tangles or stops: wands collide, fall, or you rush so much you miss details. Unlike upright, fast becomes chaotic or slow. Example: you send a hasty email with a key error, or a contract is stuck waiting for a signature. Waite's original reads jealousy and quarrels; most modern sources read delay and rushing, which is followed here."
+      }
+    }
   },
   {
     "id": "w09",
@@ -1088,7 +1168,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người đầu quấn băng, tựa vào cây gậy, nhìn cảnh giác; sau lưng tám cây gậy dựng như hàng rào. Băng đầu là vết thương từ những lần trước, hàng rào là những gì đã dựng lên để tự vệ. Ví dụ: bạn đã trải qua một dự án khó, sắp xong, và mệt đến mức nghi ngờ mọi thay đổi nhỏ. Lá khen sức bền nhưng cũng nhắc nghỉ, vì cố mãi có cái giá thật.",
+        "en": "A man with a bandaged head leans on a wand, watchful; eight wands stand behind him like a fence. The bandage is old wounds, the fence what he built to defend himself. Example: you have been through a hard project, nearly finished, and are so tired you doubt every small change. The card praises stamina but also says rest, because constant effort has a real cost."
+      },
+      "rev": {
+        "vi": "Ngược là sự mệt đã vượt mức: kiệt sức, đa nghi, hoặc bỏ cuộc khi sắp đến đích. Khác lá xuôi ở chỗ sức bền cạn và sự cảnh giác thành bao trùm. Ví dụ: sau vài lần bị phản bội bạn không tin ai trong nhóm mới. Nếu đang quá sức thì nghỉ và nhờ hỗ trợ trước khi quyết định bỏ.",
+        "en": "Reversed is tiredness past its limit: burnout, suspicion, or quitting just before the end. Unlike upright, stamina runs dry and wariness covers everything. Example: after being betrayed a few times you trust no one in a new group. If you are overextended, rest and ask for help before deciding to quit."
+      }
+    }
   },
   {
     "id": "w10",
@@ -1212,7 +1302,17 @@
       "vi": "Waite thừa nhận nhiều nghĩa không dung hòa (thành công cũng là sự đè nặng). Hiện đại đồng thuận ở gánh nặng/ quá tải. Đã theo hiện đại.",
       "en": "Waite admits meanings that do not reconcile (success is also oppression). Modern consensus is burden and overload. Modern followed."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Một người cúi gập, ôm mười cây gậy bó chặt, đi về phía thị trấn; ta không thấy mặt. Hình ảnh nói gánh nặng tự nhận: càng nhiều việc, càng không thấy đường đi. Ví dụ: bạn nhận thêm dự án, việc nhà và việc của đồng nghiệp vì khó nói không. Lá không bảo vất vả là đáng; đích đã gần, nhưng việc nào có thể giao hoặc bỏ?",
+        "en": "A figure bent double hugs ten bound wands toward a town; we cannot see his face. The image is a self-accepted burden: the more he carries, the less he sees of the way. Example: you take another project, household tasks and a colleague's work because saying no is hard. The card does not say the toil is worth it; the goal is near, but which items can be handed off or dropped?"
+      },
+      "rev": {
+        "vi": "Ngược có thể có hai hướng: buông gánh nhờ ủy thác và nhẹ đi, hoặc gục vì quá tải. Khác lá xuôi ở chỗ gánh đã được đặt xuống, theo cách tốt hay xấu. Ví dụ: bạn nhờ đồng nghiệp nhận phần báo cáo, hoặc bạn nghỉ ốm vì kiệt sức. Việc cần làm vẫn là rà lại gánh và chia lại, chứ đừng chờ đến lúc gục.",
+        "en": "Reversed can go two ways: the load is put down through delegating and you feel lighter, or you collapse from overload. Unlike upright, the burden has been set down, well or badly. Example: you ask a colleague to take the report, or you take sick leave from exhaustion. The task remains to review and redistribute the load rather than wait to collapse."
+      }
+    }
   },
   {
     "id": "w11",
@@ -1343,7 +1443,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Người trẻ đứng giữa sa mạc, áo thêu hình kỳ nhông, ngắm cây gậy đang nảy lá. Sa mạc là chỗ chưa có gì, cây gậy là hạt giống: tò mò trước khả năng mới. Ví dụ: bạn tự học một kỹ năng lạ vì hứng, hoặc nhận một tin nhắn báo cơ hội. Có thể đọc như một người trẻ hăng hái, hoặc một khía cạnh trong bạn muốn thử và học; đây là tiềm năng chứ chưa phải thành thạo.",
+        "en": "A young person stands in a desert, tunic patterned with salamanders, studying a budding wand. The desert is blank ground, the wand a seed: curiosity before a new possibility. Example: you teach yourself an odd skill on a whim, or receive a message about an opening. It can be read as an eager young person, or as the part of you wanting to try and learn; it is potential, not mastery."
+      },
+      "rev": {
+        "vi": "Ngược là nhiệt huyết dàn trải: chạy theo ý mới mà không theo đến cùng, hoặc tin chậm và thiếu định hướng. Khác lá xuôi ở chỗ tò mò không còn đi cùng kỷ luật. Ví dụ: bạn bắt đầu ba khóa học cùng lúc và bỏ cả ba. Cũng có thể là người thiếu chín chắn trong một việc cần cam kết.",
+        "en": "Reversed is scattered enthusiasm: chasing new ideas without finishing, or slow news and no direction. Unlike upright, curiosity no longer comes with discipline. Example: you start three courses at once and drop all three. It can also be someone immature in a matter that needs commitment."
+      }
+    }
   },
   {
     "id": "w12",
@@ -1474,7 +1584,17 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Hiệp sĩ giáp vàng cưỡi ngựa chồm lên, tay cầm gậy, lao đi giữa vùng đất khô. Ngựa chồm cho thấy tốc độ và sự hăng, đích đến còn chưa rõ. Ví dụ: một đồng nghiệp lao vào dự án mới, hay bạn chuyển nhà vì hứng chỉ trong một tuần. Có thể là người táo bạo, sôi nổi, hoặc cách bạn đang hành xử: đi nhanh, cần phanh khi quyết định lớn.",
+        "en": "A knight in golden armour on a rearing horse charges across dry land, wand in hand. The rearing horse shows speed and zeal, the destination is unclear. Example: a colleague dives into a new project, or you move house on a whim within a week. It can be a bold, lively person, or how you are acting: fast, needing brakes for big decisions."
+      },
+      "rev": {
+        "vi": "Ngược là nhanh biến thành bốc đồng: nóng nảy, liều, hoặc bỏ dở giữa chừng. Khác lá xuôi ở chỗ thiếu sự điều khiển. Ví dụ: một người hứa nhiệt tình rồi biến mất, hoặc bạn cáu và gửi tin nhắn vội. Có thể là một người hay hứa mà không làm, hoặc xu hướng của bạn khi bực.",
+        "en": "Reversed, fast turns impulsive: hot-tempered, reckless, or abandoning midway. Unlike upright, steering is missing. Example: someone promises enthusiastically then vanishes, or you get angry and send a hasty message. It can be a person who promises without doing, or your tendency when annoyed."
+      }
+    }
   },
   {
     "id": "w13",
@@ -1608,7 +1728,17 @@
       "vi": "Ngược: Biddy nghiêng về nội hướng/ tự tin lại; Labyrinthos về ích kỷ, ghen, bất an. Đã nêu phía bóng (ghen, bất an) vì Waite cũng ghi ghen tuông.",
       "en": "Reversed: Biddy leans introverted/ rebuilding confidence; Labyrinthos selfishness, jealousy, insecurity. Shadow side stated since Waite also names jealousy."
     },
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Hoàng hậu ngồi ngai khắc sư tử, tay cầm hoa hướng dương, dưới chân là mèo đen. Hoa là sự ấm áp hướng về ánh sáng, mèo đen là cái bóng, nỗi bất an kín đáo. Ví dụ: một trưởng nhóm cuốn hút, hay bạn trong vai người truyền cảm hứng. Có thể đọc như một người ấm áp, tự tin, hoặc một khía cạnh của bạn khi dám làm chủ mình.",
+        "en": "A queen on a lion-carved throne holds a sunflower, a black cat at her feet. The flower is warmth turned to light, the cat the shadow and quiet insecurity. Example: a charismatic team lead, or you in the role of inspiring others. It can be read as a warm, confident person, or as the side of you that dares to own yourself."
+      },
+      "rev": {
+        "vi": "Ngược là sức hút biến thành ghen tuông, bất an hoặc kiểm soát; cũng có nguồn đọc là thu mình, nội hướng. Khác lá xuôi ở chỗ ánh sáng giờ bị che bởi cái bóng. Ví dụ: một người ghen khi đồng nghiệp được khen, hoặc bạn tỏ ra tự tin trong khi bên trong lo. Hỏi điều gì thật sự khiến mình bất an trước khi phản ứng.",
+        "en": "Reversed, charm turns to jealousy, insecurity or control; some sources read withdrawal and introversion. Unlike upright, the light is dimmed by the shadow. Example: someone envious when a colleague is praised, or you act confident while anxious inside. Ask what truly unsettles you before reacting."
+      }
+    }
   },
   {
     "id": "w14",
@@ -1739,6 +1869,16 @@
       }
     },
     "notes": null,
-    "review": "ai-draft"
+    "review": "ai-draft",
+    "explain": {
+      "up": {
+        "vi": "Nhà vua ngồi ngai khắc sư tử và kỳ nhông, tay cầm gậy nảy lộc, áo choàng bay. Đây là người dẫn đầu có tầm nhìn: biến ý tưởng thành đội nhóm và hành động. Ví dụ: người sáng lập doanh nghiệp nhỏ, hoặc bạn khi đang dẫn một dự án. Có thể là một người có uy tín tự nhiên, hoặc cách bạn đang lãnh đạo; tầm nhìn lớn vẫn cần kiểm khả thi.",
+        "en": "A king sits on a throne carved with lions and salamanders, holding a leafing wand, cloak flowing. This is a visionary leader who turns ideas into a team and action. Example: the founder of a small business, or you leading a project. It can be a person with natural authority, or how you are leading; a big vision still needs a feasibility check."
+      },
+      "rev": {
+        "vi": "Ngược là quyền lực thành áp đặt: nóng nảy, kỳ vọng quá cao, ít nghe. Khác lá xuôi ở chỗ tầm nhìn không còn đi cùng sự lắng nghe. Ví dụ: một quản lý giao chỉ tiêu bất khả thi rồi trách đội. Có thể là một người như vậy quanh bạn, hoặc xu hướng của bạn khi áp lực.",
+        "en": "Reversed, authority becomes imposition: hot-tempered, unrealistic demands, little listening. Unlike upright, vision no longer comes with listening. Example: a manager sets impossible targets then blames the team. It can be such a person around you, or your tendency under pressure."
+      }
+    }
   }
 ]

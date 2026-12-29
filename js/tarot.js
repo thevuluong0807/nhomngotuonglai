@@ -5,7 +5,7 @@
   "use strict";
   var $ = nntl.$, $$ = nntl.$$, el = nntl.el, t = nntl.t, C = TarotCore, F = C.fill, D = document.documentElement;
   var still = matchMedia("(prefers-reduced-motion: reduce)"), slim = matchMedia("(max-width:760px)");
-  var TOPICS = ["general", "love", "career", "money", "self"], IMG = "/assets/tarot/rws/", ICON = { general: "cards", love: "cup", career: "wand", money: "coin", self: "lantern", major: "cards", wands: "wand", cups: "cup", swords: "sword", pentacles: "coin" }, RATIO = 824 / 480;
+  var TOPICS = ["general", "love", "career", "money", "self"], IMG = "/assets/tarot/rws/", ICON = { general: "cards", love: "cup", career: "wand", money: "coin", self: "lantern", major: "cards", wands: "wand", cups: "cup", swords: "sword", pentacles: "coin" }, RATIO = 830 / 480;
   var byId = {}, ids = [], spreads = {}, order = [], cur = null, step = "setup";
   var ss = { get: function (k) { try { return JSON.parse(sessionStorage.getItem(k)); } catch (e) { return null; } }, set: function (k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* hết chỗ / bị chặn: chỉ mất phần xem lại */ } } };
   var FIRST = { topic: "general", spread: "life", mode: "timeline", own: false, q: "", rev: false }, S = Object.assign({}, FIRST, ss.get("nntl_tarot_setup")), log = [];
@@ -182,7 +182,8 @@
     if (W.id !== run || step !== "deck") { W.on = false; return; }
     var dt = Math.min(.05, Math.max(0, (now - W.last) / 1000)), go = W.held || now < W.until; W.last = now; W.t += dt; W.a += ((go ? 1 : 0) - W.a) * (1 - Math.exp(-dt * (go ? 3.4 : 6)));
     if (Math.floor(W.t * 2) !== Math.floor((W.t - dt) * 2)) C.shuffle(deck);
-    var rx = Math.min(G.W / 2 - G.cw * .85, 340), ry = G.h * .2, from = slim.matches ? els.length - 34 : 0;
+    var rx = Math.min(G.W / 2 - G.cw * .85, 340), ry = G.h * .13, from = els.length - (slim.matches ? 34 : 48);
+    // Chỉ 48 lá trên cùng (34 trên điện thoại) bay, phần còn lại nằm yên giữa bàn: 60fps cả khi không có GPU. Số 48 khớp với will-change trong tarot.css
     for (var i = from; i < els.length; i++) { var s = W.seed[i], a = s.p + W.t * 2.3 * s.s; put(i, W.a * rx * s.r * Math.cos(a) - i * .1 * (1 - W.a), G.mid + W.a * ry * s.r * Math.sin(a) - i * .22 * (1 - W.a), W.a * s.tw * Math.sin(a * .5)); }
     if (go || W.a > .004) return requestAnimationFrame(mix);
     W.on = false; stage.classList.remove("mixing"); els.forEach(function (_, i) { stackAt(i); }); mode = "ready"; deckText();
@@ -295,7 +296,7 @@
     dn = i; var x = cur.cards[i], c = byId[x.id], l = lang(), o = x.rev ? "rev" : "up", b = $("#d-text"), p = posOf(i), im = $("#d-img");
     im.src = IMG + x.id + ".webp"; im.className = x.rev ? "rev" : ""; dlg.dataset.el = c.element || "major";
     b.replaceChildren(el("p", "meta", C.posLabel(p, cur.ts, l) + " · " + C.posPrompt(p, l, t))); var h = el("h3", "", nameOf(i)); h.id = "d-name";
-    var ks = el("ul", "kws"); c.keywords[o][l].forEach(function (k) { ks.append(el("li", "", k)); }); b.append(h, ks, el("p", "d-sum", c.summary[o][l]));
+    var ks = el("ul", "kws"); c.keywords[o][l].forEach(function (k) { ks.append(el("li", "", k)); }); b.append(h, ks, el("p", "d-sum", c.summary[o][l])); if (c.explain && c.explain[o]) para(b, t("tr.p.explain"), c.explain[o][l]);
     var k = c.topics[p.lens] ? p.lens : cur.topic; if (k !== "general") para(b, t("tr.t." + k), c.topics[k][o][l]);
     var two = el("div", "d-two"); para(two, t("tr.d.light"), c.light[l]); para(two, t("tr.d.shadow"), c.shadow[l]); b.append(two);
     para(b, t("tr.d.caution"), c.caution[l], "d-row care-row"); para(b, t("tr.d.advice"), c.advice[o][l]);
@@ -312,24 +313,26 @@
   dlg.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") turn(-1); if (e.key === "ArrowRight") turn(1); });
 
   // ===== 5. Luận giải =====
-  function thumb(x) { var b = el("button", "th"), im = el("img"); b.type = "button"; im.loading = "lazy"; im.alt = ""; im.width = 480; im.height = 824; im.src = IMG + x.card.id + ".webp"; if (x.rev) im.className = "rev"; b.append(im); b.setAttribute("aria-label", nameOf(x.i)); b.addEventListener("click", function () { detail(x.i); }); return b; }
-  function lines(arr) { var u = el("ul", "says"); arr.forEach(function (x) { var li = el("li"), d = el("div"); d.append(el("b", "", nameOf(x.item.i))); x.text.forEach(function (s) { d.append(el("p", "", s)); }); li.append(d); u.append(li); }); return u; }
+  function thumb(x) { var b = el("button", "th"), f = el("span", "cf"), im = el("img"); b.type = "button"; im.loading = "lazy"; im.alt = ""; im.width = 480; im.height = 830; im.src = IMG + x.card.id + ".webp"; if (x.rev) im.className = "rev"; f.append(im); b.append(f); b.setAttribute("aria-label", nameOf(x.i)); b.addEventListener("click", function () { detail(x.i); }); return b; }
+  function lines(arr, head) { var u = el("ul", "says"); arr.forEach(function (x) { var li = el("li"); li.append(el("b", "", head ? F(head, { c: nameOf(x.item.i), p: x.item.label }) : nameOf(x.item.i)), el("p", "", x.text)); u.append(li); }); return u; }
+  function part(cls, title, texts) { var s = el("section", cls); s.append(el("h3", "", title)); texts.forEach(function (x) { s.append(el("p", "", x)); }); return s; }
   function render() {
     var h = el("h2", "", t("tr.r.h")); h.id = "h-read"; h.tabIndex = -1; reading.replaceChildren(h);
     if (C.checkQuestion(cur.q).crisis) { var cr = el("div", "care"); cr.append(el("p", "", t("tr.crisis"))); reading.append(cr); }
-    var l = lang(), r = C.compose(cur, spreads[cur.spread], byId, l, t), list = el("ol", "items");
+    var l = lang(), r = C.compose(cur, spreads[cur.spread], byId, l, t), list = el("ol", "items"), cards = part("cards", t("tr.r.cards"), []);
     r.items.forEach(function (x) {
-      var li = el("li"), d = el("div"), h3 = el("h3"); h3.append(el("span", "", x.label), nameOf(x.i)); d.append(h3, el("p", "prompt", x.prompt), el("p", "lead", x.lead)); x.body.forEach(function (s) { d.append(el("p", "", s)); }); li.append(thumb(x), d); list.append(li);
-    });
-    var pat = el("section", "pat"), tl = el("dl", "tally"); pat.append(el("h3", "", t("tr.r.pat")));
-    if (r.items.length > 2) { ["major"].concat(C.SUITS).forEach(function (k) { var g = el("div"); if (!r.tally[k]) g.className = "nil"; g.append(svg("svg", { viewBox: "0 0 48 48", "aria-hidden": "true" }, [svg("use", { href: "/assets/tarot/icons.svg#" + ICON[k] })]), el("dt", "", t(k === "major" ? "tr.major" : "tr.suit." + k)), el("dd", "", String(r.tally[k]))); tl.append(g); }); pat.append(tl); }
-    r.patterns.forEach(function (s) { pat.append(el("p", "", s)); });
-    var two = el("div", "two"), care = el("section", "care-box"), act = el("section", "act-box"), N = 5; care.append(el("h3", "", t("tr.r.care")), lines(r.cautions.slice(0, N)));
+      var li = el("li"), d = el("div"), h4 = el("h4"); h4.append(el("span", "", x.label), nameOf(x.i)); d.append(h4, el("p", "prompt", x.prompt));
+      x.parts.forEach(function (p) { var q = el("p", "p-" + p[0]); q.append(el("b", "", F(t("tr.p." + p[0]), { t: p[2] && t("tr.in." + p[2]) })), " " + p[1]); d.append(q); }); li.append(thumb(x), d); list.append(li);
+    }); cards.append(list);
+    var pat = part("pat", t("tr.r.pat"), r.patterns), tl = el("dl", "tally");
+    if (r.items.length > 2) { ["major"].concat(C.SUITS).forEach(function (k) { var g = el("div"); if (!r.tally[k]) g.className = "nil"; g.append(svg("svg", { viewBox: "0 0 48 48", "aria-hidden": "true" }, [svg("use", { href: "/assets/tarot/icons.svg#" + ICON[k] })]), el("dt", "", t(k === "major" ? "tr.major" : "tr.suit." + k)), el("dd", "", String(r.tally[k]))); tl.append(g); }); $("h3", pat).after(tl); }
+    var gl = el("details", "gloss"), dl = el("dl"); t("tr.g").forEach(function (g) { var d = el("div"); d.append(el("dt", "", g[0]), el("dd", "", g[1])); dl.append(d); }); gl.append(el("summary", "", t("tr.g.h")), dl); pat.append(gl);
+    var two = el("div", "two"), care = part("care-box", t("tr.r.care"), [r.careLead]), act = part("act-box", t("tr.r.act"), [t("tr.act.p")]), N = 3; care.append(lines(r.cautions.slice(0, N)));
     if (r.cautions.length > N) { var de = el("details"); de.append(el("summary", "", F(t("tr.r.more"), { n: r.cautions.length - N })), lines(r.cautions.slice(N))); care.append(de); }
-    act.append(el("h3", "", t("tr.r.act")), lines(r.actions)); two.append(care, act);
+    act.append(lines(r.actions, t("tr.act.from"))); two.append(care, act);
     var row = el("div", "row"), again = el("button", "btn", t("tr.again")), ch = el("button", "btn ghost", t("tr.other")); again.type = ch.type = "button";
     again.addEventListener("click", function () { live = 0; S.q = ""; S.topic = cur.topic; S.own = true; S.spread = cur.spread; S.mode = cur.mode; setupUI(); go("ask"); }); ch.addEventListener("click", function () { live = 0; S.q = ""; keep(); setupUI(); go("setup"); }); row.append(ch, again);
-    reading.append(list, pat, two, el("p", "end", t("tr.r.end")), row); reading.hidden = false; logUI();
+    reading.append(part("opening", t("tr.r.open"), r.open), cards); if (r.links.length) reading.append(part("links", t("tr.r.link"), r.links)); reading.append(pat, two, el("p", "end", t("tr.r.end")), row); reading.hidden = false; logUI();
   }
 
   // ===== 6. Đã xem trong phiên =====
@@ -337,7 +340,7 @@
     var others = log.filter(function (x) { return !(step === "table" && cur && x.id === cur.id); }); $("#log").hidden = !(step === "setup" || step === "table" && cur && allOpen()) || !others.length;
     $("#log-list").replaceChildren.apply($("#log-list"), others.map(function (x) {
       var li = el("li"), b = el("button"), im = el("span", "mini"), tx = el("span"); b.type = "button";
-      x.cards.slice(0, 3).forEach(function (c, i) { var m = el("img"); m.alt = ""; m.loading = "lazy"; m.src = x.open.indexOf(i) >= 0 ? IMG + c.id + ".webp" : "/assets/" + D.dataset.theme + "/tarot-back.svg"; if (c.rev && x.open.indexOf(i) >= 0) m.className = "rev"; im.append(m); });
+      x.cards.slice(0, 3).forEach(function (c, i) { var m = el("img"); m.alt = ""; m.loading = "lazy"; m.src = x.open.indexOf(i) >= 0 ? IMG + c.id + ".webp" : "/assets/" + D.dataset.theme + "/tarot-back.webp"; if (c.rev && x.open.indexOf(i) >= 0) m.className = "rev"; im.append(m); });
       tx.append(el("b", "", x.q || t("tr.noq")), el("small", "", describe(x) + " · " + new Date(x.ts).toLocaleTimeString(lang(), { hour: "2-digit", minute: "2-digit" }))); b.append(im, tx);
       b.addEventListener("click", function () { live = 0; go("table", x.id); }); li.append(b); return li;
     }));
