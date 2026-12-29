@@ -57,7 +57,7 @@
     if (r.exact) radio("br", br);
     $("#zi").hidden = !(String(br) === "0" && !r.exact);
     if (br !== "") $("#compass").style.setProperty("--turn", 90 - 30 * br + "deg");
-    $("#mark").classList.toggle("on", br !== ""); $$("#mark path").forEach((q, i) => q.classList.toggle("on", i === +br));
+    $$("#compass path").forEach((q, i) => q.classList.toggle("on", br !== "" && i === +br));
     $("#hour-hint").textContent = near(r) ? F("tv.near", (([a, b]) => ({ a, b }))(nearPair(r))) : br === "" ? t("tv.hour.no") : t("tv.hour.p");
     if (!r.date) box.replaceChildren(el("p", "wait", t("tv.l.wait")));
     else {

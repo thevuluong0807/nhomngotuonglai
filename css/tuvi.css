@@ -13,12 +13,11 @@
 .tuvi{background:var(--v-bg);--panel:var(--pane2)}
 .tuvi [hidden]{display:none!important}
 .scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--v-ground) center/640px}
-.compass{position:absolute;width:min(980px,150vw);aspect-ratio:1;left:50%;top:50%;margin:calc(min(980px,150vw)/-2) 0 0 calc(min(980px,150vw)/-2);background:var(--v-compass) center/contain no-repeat;opacity:var(--compass-a);transform:translateX(var(--at,0)) rotate(var(--turn,0deg));transition:transform 1.4s var(--ease)}
+.compass{position:absolute;width:min(980px,150vw);aspect-ratio:1;left:50%;top:50%;margin:calc(min(980px,150vw)/-2) 0 0 calc(min(980px,150vw)/-2);transform:translateX(var(--at,0)) rotate(var(--turn,0deg));transition:transform 1.4s var(--ease)}
 [data-step=birth] .compass{--at:22vw}
-[data-step=birth] .mark{--at:22vw}
-.mark{position:absolute;width:min(980px,150vw);aspect-ratio:1;left:50%;top:50%;margin:calc(min(980px,150vw)/-2) 0 0 calc(min(980px,150vw)/-2);transform:translateX(var(--at,0));opacity:0;transition:opacity .9s,transform 1.4s var(--ease)}
-.mark path{display:none;fill:var(--mark-f);stroke:var(--mark);stroke-width:1.8;vector-effect:non-scaling-stroke;stroke-linejoin:round;paint-order:stroke}.mark path.on{display:block}
-.mark{filter:drop-shadow(0 0 3px var(--mark))}.mark.on{opacity:1}[data-step=chart] .mark{opacity:0}
+.compass::before{content:"";position:absolute;inset:0;background:var(--v-compass) center/contain no-repeat;opacity:var(--compass-a)}
+.compass svg{position:absolute;inset:0;width:100%;height:100%}
+.compass path{fill:none;stroke:var(--mark);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round;opacity:0;transition:opacity .25s}.compass path.on{fill:var(--mark-f);opacity:1;transition:opacity .7s 1.15s}
 .waves{position:absolute;inset:auto 0 -20px;height:94px;background:var(--v-wave) center bottom/240px 94px repeat-x;opacity:var(--wave-a);-webkit-mask:linear-gradient(transparent,#000);mask:linear-gradient(transparent,#000)}
 #main{padding:71px clamp(12px,2.4vw,36px) 60px;max-width:1460px;margin:0 auto;min-height:100vh;min-height:100svh;outline:none;overflow-x:clip}
 .tuvi .foot{background:none}
@@ -184,7 +183,7 @@
 }
 @media(max-width:900px){
   #form{grid-template-columns:minmax(0,1fr);grid-template-areas:none;grid-template-rows:none;max-width:560px}#form>*{grid-area:auto}
-  [data-step=birth] .compass{--at:0}.mark{display:none}
+  [data-step=birth] .compass{--at:0}
 }
 @media(max-width:760px){
   .v-hero p{font-size:min(1.2rem,4.7vw);white-space:nowrap}      /* một dòng cả khi chữ dự phòng rộng hơn: không đẩy ô nhập lúc phông về */
@@ -203,4 +202,4 @@
   .w-box{grid-template-columns:minmax(0,1fr);padding:16px;min-height:720px;align-content:start}
   .panel{position:static;max-height:none}.p-g .st{min-height:36px}
 }
-@media(prefers-reduced-motion:reduce){.compass,.mark{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.compass,.compass path{transition:none!important}}
