@@ -1,6 +1,6 @@
 window.I18N = {
  vi: {
-  skip:"Bỏ qua tới nội dung", login:"Đăng nhập", "login.soon":"Sắp có",
+  brand:"Nhòm Ngó Tương Lai", skip:"Bỏ qua tới nội dung", login:"Đăng nhập", "login.soon":"Sắp có",
   "guest.chip":"Khách", "guest.tip":"Bạn đang là khách: dữ liệu chỉ lưu trong phiên này và sẽ mất khi đóng tab.",
   "lang.label":"Ngôn ngữ", "theme.label":"Giao diện", "theme.auto":"Tự động theo thiết bị", "theme.light":"Sáng", "theme.dark":"Tối",
   "hero.title":"Mở cổng, hỏi điều lòng bạn muốn biết", "hero.scroll":"Cuộn xuống",
@@ -25,7 +25,7 @@ window.I18N = {
   "foot.disc":"Nội dung mang tính giải trí và tham khảo, không thay thế tư vấn y tế, pháp lý hay tài chính."
  },
  en: {
-  skip:"Skip to content", login:"Sign in", "login.soon":"Coming soon",
+  brand:"Peek Into the Future", skip:"Skip to content", login:"Sign in", "login.soon":"Coming soon",
   "guest.chip":"Guest", "guest.tip":"You are a guest: data stays in this session only and is lost when you close the tab.",
   "lang.label":"Language", "theme.label":"Appearance", "theme.auto":"Match device", "theme.light":"Light", "theme.dark":"Dark",
   "hero.title":"Open a gate. Ask what your heart wants to know.", "hero.scroll":"Scroll",

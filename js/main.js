@@ -34,7 +34,7 @@
       n.dataset.i18nAttr.split(";").forEach(function (pair) { var kv = pair.split(":"); n.setAttribute(kv[0], t(kv[1])); });
     });
     $$("#seg-lang button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === D.lang); });
-    document.title = "Nhòm Ngó Tương Lai — " + t("east.eyebrow") + " · " + t("west.eyebrow");
+    document.title = t("brand") + " — " + t("east.eyebrow") + " · " + t("west.eyebrow");
   }
   function setLang(l) { D.lang = l; ss.setItem("nntl_lang", l); applyLang(); }
 
