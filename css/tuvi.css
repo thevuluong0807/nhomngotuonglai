@@ -38,7 +38,7 @@
 .phases{grid-column:2;list-style:none;display:flex;gap:clamp(4px,1.6vw,20px);margin:0;padding:0}
 .phases button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 8px;border:0;border-radius:7px;background:none;color:var(--mut);font:400 .86rem var(--f-ui)}
 .phases button:enabled{color:var(--fg);cursor:pointer}.phases button:enabled:hover span{text-decoration:underline;text-underline-offset:4px}
-.phases i{font-family:"HanSerif",var(--f-disp);display:grid;place-items:center;width:24px;height:24px;border:1px solid var(--line);border-radius:4px;font-weight:600;font-size:1rem;line-height:1}
+.phases i{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;transition:background .4s,border-color .4s}.phases .mo{width:18px;height:18px;fill:currentColor}.phases .done i{border-color:var(--gt);color:var(--gt);background:color-mix(in srgb,var(--gt) 18%,transparent)}
 .phases [aria-current] i{background:var(--seal);border-color:var(--seal);color:#fff3e2}.phases [aria-current] button{color:var(--fg);font-weight:500}
 
 /* ===== 1. Nhập ===== */

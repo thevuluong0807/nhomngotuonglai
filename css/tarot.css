@@ -50,7 +50,7 @@
 .phases{grid-column:2;list-style:none;display:flex;gap:clamp(4px,1.6vw,20px);margin:0;padding:0}
 .phases button{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 8px;border:0;border-radius:10px;background:none;color:var(--mut);font:400 .82rem var(--f-ui);cursor:default}
 .phases .done button:enabled{color:var(--fg);cursor:pointer}.phases .done button:enabled:hover span{text-decoration:underline;text-underline-offset:4px}
-.phases i{display:grid;place-items:center;width:21px;height:32px;border:1px solid var(--line);border-radius:3.5px;font:600 .8rem/1 var(--f-disp);transition:background .4s,border-color .4s}
+.phases i{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;font:600 .8rem/1 var(--f-disp);transition:background .4s,border-color .4s}
 .phases .done i{border-color:var(--gold);color:var(--gt);background:color-mix(in srgb,var(--gold) 18%,transparent)}
 .phases [aria-current] i{background:var(--gold);border-color:var(--gold);color:#1d0d06}
 .phases [aria-current] button{color:var(--gt);font-weight:500}
@@ -261,7 +261,7 @@ img.rev{transform:rotate(180deg)}
 
 @media(max-width:760px){
   #main{padding-top:69px}
-  .nav{top:63px;gap:2px;margin-bottom:12px}.nr .nb{padding:0;justify-content:center}.nr .nb span,.phases li:not([aria-current]) span{display:none}.nb{padding:0 8px 0 4px;gap:3px;font-size:.82rem}.phases{gap:0}.phases button{padding:0 4px;gap:6px}.phases i{width:18px;height:27px}
+  .nav{top:63px;gap:2px;margin-bottom:12px}.nr .nb{padding:0;justify-content:center}.nr .nb span,.phases li:not([aria-current]) span{display:none}.nb{padding:0 8px 0 4px;gap:3px;font-size:.82rem}.phases{gap:0}.phases button{padding:0 4px;gap:6px}.phases i{width:24px;height:24px}
   .velvet::after{inset:4px;border:1px solid var(--gold);border-image:none;opacity:.45}.candle{width:92px;right:-46px}.candle+.candle{left:-46px}
   .t-hero{grid-template-columns:1fr;min-height:0;margin-bottom:26px}
   .t-copy{text-align:center;order:2;padding:0}.t-copy .t-back{margin-top:10px}.t-copy h1{font-size:5rem;margin:10px 0 6px}.t-copy p{margin:0 auto}
@@ -301,3 +301,5 @@ img.rev{transform:rotate(180deg)}
 .d-two .d-row p,.gloss dd{text-align:left}                                      /* cột hẹp: canh đều sẽ hở chữ, giữ trái */
 .items .p-advice{margin-left:-16px}                                             /* vạch vàng nằm ngoài lề, chữ thẳng hàng với các khối khác */
 @media (max-width:560px){.items p,.opening p,.links p,.pat>p,.says p,.d-row p,.d-sum,.d-text>p{text-align:left;hyphens:manual}}   /* cột quá hẹp: canh đều gây hở chữ */
+
+.phases .mo{width:18px;height:18px;fill:currentColor}
