@@ -65,6 +65,11 @@ Object.assign(I18N.vi, {
   "tv.f.nd": "Nguyệt Đức: các nguồn hiện đại đếm từ Tỵ, bản Toàn Thư đã đọc ghi đếm từ Tý.",
   "tv.f.modern": "{n} sao chỉ thấy ở nguồn hiện đại, chưa thấy trong sách cổ đã đọc: {l}.", "tv.f.single": "{n} sao mới có một nguồn: {l}.",
   "tv.sf.modern": "Chỉ thấy ở nguồn hiện đại, chưa thấy trong sách cổ đã đọc.", "tv.sf.single": "Mới có một nguồn.",
+  "tv.w.h": "Cân lượng", "tv.w.p": "Phép cân xương dân gian: năm, tháng, ngày, giờ sinh âm lịch mỗi phần có một trọng lượng, cộng lại ra một con số.",
+  "tv.w.v": "{a} lượng {b} chỉ", "tv.w.q": "{b} chỉ", "tv.w.year": "Năm {x}", "tv.w.month": "Tháng {x}", "tv.w.day": "Ngày {x}", "tv.w.hour": "Giờ {x}",
+  "tv.w.tag": "Truyền thống dân gian, nguồn khác nhau ở vài ô", "tv.w.wait": "Đang cân...", "tv.w.err": "Chưa tải được bảng cân lượng. Mở lại lá số để thử lần nữa.",
+  "tv.w.alt": "{k}: có bảng ghi {v}. Nếu theo bảng đó, tổng là {t}.", "tv.w.tet": "Bạn sinh trước Tết nên năm được cân là {y}, theo âm lịch.", "tv.w.leap": "Bạn sinh tháng nhuận, đang cân theo tháng {m}.",
+  "tv.w.src": "Lời trên diễn lại ý bài thơ cổ bằng tiếng ngày nay, để đọc cho vui và suy ngẫm. 1 lượng bằng 10 chỉ. Tục truyền phép này của Viên Thiên Cang đời Đường, nhưng chưa thấy tài liệu cổ nào xác nhận. Có bản thơ riêng cho nữ, mang quan niệm phân biệt nam nữ, nên ở đây không dùng.",
   "tv.truth": "Lá số là một mô hình tính từ giờ sinh theo quy ước của người xưa, không phải lời đoán chắc điều sẽ xảy ra. Sai giờ, hoặc theo phái khác, lá số có thể khác."
 });
 Object.assign(I18N.en, {
@@ -133,5 +138,10 @@ Object.assign(I18N.en, {
   "tv.f.nd": "Monthly Virtue: modern sources count from the Snake; the Quan Shu text consulted counts from the Rat.",
   "tv.f.modern": "{n} stars appear only in modern sources, not in the classic consulted: {l}.", "tv.f.single": "{n} stars have a single source so far: {l}.",
   "tv.sf.modern": "Found only in modern sources, not in the classic consulted.", "tv.sf.single": "Only one source so far.",
+  "tv.w.h": "Bone weight", "tv.w.p": "A folk method: the year, month, day and hour of birth in the lunar calendar each carry a weight, and the four add up to one number.",
+  "tv.w.v": "{a} liang {b} qian", "tv.w.q": "{b} qian", "tv.w.year": "{x} year", "tv.w.month": "Month {x}", "tv.w.day": "Day {x}", "tv.w.hour": "{x} hour",
+  "tv.w.tag": "Folk tradition; sources differ on a few values", "tv.w.wait": "Weighing...", "tv.w.err": "The weight tables did not load. Open the chart again to retry.",
+  "tv.w.alt": "{k}: some tables give {v}. By those, the total is {t}.", "tv.w.tet": "You were born before Lunar New Year, so the year weighed is {y}.", "tv.w.leap": "You were born in a leap month, weighed here as month {m}.",
+  "tv.w.src": "The text retells the old verse in present-day words, for enjoyment and reflection. One liang is ten qian (lượng and chỉ in Vietnamese). Tradition credits the method to Yuan Tiangang of the Tang dynasty, but no early document we know of confirms it. Some versions have a separate verse for women that treats the sexes unequally; it is not used here.",
   "tv.truth": "A chart is a model worked out from the hour of birth by old conventions, not a certain account of what will happen. With a wrong hour, or another school's rules, it can look different."
 });

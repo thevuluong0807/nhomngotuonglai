@@ -57,7 +57,7 @@
     if (r.exact) radio("br", br);
     $("#zi").hidden = !(String(br) === "0" && !r.exact);
     if (br !== "") $("#compass").style.setProperty("--turn", 90 - 30 * br + "deg");
-    $("#mark").classList.toggle("on", br !== "");
+    $("#mark").classList.toggle("on", br !== ""); $$("#mark path").forEach((q, i) => q.classList.toggle("on", i === +br));
     $("#hour-hint").textContent = near(r) ? F("tv.near", (([a, b]) => ({ a, b }))(nearPair(r))) : br === "" ? t("tv.hour.no") : t("tv.hour.p");
     if (!r.date) box.replaceChildren(el("p", "wait", t("tv.l.wait")));
     else {
@@ -139,7 +139,7 @@
     if (inp("year").value === "" || year === null) inp("year").value = draw.now;
     const sel = $("#dv"), rows = chart.palaces.slice().sort((a, b) => a.daiVan.from - b.daiVan.from);
     sel.replaceChildren(new Option(t("tv.dv.none"), ""), ...rows.map(p => new Option(F("tv.dv.opt", { a: p.daiVan.from, b: p.daiVan.to, p: nm(p) }), p.index)));
-    board(); mark(); panel(); flags();
+    board(); mark(); panel(); flags(); weight();
     const m = $("#info-m"), open = m.firstChild && m.firstChild.open, d = h("details", "opts", el("summary", "", t("tv.i.more")), facts()); d.open = !!open; m.replaceChildren(d);
   }
   function board() {
@@ -284,6 +284,23 @@
     const mine = rows.filter(r => r.mine), d = $("#flags details"), all = h("details", "", el("summary", "", t("tv.f.all")), h("ul", "", ...rows.filter(r => !r.mine).map(li))); all.open = !!(d && d.open);
     const head = el("h2", "", t("tv.f.h")); head.id = "h-flags";
     $("#flags").replaceChildren(head, el("h3", "", t("tv.f.mine")), mine.length ? h("ul", "", ...mine.map(li)) : el("p", "hint", t("tv.f.none")), all);
+  }
+
+  // ===== Cân lượng: bảng và lời đoán chỉ tải khi đã có lá số =====
+  let wData = null, wLoad = null;
+  function weight() {
+    if (!wData) {
+      $("#w-box").replaceChildren(el("p", "hint", t("tv.w.wait")));
+      wLoad = wLoad || fetch("/data/tuvi/weight.json").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => { wData = d; if (chart) weight(); }).catch(() => { wLoad = null; $("#w-box").replaceChildren(el("p", "hint", t("tv.w.err"))); });
+      return;
+    }
+    const r = TUVI_WEIGHT.weigh(chart, wData), L = chart.lunar, q = n => { const s = TUVI_WEIGHT.split(n); return s.luong ? F("tv.w.v", { a: s.luong, b: s.chi }) : F("tv.w.q", { b: s.chi }); };
+    const name = { year: F("tv.w.year", { x: nm(chart.pillars.year) }), month: F("tv.w.month", { x: L.monthUsed }), day: F("tv.w.day", { x: L.day }), hour: F("tv.w.hour", { x: nm(T.BRANCHES[chart.hourBranch]) }) };
+    const notes = r.variants.map(v => F("tv.w.alt", { k: name[v.key], v: q(v.value), t: q(v.total) }));
+    if (r.flags.includes("lunar-year-differs")) notes.push(F("tv.w.tet", { y: nm(chart.pillars.year) })); if (r.flags.includes("leap-month")) notes.push(F("tv.w.leap", { m: L.monthUsed }));
+    $("#w-box").replaceChildren(
+      h("div", "w-sum", el("p", "w-num", q(r.total)), h("dl", "p-dl", ...r.parts.map(p => h("div", "", el("dt", "", name[p.key]), el("dd", "", q(p.value)))))),
+      h("div", "w-read", el("p", "w-tag", t("tv.w.tag")), el("p", "w-txt", wData.readings[r.total][lang()]), ...notes.map(n => el("p", "note", n)), el("p", "hint", t("tv.w.src"))));
   }
 
   // ===== Khởi động =====
