@@ -1,0 +1,125 @@
+/* HERO hai cổng. Asset + các polygon chữ S sinh bởi dev/team/artifacts/hero-fx/gen_hero_assets.py.
+   Hình học: cảnh mỗi bên rộng cố định (--stage) và neo vào mép màn hình; khi hover chỉ có đường ranh
+   (--lean: -1 Tây rộng … +1 Đông rộng) trượt qua, nên canvas không phải đổi cỡ mỗi khung hình. */
+@property --lean{syntax:"<number>";inherits:true;initial-value:0}
+:root[data-theme=dark]{
+  --sky-e:url(../assets/dark/hero-sky-east.webp);--sky-w:url(../assets/dark/hero-sky-west.webp);
+  --rg-far:url(../assets/dark/hero-ridge-far.webp);--rg-mid:url(../assets/dark/hero-ridge-mid.webp);--rg-near:url(../assets/dark/hero-ridge-near.webp);
+  --luopan:url(../assets/dark/hero-luopan.svg);--zodiac:url(../assets/dark/hero-zodiac.svg);--moons:url(../assets/dark/hero-moons.svg);
+  --seam:url(../assets/dark/hero-seam.svg);--seam-h:url(../assets/dark/hero-seam-h.svg);
+  --disc-e:radial-gradient(circle at 42% 38%,#fbf0d2 0,#ecd9a8 38%,#c9ab6c 72%,#8f7443 100%);--halo-e:0 0 60px 12px rgba(236,205,140,.28),0 0 190px 70px rgba(217,184,101,.13);
+  --veil-e:12,11,18;--veil-w:7,7,26;--veil-c:7,7,13;--veil-a:.62;--dim:.42;
+  --fx-mist:#6f6d92;--fx-ink:#d9b865;--fx-glyph:#e2c47a;--fx-glyph-hi:#fff0c4;--fx-star:#e6e8ff;--fx-link:#f2dc9a;
+}
+:root[data-theme=light]{
+  --sky-e:url(../assets/light/hero-sky-east.webp);--sky-w:url(../assets/light/hero-sky-west.webp);
+  --rg-far:url(../assets/light/hero-ridge-far.webp);--rg-mid:url(../assets/light/hero-ridge-mid.webp);--rg-near:url(../assets/light/hero-ridge-near.webp);
+  --luopan:url(../assets/light/hero-luopan.svg);--zodiac:url(../assets/light/hero-zodiac.svg);--moons:url(../assets/light/hero-moons.svg);
+  --seam:url(../assets/light/hero-seam.svg);--seam-h:url(../assets/light/hero-seam-h.svg);
+  --disc-e:radial-gradient(circle at 40% 36%,#cf5344 0,#bb3a31 55%,#a92c2a 100%);--halo-e:0 0 70px 14px rgba(190,60,48,.16);
+  --veil-e:245,238,221;--veil-w:232,232,236;--veil-c:246,241,228;--veil-a:.78;--dim:.45;
+  --fx-mist:#f3ebd9;--fx-ink:#1f1c18;--fx-glyph:#2b251c;--fx-glyph-hi:#a3231f;--fx-star:#26347c;--fx-link:#8f6c20;
+}
+
+#hero{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;isolation:auto;
+  --lap:7vw;--shift:8vw;--stage:62vw;--disc:min(84vh,43vw);--ease-gate:cubic-bezier(.45,.05,.15,1);transition:--lean 1.1s var(--ease-gate)}
+.halves{position:absolute;inset:0;display:flex;background:var(--bg)}
+.half{position:relative;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.east{flex:0 0 calc(50% + var(--lap)/2 + var(--lean)*var(--shift));color:var(--e-fg)}
+.west{flex:0 0 calc(50% + var(--lap)/2 - var(--lean)*var(--shift));margin-left:calc(var(--lap)*-1);color:var(--w-fg);
+  clip-path:polygon(0.02vw 0%,0.02vw 2.5%,0.15vw 5%,0.42vw 7.5%,0.81vw 10%,1.31vw 12.5%,1.89vw 15%,2.54vw 17.5%,3.22vw 20%,3.92vw 22.5%,4.59vw 25%,5.23vw 27.5%,5.80vw 30%,6.27vw 32.5%,6.64vw 35%,6.88vw 37.5%,6.99vw 40%,6.97vw 42.5%,6.80vw 45%,6.51vw 47.5%,6.09vw 50%,5.58vw 52.5%,4.98vw 55%,4.33vw 57.5%,3.64vw 60%,2.95vw 62.5%,2.27vw 65%,1.65vw 67.5%,1.10vw 70%,0.64vw 72.5%,0.30vw 75%,0.08vw 77.5%,0.00vw 80%,0.06vw 82.5%,0.25vw 85%,0.57vw 87.5%,1.00vw 90%,1.53vw 92.5%,2.14vw 95%,2.81vw 97.5%,3.50vw 100%,100% 100%,100% 0)}
+@media(hover:hover) and (min-width:761px){
+  #hero:has(.east :focus-visible){--lean:1}
+  #hero:has(.west :focus-visible){--lean:-1}
+  #hero:has(.east:hover){--lean:1}
+  #hero:has(.west:hover){--lean:-1}
+}
+
+/* ---- Cảnh Đông: trời, trăng/nhật, la kinh 64 quẻ, ba lớp núi ---- */
+.east{background:var(--sky-e) left top/70vw 100% no-repeat}
+.east::before,.east::after,.wheel{position:absolute;top:47%;width:var(--disc);aspect-ratio:1}
+.east::before,.east::after{content:"";left:19vw;border-radius:50%;z-index:0}
+.east::before{scale:.4;translate:-50% -50%;background:var(--disc-e);box-shadow:var(--halo-e)}
+.east::after{translate:-50% -50%;background:var(--luopan) center/contain no-repeat;opacity:.4;animation:turn 260s linear infinite reverse}
+@keyframes turn{to{rotate:360deg}}
+.layer{position:absolute;z-index:1;left:-4vw;bottom:-14px;width:74vw;height:calc(100% + 14px);background:center bottom/cover no-repeat;will-change:transform}
+.layer.far{background-image:var(--rg-far)}.layer.mid{background-image:var(--rg-mid)}.layer.near{background-image:var(--rg-near)}
+.fx{position:absolute;top:0;z-index:2;width:var(--stage);height:100%;pointer-events:none}
+.east .fx{left:0}.west .fx{right:0}
+
+/* ---- Cảnh Tây: Ngân Hà, bánh xe hoàng đạo hai vành ở hai độ sâu ---- */
+.west{background:var(--sky-w) right top/70vw 100% no-repeat}
+.wheel{right:22.5vw;translate:50% -50%;transform-style:preserve-3d;will-change:transform}
+.wheel::before,.wheel::after{content:"";position:absolute;inset:0;background:center/contain no-repeat}
+.wheel::before{background-image:var(--zodiac);opacity:.72;transform:translateZ(34px) rotate(var(--rot,0deg));transition:transform 2.6s cubic-bezier(.6,0,.15,1)}
+.wheel::after{background-image:var(--moons);opacity:.6;animation:turn 200s linear infinite}
+
+/* ---- Chữ hai bên: ::before = nền giữ độ đọc, ::after = màn tối khi bên kia được chọn ---- */
+.half-copy{position:relative;z-index:4;width:min(800px,45vw);padding:0 0 clamp(64px,11vh,116px) clamp(18px,4.6vw,64px);display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.west .half-copy{margin-left:var(--lap);padding-left:clamp(12px,2vw,30px)}
+.half-copy::before,.half-copy::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.half-copy::before{inset:-90px -110px -40px -160px;background:radial-gradient(closest-side,rgba(var(--veil),var(--veil-a)) 35%,rgba(var(--veil),calc(var(--veil-a)*.55)) 65%,rgba(var(--veil),0))}
+.east .half-copy{--veil:var(--veil-e)}.west .half-copy{--veil:var(--veil-w)}
+.half-copy::after{left:-20vw;bottom:0;width:90vw;height:110vh;background:rgb(var(--veil))}
+.east .half-copy::after{opacity:calc(max(0,var(--lean)*-1)*var(--dim))}.west .half-copy::after{opacity:calc(max(0,var(--lean))*var(--dim))}
+.half-copy h2{font-size:clamp(2rem,3.3vw,3.5rem)}
+.half-copy .lede{margin:0;opacity:.88;font-size:.98rem}
+.east .eyebrow{color:var(--e-ac)}.west .eyebrow{color:var(--w-ac)}
+:root[data-theme=light] .east .eyebrow{color:#775812}
+.btn.gate{margin-top:8px;background:rgba(var(--veil),.5);color:inherit;border-color:currentColor;transition:transform .3s var(--ease),box-shadow .4s,background .4s,color .4s,border-color .4s}
+.btn.gate:hover,.btn.gate:focus-visible{background:var(--gold);border-color:var(--gold);color:#17120a}
+:root[data-theme=light] .btn.gate:is(:hover,:focus-visible){background:var(--fg);border-color:var(--fg);color:var(--bg)}
+
+/* ---- Con dấu chu sa: ký tên lên tranh ---- */
+.seal{position:absolute;z-index:5;left:39vw;top:46%;width:52px;height:52px;display:grid;place-items:center;color:#f8ead0;font:500 1.85rem/1 "HanSerif",serif;rotate:-4deg;border-radius:5px 7px 4px 8px;
+  background:var(--red);box-shadow:inset 0 0 0 3px var(--red),inset 0 0 0 4.5px rgba(248,234,208,.75)}
+
+/* ---- Đường ranh vàng + luồng sáng chạy dọc ---- */
+.halves::before,.halves::after{content:"";position:absolute;z-index:3;top:0;left:calc(50% - var(--lap));width:calc(var(--lap)*2);height:100%;background:var(--seam) center/100% 100% no-repeat;transform:translateX(calc(var(--lean)*var(--shift)));pointer-events:none}
+.halves::before{filter:brightness(1.7);-webkit-mask:linear-gradient(transparent,#000 45%,#000 55%,transparent) 0 -40%/100% 26% no-repeat;mask:linear-gradient(transparent,#000 45%,#000 55%,transparent) 0 -40%/100% 26% no-repeat;z-index:4;animation:pulse 7s 3s cubic-bezier(.5,0,.4,1) infinite}
+@keyframes pulse{0%{-webkit-mask-position:0 -40%;mask-position:0 -40%}55%,100%{-webkit-mask-position:0 140%;mask-position:0 140%}}
+
+/* ---- Trung tâm: biểu tượng nằm đúng trên đường ranh và lăn theo nó ---- */
+.hero-center{position:absolute;left:0;right:0;top:calc(21% - 48px);z-index:5;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
+.hero-center .emblem{transform:translateX(calc(var(--lean)*var(--shift))) rotate(calc(var(--lean)*180deg));border-radius:50%;box-shadow:0 0 0 7px rgba(var(--veil-c),.55),0 0 46px 8px rgba(217,184,101,.32)}
+.hero-center h1{position:relative;width:min(720px,90vw);font-size:clamp(1.7rem,3.6vw,3rem);text-wrap:balance;text-shadow:0 0 18px rgba(var(--veil-c),.9),0 0 4px rgba(var(--veil-c),.6)}
+.hero-center h1::before{content:"";position:absolute;z-index:-1;inset:-34px -70px;background:radial-gradient(closest-side,rgba(var(--veil-c),.72) 30%,rgba(var(--veil-c),0))}
+.scroll-hint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:5;padding:8px 14px 8px 17px;border-radius:99px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--fg);background:rgba(var(--veil-c),.55);text-decoration:none}
+
+/* ---- Màn mở cổng (hero.js bật bằng class .intro) ---- */
+.curtain{display:none}
+:root[data-intro] .curtain,.intro .curtain{display:block;position:fixed;inset:0;z-index:60;overflow:hidden;cursor:pointer}
+:root[data-intro] .curtain{animation:bail 0s 5s forwards}      /* hero.js không tải được: tự mở */
+@keyframes bail{to{visibility:hidden}}
+.cl,.cr{position:absolute;top:0;bottom:0;width:calc(50% + 7vw);will-change:transform;--med:min(74vh,86vw)}
+.cl{left:0;background:var(--sky-e) center/cover;clip-path:polygon(calc(100% - 7.00vw) 0%,calc(100% - 8.10vw) 2.5%,calc(100% - 9.16vw) 5%,calc(100% - 10.18vw) 7.5%,calc(100% - 11.11vw) 10%,calc(100% - 11.95vw) 12.5%,calc(100% - 12.66vw) 15%,calc(100% - 13.24vw) 17.5%,calc(100% - 13.66vw) 20%,calc(100% - 13.91vw) 22.5%,calc(100% - 14.00vw) 25%,calc(100% - 13.91vw) 27.5%,calc(100% - 13.66vw) 30%,calc(100% - 13.24vw) 32.5%,calc(100% - 12.66vw) 35%,calc(100% - 11.95vw) 37.5%,calc(100% - 11.11vw) 40%,calc(100% - 10.18vw) 42.5%,calc(100% - 9.16vw) 45%,calc(100% - 8.10vw) 47.5%,calc(100% - 7.00vw) 50%,calc(100% - 5.90vw) 52.5%,calc(100% - 4.84vw) 55%,calc(100% - 3.82vw) 57.5%,calc(100% - 2.89vw) 60%,calc(100% - 2.05vw) 62.5%,calc(100% - 1.34vw) 65%,calc(100% - 0.76vw) 67.5%,calc(100% - 0.34vw) 70%,calc(100% - 0.09vw) 72.5%,calc(100% - 0.00vw) 75%,calc(100% - 0.09vw) 77.5%,calc(100% - 0.34vw) 80%,calc(100% - 0.76vw) 82.5%,calc(100% - 1.34vw) 85%,calc(100% - 2.05vw) 87.5%,calc(100% - 2.89vw) 90%,calc(100% - 3.82vw) 92.5%,calc(100% - 4.84vw) 95%,calc(100% - 5.90vw) 97.5%,calc(100% - 7.00vw) 100%,0 100%,0 0)}
+.cr{right:0;background:var(--sky-w) center/cover;clip-path:polygon(7.00vw 0%,5.90vw 2.5%,4.84vw 5%,3.82vw 7.5%,2.89vw 10%,2.05vw 12.5%,1.34vw 15%,0.76vw 17.5%,0.34vw 20%,0.09vw 22.5%,0.00vw 25%,0.09vw 27.5%,0.34vw 30%,0.76vw 32.5%,1.34vw 35%,2.05vw 37.5%,2.89vw 40%,3.82vw 42.5%,4.84vw 45%,5.90vw 47.5%,7.00vw 50%,8.10vw 52.5%,9.16vw 55%,10.18vw 57.5%,11.11vw 60%,11.95vw 62.5%,12.66vw 65%,13.24vw 67.5%,13.66vw 70%,13.91vw 72.5%,14.00vw 75%,13.91vw 77.5%,13.66vw 80%,13.24vw 82.5%,12.66vw 85%,11.95vw 87.5%,11.11vw 90%,10.18vw 92.5%,9.16vw 95%,8.10vw 97.5%,7.00vw 100%,100% 100%,100% 0)}
+.cl::before,.cr::before{content:"";position:absolute;top:50%;width:var(--med);height:var(--med);margin:calc(var(--med)/-2);background:center/contain no-repeat;animation:medal 1.5s var(--ease) both}
+.cl::before{left:calc(100% - 7vw);background-image:var(--luopan);--from:-50deg}
+.cr::before{left:7vw;background-image:var(--zodiac);--from:50deg}
+@keyframes medal{from{opacity:0;rotate:var(--from);scale:.86}to{opacity:.85;rotate:0deg;scale:1}}
+.curtain .emblem{position:absolute;left:50%;top:50%;margin:-48px;border-radius:50%;opacity:0;box-shadow:0 0 70px 16px rgba(217,184,101,.42)}
+
+/* ---- Di động: hai cổng xếp dọc, đường ranh nằm ngang ---- */
+@media(max-width:760px){
+  #hero{--lap:12vw;--shift:0vw;--stage:100vw;--disc:min(78vw,37vh);height:max(100svh,800px);min-height:0}
+  .halves{flex-direction:column}
+  .east{flex:0 0 calc(50% + 6vw);background-size:cover}
+  .west{flex:0 0 calc(50% + 6vw);margin:-12vw 0 0;background-size:cover;clip-path:polygon(0.0% 6.00vw,4.2% 7.55vw,8.3% 9.00vw,12.5% 10.24vw,16.7% 11.20vw,20.8% 11.80vw,25.0% 12.00vw,29.2% 11.80vw,33.3% 11.20vw,37.5% 10.24vw,41.7% 9.00vw,45.8% 7.55vw,50.0% 6.00vw,54.2% 4.45vw,58.3% 3.00vw,62.5% 1.76vw,66.7% 0.80vw,70.8% 0.20vw,75.0% 0.00vw,79.2% 0.20vw,83.3% 0.80vw,87.5% 1.76vw,91.7% 3.00vw,95.8% 4.45vw,100.0% 6.00vw,100% 100%,0 100%)}
+  .east::before,.east::after{left:50%;top:50%}
+  .wheel{right:50%;top:40%}
+  .layer{left:-6vw;width:112vw}
+  .half-copy{width:auto;padding:0 22px 20px;gap:7px}
+  .east .half-copy{padding-bottom:calc(6vw + 44px)}
+  .west .half-copy{margin:0;padding:0 22px 58px}
+  .half-copy::before{inset:-40px -60px -20px}
+  .half-copy h2{font-size:clamp(1.65rem,7.4vw,2.2rem)}
+  .half-copy .lede{font-size:.92rem}
+  .seal{left:auto;right:22px;top:auto;bottom:calc(6vw + 60px);width:42px;height:42px;font-size:1.45rem}
+  .halves::before,.halves::after{left:0;width:100%;top:calc(50% - 12vw);height:24vw;background-image:var(--seam-h)}
+  .halves::before{display:none}
+  .hero-center{top:72px;bottom:0;gap:0}
+  .hero-center .emblem{position:absolute;top:calc(50% - 72px/2 - 32px);width:64px;height:64px}
+  .cl,.cr{width:calc(50% + 7vw)}
+}
+@media(prefers-reduced-motion:reduce){.halves::before{display:none}}
