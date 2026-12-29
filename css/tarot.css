@@ -293,3 +293,11 @@ img.rev{transform:rotate(180deg)}
 #spreads:empty{min-height:449px}
 @media (max-width:760px){#topics:empty{min-height:78px}#spreads:empty{min-height:620px}}
 @media (prefers-reduced-motion:no-preference){#topics:not(:empty),#spreads:not(:empty){animation:tfade .35s ease both}@keyframes tfade{from{opacity:0}}}
+
+/* ---- Canh đều hai bên cho văn xuôi: một lề trái, một lề phải, mọi khối cùng bề rộng ---- */
+.reading{max-width:880px}
+.items p,.opening p,.links p,.pat>p,.says p,.gloss dd,.d-row p,.d-sum,.d-text>p{max-width:none;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
+.items p b,.gloss dt,.d-row h4,.items .prompt{text-align:left}                 /* nhãn nhỏ: trái */
+.d-two .d-row p,.gloss dd{text-align:left}                                      /* cột hẹp: canh đều sẽ hở chữ, giữ trái */
+.items .p-advice{margin-left:-16px}                                             /* vạch vàng nằm ngoài lề, chữ thẳng hàng với các khối khác */
+@media (max-width:560px){.items p,.opening p,.links p,.pat>p,.says p,.d-row p,.d-sum,.d-text>p{text-align:left;hyphens:manual}}   /* cột quá hẹp: canh đều gây hở chữ */
