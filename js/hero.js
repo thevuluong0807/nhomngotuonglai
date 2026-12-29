@@ -309,6 +309,7 @@
     L.forEach(function (l, i) { p[l[0]].at = Math.min(p[l[0]].at, i / L.length); p[l[1]].at = Math.min(p[l[1]].at, (i + 1) / L.length); });
     return { p: p, l: L };
   });
+  window.nntl = window.nntl || {}; window.nntl.signs = SIGNS; window.nntl.sunSign = sunSign;      // cards.js dùng lại
   function sunSign() {     // cung mặt trời hôm nay: nơi bánh xe bắt đầu
     var d = new Date(), k = (d.getMonth() + 1) * 100 + d.getDate(), s = [321, 420, 521, 621, 723, 823, 923, 1023, 1122, 1222, 120, 219];
     for (var i = 11; i >= 10; i--) if (k >= s[i] && k < 321) return i;
@@ -430,7 +431,7 @@
   var raf = 0, last = 0, T = 0, acc = 0, odd = 0, visible = true, slow = 0, frames = 0;
   function frame(now) {
     raf = requestAnimationFrame(frame);
-    var dt = Math.min(.05, (now - last) / 1000 || .016); last = now; T += dt;
+    var dt = clamp((now - last) / 1000 || .016, 0, .05); last = now; T += dt;
     // máy yếu: hạ DPR + số sao một lần, không dao động qua lại
     if (!lowQ && T > 4) { frames++; if (dt > .024) slow++; if (frames === 150) { if (slow > 75) { lowQ = true; resize(); } frames = slow = 0; } }
     // không có chuột (cảm ứng / rời trang): máy quay tự trôi
@@ -480,7 +481,7 @@
     });
     stampSeal(1750, all);
     setTimeout(function () { gust = .16; }, 1050);
-    setTimeout(function () { var s = $(".seal"); splat(s.offsetLeft + 26, s.offsetTop + 26, 0, -.12, 3.4, .75, .3); }, 2050);      // mực toé quanh dấu
+    setTimeout(function () { var s = $(".seal"); if (s) splat(s.offsetLeft + 26, s.offsetTop + 26, 0, -.12, 3.4, .75, .3); }, 2050);      // mực toé quanh dấu
     function end() {
       if (done) return; done = true; hero.classList.remove("intro"); all.forEach(function (x) { x.cancel(); });
       removeEventListener("keydown", end); cur.removeEventListener("pointerdown", end);

@@ -8,23 +8,21 @@
 
   // ----- bộ môn (nhóm Đông / Tây) -----
   var MODS = {
-    east: [["tuvi","紫微斗數","birth"],["batu","八字","birth"],["kinhdich","易經","ask"],["phongthuy","風水","birth"],["nhantuong","相術","look"]],
-    west: [["tarot","XXI","ask"],["baibai","♠","ask"],["thanso","7","birth"],["hoangdao","♌︎","birth"]]
+    east: [["tuvi","birth"],["batu","birth"],["kinhdich","ask"],["phongthuy","birth"],["nhantuong","look"]],
+    west: [["tarot","ask"],["baibai","ask"],["thanso","birth"],["hoangdao","birth"]]
   };
-  var ICON = { tuvi:"tuvi", batu:"batu", kinhdich:"kinhdich", phongthuy:"phongthuy", nhantuong:"nhantuong", tarot:"tarot", baibai:"baibai", thanso:"thanso", hoangdao:"hoangdao" };
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
   function buildCards() {
     ["east", "west"].forEach(function (g) {
       var box = $("#grid-" + g); box.textContent = "";
       MODS[g].forEach(function (m, i) {
-        var c = el("article", "card reveal"); c.dataset.id = m[0]; c.style.setProperty("--i", i);
-        var mark = el("span", "mark" + (g === "east" ? " han" : ""), m[1]); mark.setAttribute("aria-hidden", "true");
-        if (g === "east") mark.lang = "zh-Hant";
-        var ic = el("span", "ico"); ic.innerHTML = '<svg aria-hidden="true"><use href="assets/icons.svg#i-' + ICON[m[0]] + '"/></svg>';
-        var h = el("h3"); h.dataset.i18n = "m." + m[0];
-        var p = el("p"); p.dataset.i18n = "m." + m[0] + ".d";
-        var f = el("footer"); var tag = el("span", "tag"); tag.dataset.i18n = "tag." + m[2]; var soon = el("span", "soon"); soon.dataset.i18n = "soon";
-        f.append(tag, soon); c.append(mark, ic, h, p, f); box.append(c);
+        // minh hoạ động nằm trong canvas, do cards.js vẽ
+        var c = el("article", "card reveal"), face = el("div", "face"), cv = el("canvas", "art"); c.dataset.id = m[0]; c.style.setProperty("--i", i);
+        c.tabIndex = 0; cv.setAttribute("aria-hidden", "true"); face.append(cv);
+        var h = el("h3"); h.id = "m-" + m[0]; h.dataset.i18n = "m." + m[0]; c.setAttribute("aria-labelledby", h.id);
+        var p = el("p"); p.id = h.id + "-d"; p.dataset.i18n = "m." + m[0] + ".d"; c.setAttribute("aria-describedby", p.id);
+        var f = el("footer"); var tag = el("span", "tag"); tag.dataset.i18n = "tag." + m[1]; var soon = el("span", "soon"); soon.dataset.i18n = "soon";
+        f.append(tag, soon); face.append(h, p, f); c.append(face); box.append(c);
       });
     });
   }
@@ -36,7 +34,7 @@
       n.dataset.i18nAttr.split(";").forEach(function (pair) { var kv = pair.split(":"); n.setAttribute(kv[0], t(kv[1])); });
     });
     $$("#seg-lang button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === D.lang); });
-    document.title = "Nhóm Ngô Tương Lai — " + t("east.eyebrow") + " · " + t("west.eyebrow");
+    document.title = "Nhòm Ngó Tương Lai — " + t("east.eyebrow") + " · " + t("west.eyebrow");
   }
   function setLang(l) { D.lang = l; ss.setItem("nntl_lang", l); applyLang(); }
 

@@ -1,0 +1,66 @@
+/* Thẻ bộ môn. JS (cards.js) đặt: .on trên thẻ đang chọn, .live trên lưới, --mx/--my/--rx/--ry theo con trỏ, --tint/--tx trên section. */
+@property --tint{syntax:"<color>";inherits:true;initial-value:transparent}
+:root[data-theme=dark]{--face-e:linear-gradient(180deg,#1a1824,#100f17);--face-w:linear-gradient(180deg,#14143c,#0c0c24);--tint-a:34%;--lift:0 34px 70px -26px rgba(0,0,0,.85);--sheen:rgba(255,240,205,.13)}
+:root[data-theme=light]{--face-e:linear-gradient(180deg,#fdf9ee,#f3ead6);--face-w:linear-gradient(180deg,#f8f8fb,#e8eaf4);--tint-a:26%;--lift:0 34px 60px -28px rgba(70,50,20,.5);--sheen:rgba(255,255,255,.75)}
+.card[data-id=tuvi]{--c:#7a58b8}.card[data-id=batu]{--c:#4f8a63}.card[data-id=kinhdich]{--c:#b98932}.card[data-id=phongthuy]{--c:#2f8288}.card[data-id=nhantuong]{--c:#b64a3a}
+.card[data-id=tarot]{--c:#7440b4}.card[data-id=baibai]{--c:#a3324c}.card[data-id=thanso]{--c:#2d78b8}.card[data-id=hoangdao]{--c:#4757d6}
+
+/* ===== Nền hai section: nối tiếp hero. Đáy hero, Đông, Tây, phần sau gặp nhau ở cùng một màu nên không có vạch cắt =====
+   ::after = cảnh (dùng lại asset hero theo từng chế độ, tan hai đầu), ::before = màu của thẻ đang chọn, phủ lên cảnh. */
+:root[data-theme=dark]{--join:#0c0b12;--dusk:#12111f;--scene-e:.62;--scene-w:.6}
+:root[data-theme=light]{--join:#f4efe3;--dusk:#ece8e2;--scene-e:.5;--scene-w:.62}
+.east-realm{background:linear-gradient(var(--join),var(--dusk))}
+.west-realm{background:linear-gradient(var(--dusk),var(--bg))}
+.realm::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none}      /* tĩnh: lớp mask cỡ cả section mà trôi liên tục thì tốn GPU */
+.east-realm::after{opacity:var(--scene-e);-webkit-mask:linear-gradient(transparent,#000 30%,#000 74%,transparent 98%);mask:linear-gradient(transparent,#000 30%,#000 74%,transparent 98%);
+  background:var(--rg-mid) center bottom/max(100%,1200px) 480px no-repeat,var(--rg-far) center bottom 60px/max(100%,1200px) 620px no-repeat,var(--sky-e) center/cover}
+.west-realm::after{opacity:var(--scene-w);-webkit-mask:linear-gradient(transparent,#000 34%,#000 66%,transparent 96%);mask:linear-gradient(transparent,#000 34%,#000 66%,transparent 96%);
+  background:var(--zodiac) calc(100% + 440px) 50%/860px no-repeat,var(--sky-w) center/cover}
+
+/* nền section ngả màu theo thẻ, tâm sáng đi theo vị trí thẻ */
+.realm{isolation:isolate;overflow:hidden;transition:--tint .9s,--tx .9s var(--ease)}
+.realm::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .8s;-webkit-mask:linear-gradient(transparent,#000 26%,#000 72%,transparent);mask:linear-gradient(transparent,#000 26%,#000 72%,transparent);
+  background:radial-gradient(60% 62% at var(--tx,50%) 66%,color-mix(in srgb,var(--tint) var(--tint-a),transparent),transparent)}
+@property --tx{syntax:"<percentage>";inherits:true;initial-value:50%}
+.realm.lit::before{opacity:1}
+
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;max-width:1240px;margin:0 auto}
+.card{position:relative;flex:1 1 210px;max-width:284px;outline:none;perspective:900px;cursor:default;transition:opacity .5s,translate .6s var(--ease),scale .6s var(--ease),filter .5s}
+.card.reveal{transform:none}
+.card.reveal.in{animation:cardin 1s var(--ease) backwards;animation-delay:calc(var(--i,0)*90ms)}
+@keyframes cardin{from{opacity:0;translate:0 40px}}
+.face{position:relative;height:100%;overflow:hidden;padding:0 20px 18px;border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;gap:7px;
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:border-color .4s,box-shadow .6s,transform .35s ease-out}
+.east-realm .face{background:var(--face-e)}.west-realm .face{background:var(--face-w)}
+.face>*{position:relative;z-index:1}
+/* màu riêng của môn dâng lên từ sau minh hoạ */
+.face::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 58% at 50% 30%,color-mix(in srgb,var(--c) 42%,transparent),transparent);opacity:.16;transition:opacity .6s}
+/* ánh sáng quét theo con trỏ */
+.face::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(220px circle at var(--mx,50%) var(--my,30%),var(--sheen),transparent 70%);opacity:0;transition:opacity .4s}
+.art{display:block;width:calc(100% + 40px);height:236px;margin:0 -20px -4px}
+[data-id=hoangdao] .art{-webkit-mask:linear-gradient(#000 78%,transparent 99%);mask:linear-gradient(#000 78%,transparent 99%)}
+.card h3{align-self:flex-start;font-size:1.65rem;padding-bottom:5px;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 1px no-repeat;transition:background-size .7s var(--ease),color .4s}
+.card p{margin:0;color:var(--mut);font-size:.92rem;flex:1}
+.card footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:.72rem;letter-spacing:.04em}
+.tag{color:var(--gold)}
+:root[data-theme=light] .tag{color:#775812}
+.soon{color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:1px 9px}
+
+.live .card:not(.on){opacity:.74;scale:.955;filter:saturate(.5)}
+.face>*{transition:opacity .5s}.live .card:not(.on) .face>*{opacity:.42}      /* mờ nội dung, giữ mặt thẻ đủ đục để cảnh nền không xuyên qua chữ */
+.card.on{z-index:3;translate:0 -14px;scale:1.055}
+.card.on .face{border-color:color-mix(in srgb,var(--c) 45%,var(--gold));box-shadow:var(--lift),0 0 70px -18px var(--c)}
+.card.on .face::before{opacity:.85}.card.on .face::after{opacity:1}
+.card.on h3{background-size:100% 1px}
+.card.on p{color:var(--fg)}
+.card:focus-visible .face{outline:2px solid var(--gold);outline-offset:4px}
+
+/* Di động: dải vuốt ngang, thẻ giữa màn tự "sống" (cards.js) */
+@media(max-width:760px){
+  .grid{flex-wrap:nowrap;justify-content:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:-44px calc(clamp(16px,5vw,64px)*-1) -40px;padding:50px 14vw 90px}
+  .grid::-webkit-scrollbar{display:none}
+  .card{flex:0 0 72vw;max-width:300px;scroll-snap-align:center}
+  .card.on{translate:0 -6px;scale:1.02}
+  .card.on .face{box-shadow:0 22px 40px -26px rgba(0,0,0,.6),0 0 40px -16px var(--c)}
+}
+@media(prefers-reduced-motion:reduce){.card.reveal{opacity:1}.card,.card.on{translate:none;scale:none}.live .card:not(.on){scale:none;opacity:.55}.face{transform:none!important}}

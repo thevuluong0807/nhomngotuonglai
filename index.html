@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nhóm Ngô Tương Lai</title>
+<title>Nhòm Ngó Tương Lai</title>
 <meta name="description" content="Hai cổng bói toán: Á Đông và Phương Tây.">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/dark/emblem.svg" type="image/svg+xml">
@@ -11,12 +11,13 @@
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/main.css">
 <link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/cards.css">
 <script src="js/boot.js"></script>
 </head>
 <body>
 <a class="skip" href="#dong" data-i18n="skip">Bỏ qua</a>
 <header class="bar">
-  <a class="brand" href="#top" aria-label="Nhóm Ngô Tương Lai"><span class="emblem" aria-hidden="true"></span><span class="brand-name">Nhóm Ngô Tương Lai</span></a>
+  <a class="brand" href="#top" aria-label="Nhòm Ngó Tương Lai"><span class="emblem" aria-hidden="true"></span><span class="brand-name">Nhòm Ngó Tương Lai</span></a>
   <div class="bar-right">
     <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
     <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
@@ -40,7 +41,7 @@
       <canvas class="fx" id="east-fx" aria-hidden="true"></canvas>
       <div class="seal" aria-hidden="true">卜</div>
       <div class="half-copy">
-        <p class="eyebrow"><span class="han" lang="zh-Hant">東方</span><span data-i18n="east.eyebrow">Á Đông</span></p>
+        <p class="eyebrow"><span data-i18n="east.eyebrow">Á Đông</span></p>
         <h2 data-i18n="east.title">Mệnh · Dịch · Phong thủy</h2>
         <p class="lede" data-i18n="east.lede">Tử vi, Bát tự, Kinh Dịch, Phong thủy, Nhân tướng.</p>
         <a class="btn gate" href="#dong" data-i18n="east.cta">Vào cổng Đông</a>
@@ -50,7 +51,7 @@
       <div class="wheel"></div>
       <canvas class="fx" id="west-fx" aria-hidden="true"></canvas>
       <div class="half-copy">
-        <p class="eyebrow"><span class="han" lang="zh-Hant">西方</span><span data-i18n="west.eyebrow">Phương Tây</span></p>
+        <p class="eyebrow"><span data-i18n="west.eyebrow">Phương Tây</span></p>
         <h2 data-i18n="west.title">Sao · Bài · Con số</h2>
         <p class="lede" data-i18n="west.lede">Tarot, Bói bài, Thần số học, Hoàng đạo.</p>
         <a class="btn gate" href="#tay" data-i18n="west.cta">Vào cổng Tây</a>
@@ -62,12 +63,12 @@
     <h1 id="hero-title" data-i18n="hero.title">Mở cổng, hỏi điều lòng bạn muốn biết</h1>
   </div>
   <div class="curtain" aria-hidden="true"><div class="cl"></div><div class="cr"></div><span class="emblem big"></span></div>
-  <a class="scroll-hint" href="#dong" data-i18n="hero.scroll" aria-label="Cuộn xuống">Cuộn xuống</a>
+  <a class="scroll-hint" href="#dong" data-i18n-attr="aria-label:hero.scroll"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
 </section>
 
 <section class="realm east-realm" id="dong" aria-labelledby="h-dong">
   <header class="realm-head reveal">
-    <p class="eyebrow"><span class="han" lang="zh-Hant">東方</span><span data-i18n="east.eyebrow">Á Đông</span></p>
+    <p class="eyebrow"><span data-i18n="east.eyebrow">Á Đông</span></p>
     <h2 id="h-dong" data-i18n="east.h">Cổng Đông — đọc mệnh theo Âm Dương Ngũ Hành</h2>
     <p data-i18n="east.p">Dựa trên Can Chi và lịch âm. Cần ngày giờ sinh; nhập một lần, dùng cho cả nhóm.</p>
   </header>
@@ -76,7 +77,7 @@
 
 <section class="realm west-realm" id="tay" aria-labelledby="h-tay">
   <header class="realm-head reveal">
-    <p class="eyebrow"><span class="han" lang="zh-Hant">西方</span><span data-i18n="west.eyebrow">Phương Tây</span></p>
+    <p class="eyebrow"><span data-i18n="west.eyebrow">Phương Tây</span></p>
     <h2 id="h-tay" data-i18n="west.h">Cổng Tây — đọc sao, bài và con số</h2>
     <p data-i18n="west.p">Chiêm tinh, biểu tượng và số học. Có môn hỏi một việc, có môn theo ngày sinh.</p>
   </header>
@@ -100,5 +101,6 @@
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 <script src="js/hero.js"></script>
+<script src="js/cards.js"></script>
 </body>
 </html>

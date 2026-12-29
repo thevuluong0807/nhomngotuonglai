@@ -84,7 +84,16 @@
 .hero-center .emblem{transform:translateX(calc(var(--lean)*var(--shift))) rotate(calc(var(--lean)*180deg));border-radius:50%;box-shadow:0 0 0 7px rgba(var(--veil-c),.55),0 0 46px 8px rgba(217,184,101,.32)}
 .hero-center h1{position:relative;width:min(720px,90vw);font-size:clamp(1.7rem,3.6vw,3rem);text-wrap:balance;text-shadow:0 0 18px rgba(var(--veil-c),.9),0 0 4px rgba(var(--veil-c),.6)}
 .hero-center h1::before{content:"";position:absolute;z-index:-1;inset:-34px -70px;background:radial-gradient(closest-side,rgba(var(--veil-c),.72) 30%,rgba(var(--veil-c),0))}
-.scroll-hint{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:5;padding:8px 14px 8px 17px;border-radius:99px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--fg);background:rgba(var(--veil-c),.55);text-decoration:none}
+/* chân hero tan vào màu mở đầu của section Đông (--join ở cards.css) */
+#hero::after{content:"";position:absolute;z-index:3;left:0;right:0;bottom:-1px;height:17vh;pointer-events:none;background:linear-gradient(transparent,color-mix(in srgb,var(--join) 38%,transparent) 45%,color-mix(in srgb,var(--join) 82%,transparent) 76%,var(--join))}
+/* mũi tên cuộn: hai nét chồng nhau, nét sau trễ nhịp */
+.scroll-hint{position:absolute;bottom:14px;left:50%;z-index:5;width:56px;height:56px;margin-left:-28px;display:grid;place-items:center;border-radius:50%;color:var(--gold);background:radial-gradient(closest-side,rgba(var(--veil-c),.6),rgba(var(--veil-c),0));transition:translate .5s var(--ease),color .4s}
+.scroll-hint:is(:hover,:focus-visible){translate:0 5px;color:var(--fg)}
+.scroll-hint .chev,.scroll-hint::after{grid-area:1/1;animation:drift 2.8s cubic-bezier(.45,0,.55,1) infinite}
+.chev{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.05;stroke-linecap:round;stroke-linejoin:round;margin-top:8px}
+.scroll-hint::after{content:"";width:13px;height:13px;margin-top:-20px;border:solid currentColor;border-width:0 1.6px 1.6px 0;rotate:45deg;opacity:.45;animation-name:drift2;animation-delay:-.28s}
+@keyframes drift{0%,100%{translate:0 -4px;opacity:.55}50%{translate:0 6px;opacity:1}}
+@keyframes drift2{0%,100%{translate:0 -4px;opacity:.15}50%{translate:0 6px;opacity:.6}}
 
 /* ---- Màn mở cổng (hero.js bật bằng class .intro) ---- */
 .curtain{display:none}
@@ -118,6 +127,7 @@
   .seal{left:auto;right:22px;top:auto;bottom:calc(6vw + 60px);width:42px;height:42px;font-size:1.45rem}
   .halves::before,.halves::after{left:0;width:100%;top:calc(50% - 12vw);height:24vw;background-image:var(--seam-h)}
   .halves::before{display:none}
+  #hero::after{height:58px}
   .hero-center{top:72px;bottom:0;gap:0}
   .hero-center .emblem{position:absolute;top:calc(50% - 72px/2 - 32px);width:64px;height:64px}
   .cl,.cr{width:calc(50% + 7vw)}

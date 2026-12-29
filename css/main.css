@@ -52,27 +52,12 @@ a{color:inherit}
 
 /* ===== Phần nhóm bộ môn ===== */
 .realm{padding:clamp(70px,10vw,130px) clamp(16px,5vw,64px);position:relative}
-.east-realm{background:var(--realm-e)}
-.west-realm{background:var(--realm-w)}
 .realm-head{max-width:760px;margin:0 auto 46px;text-align:center}
 .realm-head h2{font-size:clamp(1.9rem,4.2vw,3rem);margin:10px 0 14px}
 .realm-head p:last-child{color:var(--mut);margin:0}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0;font:500 .78rem var(--f-ui);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.eyebrow .han{font-size:1.05rem;letter-spacing:.2em}
 .eyebrow::before,.eyebrow::after{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
-.eyebrow .han{order:0}
-.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;max-width:1100px;margin:0 auto}
-.card{position:relative;overflow:hidden;padding:26px 22px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card);display:flex;flex-direction:column;gap:8px;min-height:230px;flex:1 1 220px;max-width:260px;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s}
-.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 50px -22px var(--gold)}
-.card .mark{position:absolute;right:-6px;top:-18px;font:500 5.2rem/1 var(--f-disp);color:var(--gold);opacity:.1;pointer-events:none;white-space:nowrap}
-.card .mark.han{font-size:3.4rem;top:8px;right:12px;writing-mode:vertical-rl}
-.card .ico{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
-.card .ico svg{width:24px;height:24px;stroke:currentColor}
-.card h3{font-size:1.6rem;margin-top:8px}
-.card p{margin:0;color:var(--mut);font-size:.92rem;flex:1}
-.card footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.72rem;letter-spacing:.06em}
-.tag{color:var(--gold)}
-.soon{color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:1px 9px}
+/* thẻ bộ môn: css/cards.css */
 
 /* ===== Niềm tin ===== */
 .trust{padding:clamp(60px,8vw,100px) clamp(16px,5vw,64px);text-align:center;background:var(--bg)}
@@ -88,3 +73,4 @@ a{color:inherit}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media(max-width:480px){.bar{gap:6px}.bar-right{gap:6px}.seg button{min-width:34px;padding:0 6px}.btn.ghost{padding:0 10px;font-size:.8rem}}
