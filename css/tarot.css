@@ -285,3 +285,11 @@ img.rev{transform:rotate(180deg)}
 }
 @media(max-width:480px){.tarot .bar .btn.ghost{padding:0 10px}.d-two{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.glide .pk{transition-delay:0s!important}}
+
+/* ---- Chống giật bố cục lúc tải: giữ chỗ trước khi dữ liệu về ---- */
+#load{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);margin:0;padding:6px 16px;border-radius:999px;background:var(--panel,rgba(0,0,0,.5));z-index:30;pointer-events:none}
+#load:has(button){pointer-events:auto}
+#topics:empty{min-height:66px}
+#spreads:empty{min-height:449px}
+@media (max-width:760px){#topics:empty{min-height:78px}#spreads:empty{min-height:620px}}
+@media (prefers-reduced-motion:no-preference){#topics:not(:empty),#spreads:not(:empty){animation:tfade .35s ease both}@keyframes tfade{from{opacity:0}}}
