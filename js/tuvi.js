@@ -256,7 +256,7 @@
   function panel() {
     const p = chart.palaces[view], s = star && spot(p, star), box = $("#p-body"); if (!s) star = null;
     if (bookErr) load();
-    box.replaceChildren(...(s ? starView(s, p) : palaceView(p))); $("#panel").scrollTop = 0;
+    box.replaceChildren(...(s ? starView(s, p) : palaceView(p)), ...(window.TUVI_CHAT ? [TUVI_CHAT.box(s ? { kind: "star", id: s.id, palace: p.id, brightness: s.brightness ? T.BRIGHTNESS[s.brightness].name.en : "", siHua: s.siHua || "" } : { kind: "palace", id: p.id }, t, lang)] : [])); $("#panel").scrollTop = 0;
   }
   function palaceView(p) {
     const ln = year === null ? null : T.liuNian(chart, year), i = p.index, link = (id, x) => { const b = btn("lk", x); b.dataset.s = id; return b; };
