@@ -152,10 +152,9 @@
     icons("#i-el", x.element); icons("#i-mode", x.mode); icons("#i-ruler", RULER[x.ruler.en.split(" ")[0]] || "sun");
     $("#f-el").textContent = E.el[x.element].name[l]; $("#f-mode").textContent = E.mode[x.mode].name[l]; $("#f-dates").textContent = span(cur);
     $("#f-ruler").replaceChildren(...(rl.includes(";") ? rl.split(/;\s*/).map(s => el("span", "", s)) : [rl.replace(/ \(.*/, "")]));
-    $("#core").textContent = ess[0]; $("#rest").textContent = ess.slice(1).join(" ");
-    const four = { moon: ["home", "love"], rising: ["firstImpression", "style"] }[role] || ["love", "career", "friends", "money"];
-    $("#quad").classList.toggle("two", !!role); $("#quad").replaceChildren(...four.map(k => { const a = el("article", k), p = el("p"); p.dataset.s = k; a.append(icon("icons", k), el("h3", "", t("hd.s." + k)), p); return a; }));
-    $("#grow").hidden = !z.growth; $$("[data-s]").forEach(n => { n.textContent = z[n.dataset.s] ? z[n.dataset.s][l] : ""; });
+    $("#core").textContent = ess[0]; $("#rest").replaceChildren(...says("", ess.slice(1).join(" ")));
+    $$("[data-s]").forEach(n => { const v = z[n.dataset.s]; n.textContent = v ? v[l] : ""; n.closest("article").hidden = !v; });
+    const lf = faces(role || "sun", LIFE[role || "sun"].map(r => row(z, r)), { sun: "love", moon: "home", rising: "first" }[role || "sun"]); $("#life").hidden = !lf.length; $("#h-life").textContent = F("hd.life." + (role || "sun"), { s: nm(cur) }); $("#life-in").replaceChildren(...lf);
     const o = role && sky[role], ns = !role ? [] : warn(o);
     $("#notes").hidden = !ns.length; $("#notes").replaceChildren(...ns.map(n => el("p", "", n)));
     $("#home").hidden = !!isMe || !!role; $("#home").textContent = me ? F("hd.home", { s: nm(me.id) }) : t("hd.calc");
@@ -199,14 +198,15 @@
     let tk = ""; for (let k = 0; k <= 30; k++) tk += "M" + xy(at(k), 198) + "L" + xy(at(k), k % 10 ? k % 5 ? 203 : 206 : 211); svg.append(mk("path", { class: "tk", d: tk }), ...[0, 10, 20, 30].map(k => { const [x, y] = xy(at(k), 221); return mk("text", { class: "dgn", x, y, dy: ".34em" }, k + "°"); }));
     if (own) { const [x, y] = xy(at(me.lon % 30), 198); svg.append(mk("circle", { class: "hl", cx: x, cy: y, r: 11 }), mk("circle", { class: "dot", cx: x, cy: y, r: 6 })); }
     $("#fan").replaceChildren(svg);
-    $("#dtabs").replaceChildren(...[1, 2, 3].map(k => { const b = btn(k === own ? "own" : "", ""); b.id = "dt-" + k; b.dataset.n = k; b.append(el("span", "n", t("hd.d." + k)), el("span", "dt", decDays(i, k))); if (k === own) b.append(el("span", "you", t("hd.d.you"))); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", k === n); b.setAttribute("aria-controls", "dread"); b.tabIndex = k === n ? 0 : -1; return b; }));
+    $("#dtabs").replaceChildren(...[1, 2, 3].map(k => { const b = btn(k === own ? "own" : "", ""); b.id = "dt-" + k; b.dataset.n = k; const y = DC[cur + "-" + k], nh = el("span", "n", t("hd.d." + k)); nh.append(" ", el("small", "", "decan " + k)); b.append(icon("icons", PLANET[(3 * i + k - 1) % 7]), nh, el("span", "dt", decDays(i, k))); if (y) b.append(el("span", "tl", y.tagline[l])); if (k === own) b.append(el("span", "you", t("hd.d.you"))); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", k === n); b.setAttribute("aria-controls", "dread"); b.tabIndex = k === n ? 0 : -1; return b; }));
     const x = DC[cur + "-" + n]; $("#dread").hidden = !x; $("#dread").setAttribute("aria-labelledby", "dt-" + n); if (!x) return;
-    $("#d-tag").textContent = x.tagline[l]; ["essence", "shows", "watch"].forEach(k => { $("#d-" + k).textContent = x[k] ? x[k][l] : ""; });
-    const bit = (f, id, s) => { const e = el("span"); e.append(icon(f, id), s); return e; }; $("#d-rule").replaceChildren(bit("icons", x.chaldean.id, F("hd.d.ruler", { p: x.chaldean.name[l] })), bit("signs", x.sub.id, F("hd.d.sub", { s: nm(x.sub.id) })));
+    const bit = (f, id, s) => { const e = el("span"); e.append(icon(f, id), s); return e; }, rule = el("p", "drule"), head = el("p", "dhead", t("hd.d." + n) + ", decan " + n);
+    if (n === own) head.append(el("span", "you", t("hd.d.you"))); rule.append(bit("icons", x.chaldean.id, F("hd.d.ruler", { p: x.chaldean.name[l] })), bit("signs", x.sub.id, F("hd.d.sub", { s: nm(x.sub.id) })));
+    $("#dread").replaceChildren(head, el("p", "dtag", x.tagline[l]), rule, ...says("", x.essence[l]), ...cells(["hd.d.shows", x.shows], ["hd.d.watch", x.watch]), ...faces("decan", LIFE.decan.map(r => row(x, r)), "love"));
   }
   function setDec(n, focus) { dec = n; decan(); tell(); if (focus) $("#dt-" + n).focus({ preventScroll: true }); }
   $("#dtabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) setDec(+b.dataset.n, true); });
-  $("#dtabs").addEventListener("keydown", e => { const n = +e.target.closest("button").dataset.n, to = { ArrowRight: n % 3 + 1, ArrowLeft: (n + 1) % 3 + 1, Home: 1, End: 3 }[e.key]; if (to) { e.preventDefault(); setDec(to, true); } });
+  $("#dtabs").addEventListener("keydown", e => { const n = +e.target.closest("button").dataset.n, to = { ArrowDown: n % 3 + 1, ArrowRight: n % 3 + 1, ArrowUp: (n + 1) % 3 + 1, ArrowLeft: (n + 1) % 3 + 1, Home: 1, End: 3 }[e.key]; if (to) { e.preventDefault(); setDec(to, true); } });
   $("#fan").addEventListener("click", e => { const g = e.target.closest(".part"); if (g) setDec(+g.dataset.n); });
 
   // ===== Lá số (bản đồ sao lúc sinh) =====
@@ -274,19 +274,29 @@
   }
   // ----- Cột đọc -----
   const pic = id => isPt(id) ? el("b", "tg", id.toUpperCase()) : icon("icons", id), jump = (k, ...kids) => { const b = feel(btn("jump", "", () => look(k)), k); b.append(...kids); return b; };
-  let face = "love", about = null, uid = 0;                                                         // face: tab đang đọc, giữ nguyên khi sang hành tinh khác; about: khối gập mở hay đóng (null = theo mặc định)
+  let about = null, uid = 0; const face = {};                                                       // face: tab đang đọc ở từng khung (chart, sun, moon, rising, decan), giữ nguyên khi sang mục khác; about: khối gập mở hay đóng (null = theo mặc định)
   const cut = s => s.split(/(?<=[.!?])\s+/), says = (cls, s) => { const a = cut(s), k = s.length > 520 ? a.findIndex((_, i) => a.slice(0, i + 1).join(" ").length > s.length * .45) + 1 : 0; return (k && k < a.length ? [a.slice(0, k), a.slice(k)] : [a]).map(x => el("p", cls, x.join(" "))); };      // lời dài thì ngắt làm hai đoạn
   const cells = (...ks) => { const dl = el("dl", "cells"); ks.forEach(([k, v]) => { if (v) { const d = el("div", "c-" + k.split(".").pop()); d.append(el("dt", "", t(k)), el("dd", "", v[lang()])); dl.append(d); } }); return dl.firstChild ? [dl] : []; };
-  function faces(x) {                                                                                 // Tình cảm | Công việc | Một cảnh đời thường
-    const all = [["love", "hd.s.love", x.love], ["work", "hd.s.career", x.work || x.career], ["scene", "hd.c.scene", x.example]].filter(a => a[2]); if (all.length < 2) return cells(...all.map(a => [a[1], a[2]]));
-    const id = "fc" + ++uid + "-", bar = el("div", "fbar"), box = el("div", "fbox"), bs = all.map(([k, h]) => { const b = btn("", t(h), () => set(k)); b.id = id + k; b.setAttribute("role", "tab"); b.setAttribute("aria-controls", id + "p"); return b; });
-    const set = (k, go) => { if (go !== false) face = k; all.forEach((a, i) => { const on = a[0] === k; bs[i].setAttribute("aria-selected", on); bs[i].tabIndex = on ? 0 : -1; if (on) { box.className = "fbox " + k; box.replaceChildren(el("p", "", a[2][lang()])); box.setAttribute("aria-labelledby", bs[i].id); if (go) bs[i].focus({ preventScroll: true }); } }); };
+  // Tab đời sống của từng loại bài: [mã, trường...]; tab có hai trường thì tên ghép (hd.l.*). Trường thiếu thì bỏ, tab rỗng thì không hiện.
+  const LIFE = {
+    sun: [["family", "family"], ["love", "love"], ["social", "friends", "social"], ["work", "career", "money"], ["press", "underPressure"], ["example", "example"], ["growth", "growth"]],
+    moon: [["home", "home"], ["family", "family"], ["love", "love"], ["social", "social"], ["work", "work"], ["press", "underPressure"], ["example", "example"]],
+    rising: [["first", "firstImpression", "style"], ["family", "family"], ["social", "social"], ["work", "work"], ["press", "underPressure"], ["example", "example"], ["growth", "growth"]],
+    decan: [["family", "family"], ["love", "love"], ["social", "social"], ["work", "work"], ["press", "underPressure"], ["example", "example"]]
+  }, FACE = { social: "friends", work: "career", first: "firstImpression" };
+  const row = (x, [k, ...fs]) => { const has = fs.filter(f => x[f]); return [k, has.length > 1 ? "hd.l." + k : "hd.s." + (has[0] || k), has.map(f => x[f]), has]; };
+  // rows: [mã, khóa tên tab, [lời...], [trường...]?]. Khung "chart" chỉ có chữ; các khung khác thêm hình trên tab. Khung rộng (cung, Mặt Trăng, Cung Mọc): câu đầu làm lời dẫn, hoặc hai lời đứng cạnh nhau.
+  function faces(who, rows, first) {
+    const l = lang(), all = rows.map(([k, h, vs, fs]) => [k, h, vs.filter(Boolean), fs]).filter(a => a[2].length); if (all.length < 2) return cells(...all.flatMap(a => a[2].map(v => [a[1], v])));
+    const wide = who !== "chart" && who !== "decan", id = "fc" + ++uid + "-", bar = el("div", "fbar"), box = el("div"), bs = all.map(([k, h]) => { const b = btn("", "", () => set(k, true)); if (who !== "chart") b.append(icon("icons", FACE[k] || k)); b.append(el("span", "", t(h))); b.id = id + k; b.setAttribute("role", "tab"); b.setAttribute("aria-controls", id + "p"); return b; });
+    const body = ([, , vs, fs]) => { if (!wide) return vs.map(v => el("p", "", v[l])); if (vs.length > 1) return vs.map((v, i) => { const d = el("div"); d.append(el("h4", "", t("hd.s." + fs[i])), el("p", "", v[l])); return d; }); const a = cut(vs[0][l]); return [el("p", "lead2", a[0]), ...(a[1] ? [el("p", "", a.slice(1).join(" "))] : [])]; };
+    const set = (k, go) => { if (go) face[who] = k; all.forEach((a, i) => { const on = a[0] === k; bs[i].setAttribute("aria-selected", on); bs[i].tabIndex = on ? 0 : -1; if (on) { box.className = "fbox " + k; box.replaceChildren(...body(a)); box.setAttribute("aria-labelledby", bs[i].id); if (go) bs[i].focus({ preventScroll: true }); } }); };
     bar.setAttribute("role", "tablist"); box.id = id + "p"; box.setAttribute("role", "tabpanel"); box.tabIndex = 0; bar.append(...bs);
     bar.addEventListener("keydown", e => { const i = bs.indexOf(e.target), n = bs.length, to = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key]; if (to !== undefined) { e.preventDefault(); set(all[to][0], true); } });
-    set((all.find(a => a[0] === face) || all[0])[0], false); const w = el("div", "faces"); w.append(bar, box); return [w];
+    const has = k => all.some(a => a[0] === k); set([face[who], first, all[0][0]].find(has), false); const w = el("div", "faces" + (who === "chart" ? "" : " pics" + (wide ? " wide" : ""))); w.append(bar, box); return [w];
   }
   function part(title, x, more) {
-    const a = el("section", "part2"); a.append(el("h4", "", title), ...says("", x.essence[lang()]), ...cells(["hd.c.good", x.strengths], ["hd.d.watch", x.shadow]), ...faces(x), ...cells(["hd.c.tip", x.tip || x.growth])); if (more) a.append(more); return a;
+    const a = el("section", "part2"); a.append(el("h4", "", title), ...says("", x.essence[lang()]), ...cells(["hd.c.good", x.strengths], ["hd.d.watch", x.shadow]), ...faces("chart", [["love", "hd.s.love", [x.love]], ["work", "hd.s.career", [x.work || x.career]], ["example", "hd.c.scene", [x.example]]], "love"), ...cells(["hd.c.tip", x.tip || x.growth])); if (more) a.append(more); return a;
   }
   // Lời về chính hành tinh hay điểm: câu đầu để ngoài, phần còn lại gập
   function meaning(x, title, open) {
