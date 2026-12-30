@@ -62,7 +62,10 @@ export async function onRequestPost({ request, env }) {
       body: JSON.stringify({ systemInstruction: { parts: [{ text: RULES(l) + "\n\nMATERIAL:\n" + mat }] }, contents: [{ role: "user", parts: [{ text: q }] }], generationConfig: { maxOutputTokens: 1024, temperature: 0.4 } }),
       signal: AbortSignal.timeout(20000) });
   } catch { return J({ error: "upstream" }, 502); }
-  if (!r.ok) return J({ error: r.status === 429 ? "busy" : "upstream" }, r.status === 429 ? 429 : 502);
+  if (!r.ok) {
+    const e = await r.json().catch(() => null), st = e && e.error && e.error.status;     // chỉ trả mã trạng thái (vd API_KEY_INVALID), không trả nội dung thô
+    return J({ error: r.status === 429 ? "busy" : "upstream", http: r.status, why: typeof st === "string" ? st.slice(0, 40) : undefined }, r.status === 429 ? 429 : 502);
+  }
   const j = await r.json().catch(() => null), a = j && j.candidates && j.candidates[0] && j.candidates[0].content && j.candidates[0].content.parts;
   const text = a ? a.map(x => x.text || "").join("").trim().slice(0, 2500) : "";
   return text ? J({ a: text }) : J({ error: "empty" }, 502);
