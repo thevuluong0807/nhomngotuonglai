@@ -2,7 +2,7 @@
 // POST /api/chat -> {a:"..."}   hỏi trợ lý. Nhận câu hỏi, mã mục đang xem (ctx) và đoạn chữ người dùng bôi đen (sel); KHÔNG nhận ngày giờ sinh hay tên.
 // Khoá GEMINI_API_KEY nằm ở biến bí mật của Pages, không bao giờ ra trình duyệt. Không lưu câu hỏi/câu trả lời.
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", "cache-control": "no-store" } });
-const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras", "combos-a", "combos-b", "combos-c", "combos-minor", "pairs", "helpers", "conclusions", "links-opposite", "links-trine", "links-flank"];
+const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras", "combos-a", "combos-b", "combos-c", "combos-minor", "combos-aux-a", "combos-aux-b", "combos-aux-c", "combos-aux-d", "combos-aux-e", "combos-aux-f", "pairs", "helpers", "conclusions", "links-opposite", "links-trine", "links-flank"];
 // mã nhóm trong helpers.json -> mã sao. Phải khớp GROUP ở js/tuvi-combine.js (chat_fn_test.mjs kiểm)
 export const GROUP = { ta_huu: ["ta_phu", "huu_bat"], xuong_khuc: ["van_xuong", "van_khuc"], khoi_viet: ["thien_khoi", "thien_viet"], loc_ton: ["loc_ton"], kinh_da: ["kinh_duong", "da_la"], hoa_linh: ["hoa_tinh", "linh_tinh"], khong_kiep: ["dia_khong", "dia_kiep"], ma: ["thien_ma"], dao_hy: ["hong_loan", "thien_hy"] };
 let book;   // cache theo isolate
@@ -14,9 +14,9 @@ async function sha(s) {
 async function load(env, origin) {
   if (book) return book;
   const get = f => env.ASSETS.fetch(new Request(origin + "/data/tuvi/" + f + ".json")).then(r => r.json());
-  const [major, minor, more, thin, pal, extras, ca, cb, cc, cm, pairs, help, end, lo, lt, lf] = await Promise.all(FILES.map(f => get(f).catch(() => [])));
+  const [major, minor, more, thin, pal, extras, ca, cb, cc, cm, x1, x2, x3, x4, x5, x6, pairs, help, end, lo, lt, lf] = await Promise.all(FILES.map(f => get(f).catch(() => [])));
   const by = a => Object.fromEntries(a.map(x => [norm(x.id), x]));      // dữ liệu ghi "phu-mau", lõi và trang ghi "phu_mau"
-  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras, combo: by([...ca, ...cb, ...cc, ...cm]), links: Object.fromEntries([lo, lt, lf].flatMap(f => (f && f.data) || []).map(x => [norm(x.a) + "|" + norm(x.b), x])), end: Object.fromEntries(((end && end.data) || []).map(x => [norm(x.palace), x.tones || {}])), pairs, helpers: Array.isArray(help) ? help : help.helpers || help.pairs || [] });
+  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras, combo: by([...ca, ...cb, ...cc, ...cm, ...x1, ...x2, ...x3, ...x4, ...x5, ...x6]), links: Object.fromEntries([lo, lt, lf].flatMap(f => (f && f.data) || []).map(x => [norm(x.a) + "|" + norm(x.b), x])), end: Object.fromEntries(((end && end.data) || []).map(x => [norm(x.palace), x.tones || {}])), pairs, helpers: Array.isArray(help) ? help : help.helpers || help.pairs || [] });
 }
 const norm = x => String(x).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/-/g, "_");
 // các sao cùng cung: cặp chính tinh và chính tinh × nhóm phụ tinh/Hóa. Chỉ dùng mã có trong dữ liệu; có sao đang hỏi thì chỉ lấy tổ hợp chứa nó
@@ -33,7 +33,7 @@ const BR = ["Exalted", "Prosperous", "Favourable", "Beneficial", "Neutral", "Unf
 function chartOf(c) {
   if (!Array.isArray(c)) return [];
   return c.slice(0, 12).map(p => p && typeof p === "object" && /^[a-z]+([_-][a-z]+)?$/.test(p.p) ? ({ p: norm(p.p), n: String(p.n || "").replace(/[^\p{L} ]/gu, "").slice(0, 20), m: p.m === 1,
-    t: ["ho-tro", "sang-co-bien", "can-bang", "thu-thach", "trong"].includes(p.t) ? p.t : "", s: (Array.isArray(p.s) ? p.s : []).slice(0, 24).filter(x => Array.isArray(x) && /^[a-z]+(_[a-z]+)*$/.test(x[0])).map(x => ({ id: x[0].slice(0, 30), n: String(x[1] || "").replace(/[^\p{L} ]/gu, "").slice(0, 24), b: BR.includes(x[2]) ? x[2] : "", h: ["loc", "quyen", "khoa", "ky"].includes(x[3]) ? x[3] : "" })) }) : null).filter(Boolean);
+    t: ["ho-tro", "sang-co-bien", "can-bang", "thu-thach", "trong"].includes(p.t) ? p.t : "", s: (Array.isArray(p.s) ? p.s : []).slice(0, 28).filter(x => Array.isArray(x) && /^[a-z]+(_[a-z]+)*$/.test(x[0])).map(x => ({ id: x[0].slice(0, 30), n: String(x[1] || "").replace(/[^\p{L} ]/gu, "").slice(0, 24), b: BR.includes(x[2]) ? x[2] : "", h: ["loc", "quyen", "khoa", "ky"].includes(x[3]) ? x[3] : "" })) }) : null).filter(Boolean);
 }
 const chartText = (b, ch, l, withReadings) => {
   const lines = ch.map(p => `${p.p} (${p.n})${p.m ? " [life palace]" : ""}: ${p.s.map(s => `${s.n || s.id}${s.b || s.h ? ` (${[s.b, s.h && "transformation " + s.h].filter(Boolean).join(", ")})` : ""}`).join(", ") || "no stars listed"}`);
