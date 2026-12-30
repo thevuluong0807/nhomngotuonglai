@@ -375,7 +375,7 @@
     [["hoa-linh-direction-disputed", "tv.f.hl", ["hoa_tinh", "linh_tinh"]], ["thien-quy-disputed", "tv.f.tq", ["thien_quy"]]].forEach(([k, key, ids]) => { if (f(k)) { const x = alt(ids); add(x ? 1 : 0, x ? key : key + "0", { x }, "starVariants", ids); } });
     if (f("pha-toai-disputed")) add(1, "tv.f.pt", { x: alt(["pha_toai"]) }, 0, ["pha_toai"]);
     add(0, f("si-hua-table-vn") ? "tv.f.table.vn" : "tv.f.table.iztro", 0, "siHuaTable");
-    if (f("brightness-toan-thu")) add(0, "tv.f.bright"); add(0, "tv.f.nd", 0, 0, ["nguyet_duc"]);
+    add(0, f("brightness-vn") ? "tv.f.bright.vn" : "tv.f.bright", 0, "brightness"); add(0, "tv.f.nd", 0, 0, ["nguyet_duc"]);
     [["no-classical-source", "tv.f.modern"], ["single-source", "tv.f.single"]].forEach(([k, key]) => { const l = Object.values(T.STARS).filter(s => s.flags.includes(k)); add(0, key, { n: l.length, l: l.map(nm).join(", ") }); });
     return rows;
   }

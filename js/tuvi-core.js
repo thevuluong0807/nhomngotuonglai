@@ -220,7 +220,8 @@
     "si-hua-table-iztro": ["Tứ Hóa theo bảng iztro.", "Four Transformations follow the iztro table.", "§3"],
     "si-hua-canh-nham-disputed": ["Năm Canh/Nhâm: các bản cổ và phần mềm bất đồng về Hóa Khoa (và Hóa Kỵ ở năm Canh).", "Geng/Ren years: old editions and software disagree on Hua Ke (and Hua Ji for Geng).", "§3"],
     "brightness-toan-thu": ["Độ sáng theo bảng 7 mức của Toàn Thư (trùng iztro).", "Brightness uses the 7-level Toan Thu table (same as iztro).", "§6"],
-    "brightness-vn-single-source": ["Bảng độ sáng kiểu Việt Nam khác nhiều ô nhưng mới có một nguồn, chưa dùng.", "The Vietnamese brightness table differs in many cells but has only one source here; not used.", "§6"],
+    "brightness-vn": ["Độ sáng theo bảng 5 mức kiểu Việt Nam.", "Brightness uses the 5-level table common in Vietnam.", "§6"],
+    "brightness-vn-single-source-old": ["Bảng độ sáng kiểu Việt Nam khác nhiều ô nhưng mới có một nguồn, chưa dùng.", "The Vietnamese brightness table differs in many cells but has only one source here; not used.", "§6"],
     "hoa-linh-direction-disputed": ["Hỏa Tinh/Linh Tinh: chiều đếm giờ khác nhau giữa các phái, sách cổ không nói rõ.", "Fire/Bell Star: schools count the hour in different directions; the classic is silent.", "§4.5"],
     "khoi-viet-label-disputed": ["Năm Đinh, Mậu, Canh, Nhâm: có phái đổi chỗ Thiên Khôi và Thiên Việt.", "Ding, Wu, Geng, Ren years: some schools swap Tian Kui and Tian Yue.", "§4.4"],
     "thien-quy-disputed": ["Thiên Quý: hai cách đếm khác nhau, không có nguồn cổ.", "Tian Gui: two counting rules, no classical source.", "§4.8"],
@@ -271,6 +272,15 @@
     van_khuc: "D M B V D M H V D M H V", kinh_duong: "H M - H M - H M - H M -", da_la: "- M H - M H - M H - M H",
     hoa_tinh: "H D M L H D M L H D M L", linh_tinh: "H D M L H D M L H D M L"
   }).forEach(([k, v]) => { BRIGHT[k] = v.split(" "); });
+  // Bảng độ sáng kiểu Việt Nam (5 mức). Chính tinh: khớp 112/112 ô lá số mẫu trên một trang lập lá số phổ biến, và khớp bảng trong mã nguồn mở lasotuvi (13 sao; Thiên Phủ lấy từ lá số mẫu). Văn Xương/Văn Khúc ở Thìn: lá số mẫu ghi Đắc, lasotuvi ghi Hãm, theo lá số mẫu.
+  const BRIGHT_VN = {};
+  Object.entries({
+    tu_vi: "B D M B V M M D M B V B", thien_co: "D D H M M V D D V M M H", thai_duong: "H D V V V M M D H H H H", vu_khuc: "V M V D M H V M V D M H",
+    thien_dong: "V H M D H D H H M H H D", liem_trinh: "V D V H M H V D V H M H", thien_phu: "M B M B V D M D M B V D", thai_am: "V D H H H H H D V M M M",
+    tham_lang: "H M D H V H H M D H V H", cu_mon: "V H V M H H V H D M H D", thien_tuong: "V D M H V D V D M H V D", thien_luong: "V D V V M H M D V H M H",
+    that_sat: "M D M H H V M D M H H V", pha_quan: "M V H H D H M V H H D H", kinh_duong: "H D H H D H H D H H D H", da_la: "H D H H D H H D H H D H",
+    hoa_tinh: "H H D D D D D H H H H H", linh_tinh: "H H D D D D D H H H H H", van_xuong: "H D H D D D H D H H D D", van_khuc: "H D H D D D H D H H D D"
+  }).forEach(([k, v]) => { BRIGHT_VN[k] = v.split(" "); });
 
   // ===== Âm lịch từ thiên văn (#1) =====
   // Số ngày Julius lúc trưa của ngày Gregory
@@ -381,7 +391,7 @@
   function tuViAt(cuc, ld) { const q = Math.ceil(ld / cuc), x = q * cuc - ld; return m12(2 + q - 1 + (x % 2 ? -x : x)); }
   const siHuaOf = (can, table) => ["loc", "quyen", "khoa", "ky"].map((hoa, i) => ({ hoa, name: HOA[hoa], star: SI_HUA[table][can][i] }));
 
-  const OPTS = { leapMode: ["split15", "prevMonth", "nextMonth"], lateZi: ["nextDay", "sameDay"], siHuaTable: ["vn", "iztro"], starVariants: ["vn", "iztro"] };
+  const OPTS = { leapMode: ["split15", "prevMonth", "nextMonth"], lateZi: ["nextDay", "sameDay"], siHuaTable: ["vn", "iztro"], starVariants: ["vn", "iztro"], brightness: ["toan-thu", "vn"] };
 
   // ===== Lập lá số =====
   function buildChart(input, options) {
@@ -464,7 +474,7 @@
     put("thien_khong", chi + 1); put("pha_toai", [5, 1, 9][chi % 3], { alt: [9, 1, 5][chi % 3] }); // §4.9
     flag(chi % 3 !== 1, "pha-toai-disputed");
     put("van_tinh", loc + 3); put("duong_phu", loc + 5); put("quoc_an", loc + 8); put("luu_ha", LUU_HA[can]);
-    put("thien_giai", 8 + 2 * (m - 1)); put("dia_giai", 7 + m - 1); put("thien_la", 4); put("dia_vong", 10);
+    put("thien_giai", 8 + (m - 1)); put("dia_giai", 7 + m - 1); put("thien_la", 4); put("dia_vong", 10);
     THAI_TUE.forEach((id, i) => put(id, chi + i));                      // #22
     BAC_SI.forEach((id, i) => put(id, loc + dir * i));                  // #23
 
@@ -474,14 +484,14 @@
     flag(can === 6 || can === 8, "si-hua-canh-nham-disputed");
     for (const id of ids) {
       const s = STARS[id], x = extra[id] || {}, st = { id, name: s.name, kind: s.kind };
-      if (BRIGHT[id]) st.brightness = BRIGHT[id][at[id]];               // #30, §6
+      const bt = o.brightness === "vn" ? BRIGHT_VN : BRIGHT; if (bt[id]) st.brightness = bt[id][at[id]];               // #30, §6
       const hz = siHua.find(z => z.star === id); if (hz) st.siHua = hz.hoa;
       st.flags = s.flags.concat(x.flag || []);
       if (id === "pha_toai" && chi % 3 === 1) st.flags = ["no-classical-source"]; // nhóm chi này hai phần mềm trùng nhau
       if (x.alt !== undefined && x.alt !== at[id]) st.altPalace = x.alt; // vị trí theo phái còn lại
       palaces[at[id]].stars.push(st);
     }
-    flags.push("brightness-toan-thu", "brightness-vn-single-source");
+    flags.push(o.brightness === "vn" ? "brightness-vn" : "brightness-toan-thu");
 
     // Tràng Sinh, đại vận, tiểu hạn, Tuần, Triệt (#24-#28)
     flag((dir === 1) !== male, "trang-sinh-direction-disputed");
