@@ -1,0 +1,5053 @@
+{
+ "pairs": [
+  {
+   "id": "tu_vi~ta-huu",
+   "major": "tu_vi",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tử Vi có Tả Hữu đi kèm giống một người đứng đầu có trợ lý đáng tin: việc điều phối trơn tru, người dưới sẵn lòng góp sức. Cần canh để không biến thành người chỉ ra lệnh mà ít tự xuống tay, hoặc để phụ tá quyết thay mình.",
+    "en": "Purple Star with Left Assistant/Right Assistant is like a leader with trusted aides: coordination runs smoothly and people pitch in willingly. Watch that you do not end up only giving orders, or letting your aides decide for you."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~xuong-khuc",
+   "major": "tu_vi",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Văn Xương, Văn Khúc làm Tử Vi nhã hơn: nói năng có chừng mực, thiên về chữ nghĩa, học hỏi và cách cư xử có văn hóa. Mặt cần canh là dễ nghĩ nhiều, đẹp lời hơn việc làm.",
+    "en": "Literary Brilliance/Literary Art refine Purple Star: measured speech, a liking for learning and cultured manners. Watch for overthinking, or fine words running ahead of action."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~khoi-viet",
+   "major": "tu_vi",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt thêm cho Tử Vi sự may mắn có quý nhân: hay gặp người lớn, người có vị thế sẵn lòng nâng đỡ lúc cần. Điều cần canh là đừng mặc định mình luôn được đỡ mà bỏ qua khâu tự chuẩn bị.",
+    "en": "Kui/Yue add helpful mentors to Purple Star: senior or well-placed people tend to lend a hand when needed. Do not assume help will always arrive and skip your own preparation."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~loc-ton",
+   "major": "tu_vi",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn đi với Tử Vi thiên về giữ nếp, tiền bạc và vị thế vững vàng từng bước hơn là bứt phá. Nếu quá giữ của thì dễ ngại mạo hiểm và hơi khép kín.",
+    "en": "Wealth Store with Purple Star favors steady, step-by-step stability in money and standing over breakthroughs. Holding on too tightly can make you wary of risk and a little closed."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~kinh-da",
+   "major": "tu_vi",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Tử Vi thêm cứng, gai và hay phải tự mình gánh quyết định khó. Có người coi đó là sức bền, nhưng dễ căng với người xung quanh nên cần học mềm lại lúc cần.",
+    "en": "Ram Blade/Spinning Top make Purple Star harder-edged and prone to shouldering tough decisions alone. Some read this as endurance, but friction with others grows, so practise softening when it counts."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~hoa-linh",
+   "major": "tu_vi",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa, Linh làm Tử Vi nóng và nhanh hơn: phản ứng tức thì, dám ra tay nhưng cũng dễ nổi nóng rồi nguội. Nên để một nhịp trước khi chốt các quyết định lớn.",
+    "en": "Huo/Ling make Purple Star hotter and faster: quick reactions and willingness to act, but also flare-ups that cool fast. Leave a beat before big decisions."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~khong-kiep",
+   "major": "tu_vi",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp đến với Tử Vi thường như phép thử với thứ mình tưởng chắc: danh vị hay kế hoạch có lúc phải bỏ đi làm lại. Mặt khác, nó cũng có thể đẩy bạn nghĩ khác lối cũ.",
+    "en": "Kong/Jie meeting Purple Star often test what you thought was solid: a title or plan may need to be dropped and rebuilt. It can also push you to think beyond the old path."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~ma",
+   "major": "tu_vi",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Tử Vi hay di chuyển, đi đây đó và phát triển nhờ ra ngoài. Cần canh để không bận rộn mà thiếu chỗ đứng cố định.",
+    "en": "Heavenly Horse sets Purple Star in motion: travel, change of place and growth by going outward. Watch that constant motion does not leave you without a fixed base."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~dao-hy",
+   "major": "tu_vi",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ cho Tử Vi nét duyên và dễ được quý mến trong quan hệ, có tin vui nhắc đến hôn nhân, mừng. Chuyện này tùy mỗi người; điều cần canh là đừng để chuyện tình cảm chiếm hết ưu tiên.",
+    "en": "Red Phoenix/Heavenly Joy lend Purple Star charm and warmth in relationships, with talk of happy occasions. How this plays out varies; do not let romance crowd out other priorities."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~hoa-quyen",
+   "major": "tu_vi",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Tử Vi hóa Quyền là quyền lực được củng cố gấp đôi: tiếng nói có sức nặng, hay nắm việc lớn. Dễ thành áp đặt nếu không lắng nghe.",
+    "en": "Purple Star transformed to Quan doubles authority: your word carries weight and you take on big matters. It can become overbearing if you stop listening."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tu_vi~hoa-khoa",
+   "major": "tu_vi",
+   "group": "hoa-khoa",
+   "text": {
+    "vi": "Tử Vi hóa Khoa là uy quyền đi cùng danh tiếng tử tế, được tôn trọng nhờ cách làm đúng mực và hiểu biết. Mặt cần canh là dễ nặng giữ thể diện.",
+    "en": "Purple Star transformed to Ke pairs authority with a good name, respected for proper conduct and knowledge. Watch an excess of concern with face."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~ta-huu",
+   "major": "thien_co",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Thiên Cơ có Tả Hữu như một nhà mưu sĩ có đội: ý tưởng tốt được người bên cạnh giúp thực thi, mạng lưới giúp mở lối. Cần canh bàn nhiều mà người hỗ trợ không rõ vai nên dễ lan man.",
+    "en": "Heavenly Secret with Zuo/You is a strategist with a team: good ideas get executed and your network opens paths. Watch for too much discussion and unclear roles that leave things rambling."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~xuong-khuc",
+   "major": "thien_co",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thiên Cơ sắc sảo về chữ nghĩa: học nhanh, viết hoặc phân tích khéo. Dễ nghĩ nhiều, đa tài mà chưa chọn một hướng nên cần chốt mục tiêu.",
+    "en": "Chang/Qu sharpen Heavenly Secret's mind for words: quick study, fluent writing or analysis. Overthinking and many talents without one chosen direction are the trap, so pick a goal."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~khoi-viet",
+   "major": "thien_co",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Thiên Cơ gặp người chỉ điểm đúng lúc: một câu góp ý của người lớn có thể mở hướng đi. Nên tự kiểm chứng thông tin thay vì phó mặc.",
+    "en": "Kui/Yue give Heavenly Secret timely tips: one word from a senior can open a path. Verify information yourself rather than leaving it all to them."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~loc-ton",
+   "major": "thien_co",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thiên Cơ thực tế hơn: mưu tính gắn với tiền và cái giữ được, bớt viển vông. Có thể thành thận trọng quá và bỏ lỡ cơ hội cần linh hoạt.",
+    "en": "Wealth Store grounds Heavenly Secret: planning ties to money and what can be kept, less airy. It can tip into excess caution and missing chances that need flexibility."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~kinh-da",
+   "major": "thien_co",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm đầu óc Thiên Cơ căng: hay lo, tính toán dày, có lúc chần chừ hoặc nóng nảy. Cần ngủ đủ, tránh xoáy một ý quá lâu.",
+    "en": "Qing/Tuo tense up Heavenly Secret's mind: worry, heavy calculation, alternating hesitation and impatience. Rest well and avoid circling one idea for too long."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~hoa-linh",
+   "major": "thien_co",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thiên Cơ nảy ý nhanh và hành động bốc đồng; ý hay đến bất ngờ nhưng cũng dễ đổi ý. Hãy ghi lại ý và chờ qua đêm rồi hẵng làm.",
+    "en": "Huo/Ling make Heavenly Secret spark ideas fast and act on impulse; brilliant bursts but also reversals. Write ideas down and sleep on them before acting."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~khong-kiep",
+   "major": "thien_co",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thiên Cơ có lối nghĩ lạ, hợp những việc sáng tạo hoặc triết lý. Kế hoạch dễ bị đứt hoặc đổi giữa chừng, nên chia nhỏ bước.",
+    "en": "Kong/Jie give Heavenly Secret unusual thinking, suited to creative or philosophical work. Plans may break or shift midway, so work in small steps."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~ma",
+   "major": "thien_co",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã đưa Thiên Cơ ra ngoài: nhiều ý tưởng gắn với đi lại, thay đổi nơi làm, đa dạng nghề. Cần canh để ý tưởng không nhảy cóc mà thiếu chiều sâu.",
+    "en": "Heavenly Horse takes Heavenly Secret outward: ideas tied to travel, moving jobs, varied careers. Guard against hopping around without depth."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~dao-hy",
+   "major": "thien_co",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thiên Cơ mềm và dễ mến, giỏi nói chuyện nhẹ nhàng. Tình cảm dễ đổi ý vì cứ suy tính, cần nói rõ điều mình muốn.",
+    "en": "Red Phoenix/Heavenly Joy soften Heavenly Secret, making it likeable and a gentle talker. Feelings can waver through overanalysis, so say plainly what you want."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~hoa-loc",
+   "major": "thien_co",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Thiên Cơ hóa Lộc là mưu trí sinh lợi: ý tưởng, kỹ năng đổi ra thu nhập, cơ hội đến qua người quen. Nên giữ mục tiêu rõ để lộc không tản.",
+    "en": "Heavenly Secret transformed to Lu turns wit into income: ideas and skills convert to earnings, chances via contacts. Keep goals clear so it does not scatter."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~hoa-quyen",
+   "major": "thien_co",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Thiên Cơ hóa Quyền là trí óc có quyền chủ trì: hay giữ vai điều phối, kế hoạch hay lên chiến lược. Dễ thành người can thiệp quá nhiều vào cách người khác làm.",
+    "en": "Heavenly Secret transformed to Quan gives the mind the lead: you coordinate and plan strategy. You may over-interfere in how others work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~hoa-khoa",
+   "major": "thien_co",
+   "group": "hoa-khoa",
+   "text": {
+    "vi": "Thiên Cơ hóa Khoa thiên về học, nghiên cứu và lời khuyên có cơ sở. Có thể hay lý thuyết hơn thực hành, cần thử việc thật.",
+    "en": "Heavenly Secret transformed to Ke leans to study, research and well-grounded advice. May lean theory over practice; try real work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_co~hoa-ky",
+   "major": "thien_co",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Thiên Cơ hóa Kỵ là suy nghĩ dễ xoáy: lo xa, mất ngủ, quyết định bị rối vì nghĩ nhiều. Hợp việc cần tỉ mỉ nhưng cần cách xả căng thẳng, và chốt việc bằng deadline.",
+    "en": "Heavenly Secret transformed to Ji means a mind that spirals: worry, restless nights, decisions tangled by overthinking. It suits detailed work but needs a way to vent stress and deadlines to close decisions."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~ta-huu",
+   "major": "thai_duong",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thái Dương có thêm người sẵn lòng đứng cạnh: hoạt động công khai, nhóm hay giúp. Dễ ôm quá nhiều việc vì ai cũng nhờ, cần biết từ chối.",
+    "en": "Zuo/You give Sun people ready to stand beside it: public activity and willing teams. You may take on too much because everyone asks; learn to decline."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~xuong-khuc",
+   "major": "thai_duong",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thái Dương thêm vẻ sáng sủa, hợp giảng dạy, diễn thuyết, viết lách. Sáng quá thì dễ muốn gây ấn tượng bằng chữ nghĩa.",
+    "en": "Chang/Qu add polish to Sun, suiting teaching, speaking and writing. Too bright and you may try to impress with words."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~khoi-viet",
+   "major": "thai_duong",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt đưa quý nhân đến cho Thái Dương, nhất là người lớn tuổi hay người có vị trí; danh tiếng dễ lan. Nên chủ động cảm ơn và giữ quan hệ.",
+    "en": "Kui/Yue bring benefactors to Sun, especially elders or people with standing; reputation travels. Thank them and keep up the relationship."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~loc-ton",
+   "major": "thai_duong",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thái Dương hào phóng mà có chừng mực: cho đi nhưng vẫn giữ. Nếu Thái Dương hãm, lộc nhỏ giọt và cần lao động bền.",
+    "en": "Wealth Store makes Sun generous but measured: it gives while still keeping. If Sun is dim, income trickles and needs steady work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~kinh-da",
+   "major": "thai_duong",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm ánh sáng Thái Dương gắt hơn: nói thẳng, dễ va chạm với người trên hoặc cha, thầy. Hợp việc cần cứng cỏi; cần chọn lời.",
+    "en": "Qing/Tuo make Sun's light harsher: blunt, prone to clashes with superiors or father figures. Fine for tough work; choose words."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~hoa-linh",
+   "major": "thai_duong",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thái Dương như lửa thêm gió: nhiệt huyết, nóng, dễ bốc rồi ngưng. Cần canh sức khỏe mắt, thức khuya, nóng trong.",
+    "en": "Huo/Ling feed Sun like wind to fire: zeal and heat that flares and stops. Mind eyes, late nights and overheating."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~khong-kiep",
+   "major": "thai_duong",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thái Dương mờ đi trong mắt người khác, công sức ít được ghi nhận, hoặc phải tự thân vận động. Nhiều người dùng đó làm lý do bỏ danh để làm việc thật.",
+    "en": "Kong/Jie dim Sun in others' eyes: effort goes unrecognised or you must self-start. Many use it to drop the pursuit of name and do real work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~ma",
+   "major": "thai_duong",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thái Dương hoạt động ngoài, đi đây đi đó, hợp việc đối ngoại hoặc xa nhà. Danh tiếng đến khi ra ngoài; cần giữ nền ở gốc.",
+    "en": "Heavenly Horse sends Sun outward, suiting outreach or work away from home. Fame comes by going out; keep a base."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~dao-hy",
+   "major": "thai_duong",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thái Dương tươi, dễ mến và có sức hút ở đám đông. Mừng vui hay đến, nên cẩn thận chuyện thị phi tình cảm.",
+    "en": "Red Phoenix/Heavenly Joy make Sun cheerful and likeable in crowds. Joy comes easily; mind romantic gossip."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~hoa-loc",
+   "major": "thai_duong",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Thái Dương hóa Lộc là rộng rãi sinh lợi, tiền đến qua danh tiếng và việc công khai. Hay chi cho người khác, cần ngân sách riêng.",
+    "en": "Sun transformed to Lu brings income from reputation and public work. You spend on others, so keep a personal budget."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~hoa-quyen",
+   "major": "thai_duong",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Thái Dương hóa Quyền là có tiếng nói và uy tín công khai, hay đứng mũi chịu sào. Dễ nhận trách nhiệm quá sức vì sĩ diện.",
+    "en": "Sun transformed to Quan gives voice and public standing, often at the front. You may over-commit out of pride."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_duong~hoa-ky",
+   "major": "thai_duong",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Thái Dương hóa Kỵ là danh tiếng hay bị hiểu sai, công sức bị lơ hoặc phải chịu áp lực với người trên, cha. Thông tin minh bạch và ghi nhận bằng văn bản giúp ích.",
+    "en": "Sun transformed to Ji means reputation can be misread, credit overlooked, or pressure from superiors or father. Transparency and written records help."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~ta-huu",
+   "major": "vu_khuc",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Vũ Khúc có người phụ giữ tiền và việc: đối tác tin cậy, đội làm việc khớp. Cần rõ ràng sổ sách và phân quyền, tránh nhờ vả tiền bạc mơ hồ.",
+    "en": "Zuo/You give Martial Star helpers for money and work: reliable partners, a tight team. Keep accounts and authority clear; avoid vague money favours."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~xuong-khuc",
+   "major": "vu_khuc",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Vũ Khúc mềm bớt: biết viết, tính toán có hệ thống, giao tiếp giỏi hơn trong công việc tài chính. Cần canh để không ham thể hiện mà bỏ thực chất.",
+    "en": "Chang/Qu soften Martial Star: systematic writing and calculation, better communication in finance. Do not trade substance for show."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~khoi-viet",
+   "major": "vu_khuc",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt giúp Vũ Khúc có quý nhân về tiền bạc và nghề: người dẫn mối, người bảo lãnh. Vẫn nên tự kiểm tra hợp đồng.",
+    "en": "Kui/Yue give Martial Star sponsors in money and career: introducers and guarantors. Still check contracts yourself."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~loc-ton",
+   "major": "vu_khuc",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn đi với Vũ Khúc là tổ hợp chuyên giữ tiền: tích lũy đều, chi tiêu có kế hoạch. Có thể tiết kiệm quá và ngại đầu tư đáng làm.",
+    "en": "Wealth Store with Martial Star is a money-keeping pair: steady saving, planned spending. You may be too thrifty and shy from worthwhile investment."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~kinh-da",
+   "major": "vu_khuc",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Vũ Khúc thêm sức quyết đoán và cứng, hợp nghề kỹ thuật, kim loại, cạnh tranh. Dễ cô lập hoặc va chạm; cần cẩn thận dụng cụ và tranh chấp tiền.",
+    "en": "Qing/Tuo add decisiveness and hardness to Martial Star, fitting technical, metal or competitive work. Isolation and clashes follow; mind tools and money disputes."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~hoa-linh",
+   "major": "vu_khuc",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Vũ Khúc nhanh và nóng: ra quyết định gấp, kiếm tiền theo nước rút. Nóng vội dễ chốt giá hay hợp đồng sai.",
+    "en": "Huo/Ling make Martial Star fast and hot: urgent decisions, sprint-style earning. Haste can mean bad prices or contracts."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~khong-kiep",
+   "major": "vu_khuc",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp với Vũ Khúc là cặp hay bị nhắc về chuyện tiền: có lúc vào nhanh ra nhanh, kế hoạch đổ vỡ. Nên giữ quỹ dự phòng và tránh đặt cược hết.",
+    "en": "Kong/Jie with Martial Star are often cited on money: fast in, fast out, plans collapsing. Keep a reserve and avoid all-in bets."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~ma",
+   "major": "vu_khuc",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Vũ Khúc tiền lưu thông: buôn bán, vận chuyển, xuất khẩu hay đi lại làm ăn. Cần dòng tiền rõ và không rải quá nhiều.",
+    "en": "Heavenly Horse makes Martial Star's money circulate: trade, logistics, export or travel for business. Keep cash flow clear and avoid spreading thin."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~dao-hy",
+   "major": "vu_khuc",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Vũ Khúc bớt khô, dễ mến hơn trong quan hệ. Có nguồn tiền từ chuyện vui, nhưng cần cân đối chi tiêu cho tình cảm.",
+    "en": "Red Phoenix/Heavenly Joy warm up Martial Star, more likeable. Money may come from happy events; balance spending on relationships."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~hoa-loc",
+   "major": "vu_khuc",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Vũ Khúc hóa Lộc là tài lộc cụ thể: lương, kinh doanh, đầu tư có kết quả. Ham làm giàu nhanh dễ hụt, nên giữ kỷ luật.",
+    "en": "Martial Star transformed to Lu is concrete wealth: pay, business or investment that works. Get-rich-quick urges backfire; keep discipline."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~hoa-quyen",
+   "major": "vu_khuc",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Vũ Khúc hóa Quyền là quyền điều hành tiền bạc, quyết đoán trong kinh doanh. Dễ cứng nhắc, cần nghe góp ý.",
+    "en": "Martial Star transformed to Quan gives command of money, decisive in business. Rigidity is the risk; hear advice."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~hoa-khoa",
+   "major": "vu_khuc",
+   "group": "hoa-khoa",
+   "text": {
+    "vi": "Vũ Khúc hóa Khoa là tài chính có chuyên môn, uy tín tốt; hợp kế toán, tư vấn, quản lý. Nhưng chắc tay đôi khi chậm.",
+    "en": "Martial Star transformed to Ke is financial expertise and good credibility, suited to accounting, advice, management. Careful sometimes means slow."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "vu_khuc~hoa-ky",
+   "major": "vu_khuc",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Vũ Khúc hóa Kỵ là chuyện tiền dễ vướng: nợ, tranh chấp, hụt vốn hoặc áp lực tài chính. Nên minh bạch giấy tờ, không vay quá khả năng.",
+    "en": "Martial Star transformed to Ji makes money matters sticky: debt, disputes, shortfalls or pressure. Keep paperwork clean and borrow within means."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~ta-huu",
+   "major": "thien_dong",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thiên Đồng thêm người quý, cuộc sống thoải mái nhờ người xung quanh. Dễ ỷ lại và ngại tự đứng ra gánh việc.",
+    "en": "Zuo/You give Heavenly Unity kind people and an easy life through others. Beware leaning on them and avoiding responsibility."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~xuong-khuc",
+   "major": "thien_dong",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thiên Đồng mềm mại, thích nghệ thuật, nhạc, văn thơ. Hơi mơ mộng, cần bước vào việc cụ thể.",
+    "en": "Chang/Qu give Heavenly Unity a soft artistic bent: music, writing, poetry. Slightly dreamy; step into concrete work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~khoi-viet",
+   "major": "thien_dong",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Thiên Đồng được quý nhân nhẹ nhàng nâng đỡ, ít phải tranh đua. Cần canh để không quá thụ động.",
+    "en": "Kui/Yue let Heavenly Unity be quietly helped, little need to compete. Watch for passivity."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~loc-ton",
+   "major": "thien_dong",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thiên Đồng sống ổn, cái ăn cái mặc đủ đầy, thích tận hưởng vừa phải. Dễ an phận nên ít phấn đấu.",
+    "en": "Wealth Store gives Heavenly Unity a comfortable life and moderate enjoyment. Content-ness can reduce drive."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~kinh-da",
+   "major": "thien_dong",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Thiên Đồng bớt êm: bị khuấy đời sống thoải mái, phải làm việc hoặc chịu va chạm. Cách này khiến người tập cứng cỏi hơn.",
+    "en": "Qing/Tuo disturb Heavenly Unity's ease: forced into effort or friction. It can make you tougher."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~hoa-linh",
+   "major": "thien_dong",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thiên Đồng bất chợt nóng: hiền nhưng khi bị chạm thì phản ứng gắt. Nên có thói quen xả stress đều.",
+    "en": "Huo/Ling give Heavenly Unity sudden heat: mild until touched, then sharp. Build a regular stress outlet."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~khong-kiep",
+   "major": "thien_dong",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thiên Đồng ít được hưởng hơn, hay phải tự thay đổi lối sống, nhưng có nghiêng về tinh thần, tâm linh. Một số người coi là con đường tự lập.",
+    "en": "Kong/Jie leave Heavenly Unity with less comfort, forcing lifestyle changes, but lean toward the spiritual. Some see it as a path to self-reliance."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~ma",
+   "major": "thien_dong",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thiên Đồng thích đi chơi, du lịch, đổi chỗ. Hay xê dịch nhưng vui vẻ; cần canh chi tiêu cho hưởng thụ.",
+    "en": "Heavenly Horse gives Heavenly Unity a love of travel and change, cheerful on the move. Watch spending on enjoyment."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~dao-hy",
+   "major": "thien_dong",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thiên Đồng ngọt ngào, dễ được yêu mến, nhiều chuyện vui. Dễ mềm lòng và đặt nhu cầu mình sau người.",
+    "en": "Red Phoenix/Heavenly Joy make Heavenly Unity sweet and loved, with happy events. Soft-hearted and may put your own needs last."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~hoa-loc",
+   "major": "thien_dong",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Thiên Đồng hóa Lộc là phúc nhẹ và hưởng thụ: có lộc ăn uống, quan hệ dễ chịu. Ham thoải mái nên dễ chi nhiều.",
+    "en": "Heavenly Unity transformed to Lu is gentle fortune and enjoyment: good food and easy relationships. Fondness for comfort can mean spending."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_dong~hoa-quyen",
+   "major": "thien_dong",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Thiên Đồng hóa Quyền là mềm mà có chính kiến, ít nói nhưng giữ được ý. Dễ cố chấp trong im lặng.",
+    "en": "Heavenly Unity transformed to Quan is gentle with opinions, quiet but firm. Silent stubbornness is the risk."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~ta-huu",
+   "major": "liem_trinh",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Liêm Trinh bớt đơn độc: có người trung thành và đồng đội giúp kiềm cái tôi. Cần canh để mối quen biết không lẫn tình-việc.",
+    "en": "Zuo/You make Upright Star less lonely: loyal people help temper pride. Keep contacts from blurring work and romance."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~xuong-khuc",
+   "major": "liem_trinh",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Liêm Trinh tinh tế, giỏi trình bày, hợp văn phòng, pháp lý, nghệ thuật. Sức hút tăng nhưng dễ nghĩ nhiều chuyện tình.",
+    "en": "Chang/Qu refine Upright Star: polished presentation, suited to office, legal or arts work. Charm rises, as does romantic overthinking."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~khoi-viet",
+   "major": "liem_trinh",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt đưa quý nhân đến Liêm Trinh, nhất là trong công việc có quy tắc. Đừng dựa vào quan hệ mà bỏ nguyên tắc.",
+    "en": "Kui/Yue bring mentors to Upright Star, mostly in rule-bound work. Do not trade principles for connections."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~loc-ton",
+   "major": "liem_trinh",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Liêm Trinh cẩn thận chuyện tiền, giữ nguyên tắc rõ. Có thể kỹ quá nên chậm cơ hội.",
+    "en": "Wealth Store makes Upright Star careful with money and clear on rules. May be too cautious and slow to seize chances."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~kinh-da",
+   "major": "liem_trinh",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Liêm Trinh gắt và thẳng, dễ bị cuốn vào xung đột, kiện tụng hoặc áp lực. Cần giữ đúng luật và nghỉ ngơi.",
+    "en": "Qing/Tuo make Upright Star sharp and blunt, prone to conflict, lawsuits or pressure. Follow rules and rest."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~hoa-linh",
+   "major": "liem_trinh",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Liêm Trinh nóng hơn, quyết liệt và hay bốc đồng. Tính khí khó lường; nên chờ hạ nhiệt rồi hẵng đáp.",
+    "en": "Huo/Ling heat up Upright Star: intense and impulsive. Temper is hard to predict; cool off before replying."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~khong-kiep",
+   "major": "liem_trinh",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Liêm Trinh nhạt tham vọng hoặc đổi hướng giữa chừng. Có thể là dịp tách khỏi ham muốn cũ; cần mục tiêu thay thế.",
+    "en": "Kong/Jie fade Upright Star's ambition or redirect it midway. It can be a chance to release old wants; set a replacement goal."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~ma",
+   "major": "liem_trinh",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Liêm Trinh năng động, hợp việc di chuyển, đối ngoại. Tình cảm ở xa hoặc hay đổi nơi; cần cam kết rõ.",
+    "en": "Heavenly Horse makes Upright Star mobile, suited to outreach. Relationships at a distance or shifting; make commitments clear."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~dao-hy",
+   "major": "liem_trinh",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Liêm Trinh vốn đã có sức hút thêm nổi, nhiều đào hoa. Cần phân biệt thích và nghiêm túc, tránh rắc rối quan hệ.",
+    "en": "Red Phoenix/Heavenly Joy amplify Upright Star's charm with romance. Distinguish crush from commitment to avoid tangles."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~hoa-loc",
+   "major": "liem_trinh",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Liêm Trinh hóa Lộc là sức hút sinh lợi: quan hệ, tiếng tăm mang lại cơ hội. Cần giữ ranh giới.",
+    "en": "Upright Star transformed to Lu turns charm into gain: relationships and reputation bring chances. Hold boundaries."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "liem_trinh~hoa-ky",
+   "major": "liem_trinh",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Liêm Trinh hóa Kỵ là cảm xúc và tham vọng dễ rối, khó nói ra, vướng giấy tờ hay chuyện tình. Nên gọi tên cảm xúc và tìm người đáng tin chia sẻ.",
+    "en": "Upright Star transformed to Ji tangles emotions and ambition, hard to voice, tied to paperwork or love. Name feelings and share with someone trustworthy."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~ta-huu",
+   "major": "thien_phu",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thiên Phủ như kho có người coi: giữ của vững, có người phụ quản lý. Hợp quản trị, gia đình lớn; cần tránh bao bọc quá.",
+    "en": "Zuo/You give Southern Emperor a storehouse with keepers: steady holdings and managers. Good for administration and large families; avoid overprotecting."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~xuong-khuc",
+   "major": "thien_phu",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thiên Phủ nho nhã, có học và hay đọc. Quản lý kiểu có văn hóa; dễ thận trọng và chậm quyết.",
+    "en": "Chang/Qu give Southern Emperor a scholarly polish. Cultured management; may be slow to decide."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~khoi-viet",
+   "major": "thien_phu",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt đưa người đỡ đầu đến Thiên Phủ, giúp ổn định nghề và tài sản. Nên giữ vai trò chủ động chứ đừng chỉ đợi.",
+    "en": "Kui/Yue send patrons to Southern Emperor, steadying career and assets. Stay active, do not just wait."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~loc-ton",
+   "major": "thien_phu",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn và Thiên Phủ gặp nhau là cặp giữ của kinh điển: tích lũy bền, sống chắc. Dễ bảo thủ, ngại thay đổi và đầu tư mới.",
+    "en": "Wealth Store and Southern Emperor are the classic saving pair: lasting accumulation and solid living. Can turn conservative and resist change or new ventures."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~kinh-da",
+   "major": "thien_phu",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Thiên Phủ gặp trở ngại cho sự yên ổn, phải tính toán và giữ của cẩn thận. Có người coi là rèn tính cứng cáp.",
+    "en": "Qing/Tuo disturb Southern Emperor's calm, requiring careful budgeting. Some see it as training toughness."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~hoa-linh",
+   "major": "thien_phu",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thiên Phủ bớt điềm tĩnh, thi thoảng nóng ruột chuyện tiền hay nhà cửa. Cần dự phòng và không chi theo cảm xúc.",
+    "en": "Huo/Ling reduce Southern Emperor's calm, with occasional edginess about money or home. Keep reserves and avoid emotional spending."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~khong-kiep",
+   "major": "thien_phu",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thiên Phủ lo hao hụt, kho dễ có kẽ hở. Thiên Phủ vốn biết giữ nên thường nhẹ hơn các sao khác; nên bảo hiểm và ghi chép.",
+    "en": "Kong/Jie make Southern Emperor fear leakage. Since Southern Emperor holds well, impact is often milder than for others; insure and keep records."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~ma",
+   "major": "thien_phu",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thiên Phủ có tài sản lưu thông: bất động sản, hàng hóa, đầu tư di chuyển. Cần quản lý để không chạy theo cơ hội.",
+    "en": "Heavenly Horse makes Southern Emperor's assets circulate: property, goods, mobile investments. Manage so you do not chase chances."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_phu~dao-hy",
+   "major": "thien_phu",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thiên Phủ ấm áp, gia đình vui, duyên đẹp. Dễ cầu toàn trong tình cảm.",
+    "en": "Red Phoenix/Heavenly Joy warm Southern Emperor: cheerful family and good affinities. Perfectionism in love."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~ta-huu",
+   "major": "thai_am",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thái Âm có người phụ nữ hay bạn tâm giao giúp: được sẻ chia, hỗ trợ bền. Cần canh thói nhờ cậy tình cảm.",
+    "en": "Zuo/You give Moon confidants and women helpers; lasting support. Watch emotional dependence."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~xuong-khuc",
+   "major": "thai_am",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thái Âm nên thơ, nhạy cảm, hợp nghệ thuật, viết, thiết kế. Có lúc đa cảm quá, hãy tìm lối thể hiện.",
+    "en": "Chang/Qu make Moon poetic and sensitive, suited to arts, writing, design. Sometimes over-feeling; find an outlet."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~khoi-viet",
+   "major": "thai_am",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt giúp Thái Âm gặp người nâng đỡ trong âm thầm. Hãy nói điều mình cần thay vì chờ được hiểu.",
+    "en": "Kui/Yue help Moon find quiet backers. Say what you need rather than hoping to be guessed."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~loc-ton",
+   "major": "thai_am",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thái Âm giỏi tích lũy kín đáo, cuối tháng vẫn dư. Dễ giữ tiền theo cảm xúc, tiết kiệm vì sợ.",
+    "en": "Wealth Store makes Moon quietly good at saving. Saving may stem from anxiety."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~kinh-da",
+   "major": "thai_am",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Thái Âm thêm áp lực nội tâm, dễ trằn trọc, lo thầm. Cần thói quen thư giãn và người để tâm sự.",
+    "en": "Qing/Tuo add inner pressure to Moon: restless, quiet worry. Build relaxation habits and a confidant."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~hoa-linh",
+   "major": "thai_am",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thái Âm mất yên: cảm xúc bất ngờ, dễ nổi cơn rồi hối. Nên tránh đưa ra quyết định lúc mệt hay đêm khuya.",
+    "en": "Huo/Ling unsettle Moon: sudden emotions, outburst then regret. Avoid decisions when tired or late at night."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~khong-kiep",
+   "major": "thai_am",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thái Âm dễ cảm thấy trống, hoặc quan hệ thân biến động. Cũng thúc đẩy đời sống nội tâm, thiền, nghệ thuật. Nên có thói quen chăm bản thân.",
+    "en": "Kong/Jie leave Moon feeling hollow or close ties shifting; it also drives inner life, meditation, art. Build self-care habits."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~ma",
+   "major": "thai_am",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thái Âm hay xa nhà, đi làm hoặc học ở nơi xa; tình cảm có lúc cách biệt. Giữ liên lạc đều.",
+    "en": "Heavenly Horse sends Moon away: work or study elsewhere, relationships sometimes distant. Keep in regular touch."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~dao-hy",
+   "major": "thai_am",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thái Âm dịu dàng quyến rũ, lãng mạn. Dễ thích thầm hoặc mơ mộng; nên rõ ràng.",
+    "en": "Red Phoenix/Heavenly Joy make Moon tender and charming, romantic. Prone to quiet crushes; be clear."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~hoa-loc",
+   "major": "thai_am",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Thái Âm hóa Lộc là tiền tích bền, bất động sản, lộc từ phụ nữ hay việc kín đáo. Ham giữ nên dễ ngại chi.",
+    "en": "Moon transformed to Lu is lasting saved wealth, property, income through women or discreet work. May be too reluctant to spend."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~hoa-quyen",
+   "major": "thai_am",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Thái Âm hóa Quyền là sự mềm mà có quyền: quản lý tinh tế, nắm tài chính. Dễ kiểm soát âm thầm.",
+    "en": "Moon transformed to Quan is soft authority: delicate management, control of finances. Quiet control tendency."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~hoa-khoa",
+   "major": "thai_am",
+   "group": "hoa-khoa",
+   "text": {
+    "vi": "Thái Âm hóa Khoa là nhã nhặn, danh tiếng nhẹ nhàng, hợp học thuật, nghệ thuật. Hơi tự ti, nên mạnh dạn.",
+    "en": "Moon transformed to Ke is graceful, with gentle repute, suited to scholarship and art. Slightly shy; be bold."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thai_am~hoa-ky",
+   "major": "thai_am",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Thái Âm hóa Kỵ là cảm xúc nặng, hay lo, ảnh hưởng giấc ngủ, tiền cố định hay vướng. Gọi tên cảm xúc, ngủ đúng giờ và chia sẻ giúp nhẹ.",
+    "en": "Moon transformed to Ji weighs on emotions, worry, sleep, fixed assets. Name feelings, sleep on time, share."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~ta-huu",
+   "major": "tham_lang",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Tham Lang có người đỡ và mở quan hệ: nhiều mối, giao tiếp rộng. Cần canh ham muốn lan quá nhiều hướng.",
+    "en": "Zuo/You give Greedy Wolf helpers and wider networks. Watch desires spreading in too many directions."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~xuong-khuc",
+   "major": "tham_lang",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Tham Lang đẹp lời, hợp nghệ thuật, biểu diễn, thiết kế. Sức hút tăng; nên phân biệt vui và nghiêm túc.",
+    "en": "Chang/Qu make Greedy Wolf eloquent, suited to performance, design and arts. Charm rises; separate fun from commitment."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~khoi-viet",
+   "major": "tham_lang",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt giúp Tham Lang gặp quý nhân giữa nhiều cơ hội, được chỉ điểm. Đừng để quý nhân thành chỗ dựa cho việc dễ dãi.",
+    "en": "Kui/Yue help Greedy Wolf meet mentors among many opportunities. Do not use them to justify shortcuts."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~loc-ton",
+   "major": "tham_lang",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn kìm Tham Lang thực tế hơn: ham muốn gắn với việc kiếm và giữ tiền. Dễ nghiêng sang tích lũy vì ham.",
+    "en": "Wealth Store makes Greedy Wolf practical: desire tied to earning and keeping. May drift toward hoarding."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~kinh-da",
+   "major": "tham_lang",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Tham Lang thêm hiếu thắng và bốc, hay vướng cám dỗ, cờ bạc hay quan hệ rối. Cần đặt giới hạn trước.",
+    "en": "Qing/Tuo make Greedy Wolf combative, tangled in temptation, gambling or messy relationships. Set limits in advance."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~hoa-linh",
+   "major": "tham_lang",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh với Tham Lang là cặp 'Hỏa Tham, Linh Tham' nổi tiếng: nếu đúng chỗ thì bứt phá bất ngờ, nhưng khi sai chỗ thì tay trắng nhanh. Nên có kế hoạch rút lui.",
+    "en": "Huo/Ling with Greedy Wolf is the famed 'Huo/Ling Tan': a sudden breakthrough in the right spot, a quick loss in the wrong one. Plan an exit."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~khong-kiep",
+   "major": "tham_lang",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp kiềm bớt ham muốn của Tham Lang, dễ buông hoặc đổi mê. Có khi là bước thoát ra khỏi thói quen cũ.",
+    "en": "Kong/Jie temper Greedy Wolf's cravings, easing release or changing obsessions. Sometimes a step out of old habits."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~ma",
+   "major": "tham_lang",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Tham Lang di chuyển nhiều, trải nghiệm, đổi nghề. Rộng nhưng khó sâu; chọn một hướng.",
+    "en": "Heavenly Horse sends Greedy Wolf roaming: experience, job change. Broad but shallow; pick one direction."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~dao-hy",
+   "major": "tham_lang",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Tham Lang đào hoa thêm mạnh, nhiều duyên. Nên rõ ràng và tôn trọng người, nhất là khi đã có gia đình.",
+    "en": "Red Phoenix/Heavenly Joy amplify Greedy Wolf's romance, many affinities. Be clear and respectful, especially in committed ties."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~hoa-loc",
+   "major": "tham_lang",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Tham Lang hóa Lộc là ham muốn thành lợi, quan hệ, ăn nói mang lại tiền. Dễ mua vui nhiều, giữ ngân sách.",
+    "en": "Greedy Wolf transformed to Lu turns desire into gain through networks and talk. Mind pleasure spending."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~hoa-quyen",
+   "major": "tham_lang",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Tham Lang hóa Quyền là sức hút có quyền lực, hay đứng đầu nhóm theo cách cá nhân. Dễ thao túng nếu thiếu chính trực.",
+    "en": "Greedy Wolf transformed to Quan is charisma with authority, leading by personality. Can manipulate if integrity slips."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "tham_lang~hoa-ky",
+   "major": "tham_lang",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Tham Lang hóa Kỵ là ham muốn bị vướng: muốn mà khó được, hay thấy thiếu. Nên xác định điều mình thật cần.",
+    "en": "Greedy Wolf transformed to Ji is desire blocked: wanting without getting, feeling short. Clarify what you truly need."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~ta-huu",
+   "major": "cu_mon",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Cự Môn có người nói giúp và trung gian, bớt hiểu lầm. Có thể lan tin; chọn người cẩn thận.",
+    "en": "Zuo/You give Giant Gate people who speak for you, fewer misunderstandings. Gossip may spread; choose carefully."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~xuong-khuc",
+   "major": "cu_mon",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Cự Môn miệng lưỡi có học: lập luận, giảng, viết sắc. Nên chọn dùng vào chuyện hợp lý hơn là cãi.",
+    "en": "Chang/Qu give Giant Gate an educated tongue: reasoning, teaching, writing. Apply it to constructive debate over quarrels."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~khoi-viet",
+   "major": "cu_mon",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Cự Môn nhờ người đỡ lời, giải rắc rối. Chữ tín vẫn là chính.",
+    "en": "Kui/Yue let someone speak for Giant Gate and untangle disputes. Reliability still matters most."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~loc-ton",
+   "major": "cu_mon",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Cự Môn kiếm tiền bằng lời, kỹ năng. Có thể thận trọng quá, hay nghi ngờ.",
+    "en": "Wealth Store makes Giant Gate earn by words and skills. May be overcautious and suspicious."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~kinh-da",
+   "major": "cu_mon",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Cự Môn lời gắt, khẩu nghiệp, dễ thị phi, kiện tụng. Nên viết ra thay vì nói khi nóng, nhờ người trung gian.",
+    "en": "Qing/Tuo sharpen Giant Gate's words: harsh talk, gossip, disputes. Write instead of speaking when heated, use a mediator."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~hoa-linh",
+   "major": "cu_mon",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Cự Môn nói nhanh và nóng, dễ buột miệng. Học cách dừng một nhịp trước khi gửi tin.",
+    "en": "Huo/Ling make Giant Gate talk fast and hot, blurting. Learn to pause before sending."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~khong-kiep",
+   "major": "cu_mon",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Cự Môn có lúc thấy lời nói như vô ích, hoặc biến thành triết lý, tâm linh. Hợp nghiên cứu độc lập.",
+    "en": "Kong/Jie make Giant Gate feel words are futile, or turn toward philosophy. Good for independent research."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~ma",
+   "major": "cu_mon",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Cự Môn nói nhiều nơi, hợp bán hàng, dịch, truyền thông. Cần giữ cam kết.",
+    "en": "Heavenly Horse spreads Giant Gate's words: sales, translation, media. Keep your commitments."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~dao-hy",
+   "major": "cu_mon",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Cự Môn dịu bớt, lời ngọt và duyên. Cần tránh hứa nhiều.",
+    "en": "Red Phoenix/Heavenly Joy soften Giant Gate, sweet and charming talk. Avoid over-promising."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~hoa-loc",
+   "major": "cu_mon",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Cự Môn hóa Lộc là tiền từ lời nói: giảng dạy, môi giới, bán hàng, luật. Dễ nói quá nên cẩn trọng cam kết.",
+    "en": "Giant Gate transformed to Lu earns from speech: teaching, brokerage, sales, law. Watch overstating."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~hoa-quyen",
+   "major": "cu_mon",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Cự Môn hóa Quyền là lời có sức nặng, lập luận mạnh, hợp tranh luận, luật. Dễ thành tranh cãi.",
+    "en": "Giant Gate transformed to Quan gives weighty words and strong argument. Can turn into quarrels."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "cu_mon~hoa-ky",
+   "major": "cu_mon",
+   "group": "hoa-ky",
+   "text": {
+    "vi": "Cự Môn hóa Kỵ là thị phi và hiểu lầm nặng hơn: lời nói dễ bị bẻ, nghi ngờ lẫn nhau. Nên viết rõ, giữ bằng chứng, chọn người tin.",
+    "en": "Giant Gate transformed to Ji intensifies gossip and misunderstanding: words get twisted, mutual suspicion. Be clear in writing and keep records."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~ta-huu",
+   "major": "thien_tuong",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thiên Tướng thêm người phụ, đội ổn. Vai trợ lý phát huy; cần chủ kiến để không chỉ làm theo.",
+    "en": "Zuo/You support Heavenly Minister with a steady team. Assistant role shines; own your views."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~xuong-khuc",
+   "major": "thien_tuong",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thiên Tướng chỉn chu, hợp công việc giấy tờ, văn phòng, pháp lý. Dễ cầu toàn.",
+    "en": "Chang/Qu make Heavenly Minister meticulous, suited to paperwork, office and legal work. Perfectionism."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~khoi-viet",
+   "major": "thien_tuong",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Thiên Tướng gặp người lớn tin dùng. Tin tưởng được, vẫn nên chủ động.",
+    "en": "Kui/Yue let seniors trust Heavenly Minister. Reliable but stay proactive."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~loc-ton",
+   "major": "thien_tuong",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thiên Tướng sống đều, thu nhập vừa. Đáng tin; có thể quá an toàn.",
+    "en": "Wealth Store gives Heavenly Minister a steady life, moderate income. Reliable but maybe too safe."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~kinh-da",
+   "major": "thien_tuong",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Thiên Tướng thêm bị kẹp giữa các bên, dễ bị chê hoặc va chạm. Cần giữ lập trường, tránh nhận lỗi thay.",
+    "en": "Qing/Tuo squeeze Heavenly Minister between parties, risk criticism. Hold your position and avoid taking blame."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~hoa-linh",
+   "major": "thien_tuong",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thiên Tướng bớt kiên nhẫn, đột ngột nóng. Dễ lộ hiền bên ngoài mà giận trong.",
+    "en": "Huo/Ling make Heavenly Minister less patient, suddenly hot. Calm outside, angry inside."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~khong-kiep",
+   "major": "thien_tuong",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thiên Tướng dễ bị mất công, vai trợ giúp không được ghi nhận. Cần đặt ranh giới.",
+    "en": "Kong/Jie lead Heavenly Minister's help unrecognised. Set boundaries."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~ma",
+   "major": "thien_tuong",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thiên Tướng đi theo công việc, hợp công tác xa, đối ngoại. Giữ đời sống có nhịp.",
+    "en": "Heavenly Horse moves Heavenly Minister by work: travel and outreach. Keep a rhythm."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_tuong~dao-hy",
+   "major": "thien_tuong",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thiên Tướng nhã nhặn dễ mến, duyên tốt. Dễ nhường nhịn quá trong tình cảm.",
+    "en": "Red Phoenix/Heavenly Joy make Heavenly Minister gracious and likeable. May yield too much in love."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~ta-huu",
+   "major": "thien_luong",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thiên Lương có người nể và phụ: dễ làm cố vấn. Tránh gánh chuyện người khác quá.",
+    "en": "Zuo/You give Heavenly Beam respect and help: natural advisor. Avoid shouldering others' troubles."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~xuong-khuc",
+   "major": "thien_luong",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thiên Lương uyên bác, nho nhã, hợp giảng dạy, y, luật. Dễ nghiêm giọng.",
+    "en": "Chang/Qu make Heavenly Beam erudite, suited to teaching, medicine, law. May sound stern."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~khoi-viet",
+   "major": "thien_luong",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Thiên Lương có quý nhân, giải nạn đúng lúc. Biết ơn và trả lại.",
+    "en": "Kui/Yue bring Heavenly Beam mentors and timely rescue. Be grateful and give back."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~loc-ton",
+   "major": "thien_luong",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thiên Lương sống chừng mực, thu nhập gắn với uy tín. Hơi nghiêm nghị với tiền.",
+    "en": "Wealth Store gives Heavenly Beam a measured life, income tied to reputation. Strict with money."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~kinh-da",
+   "major": "thien_luong",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Thiên Lương che chở bớt, hay gặp rắc rối khi giúp người. Nên giúp có giới hạn.",
+    "en": "Qing/Tuo reduce Heavenly Beam's shelter, trouble when helping. Help with limits."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~hoa-linh",
+   "major": "thien_luong",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thiên Lương hay nổi nóng khi thấy bất công. Có can đảm nhưng cần chọn lời.",
+    "en": "Huo/Ling flare Heavenly Beam at injustice. Courageous but choose words."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~khong-kiep",
+   "major": "thien_luong",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Thiên Lương thiên về tâm linh, y học, triết, bớt dính. Có lúc bị bỏ rơi; chọn nơi dùng tâm.",
+    "en": "Kong/Jie tilt Heavenly Beam to spirituality, medicine, philosophy, less attachment. Sometimes left alone; choose where to put heart."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~ma",
+   "major": "thien_luong",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thiên Lương đi nhiều nơi giúp người, hợp từ thiện, y tế. Đừng quên bản thân.",
+    "en": "Heavenly Horse sends Heavenly Beam to help people far away. Do not forget yourself."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~dao-hy",
+   "major": "thien_luong",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thiên Lương hiền, được yêu mến, duyên nghiêng về người có tuổi hơn. Dễ chu đáo hết mình.",
+    "en": "Red Phoenix/Heavenly Joy make Heavenly Beam kind and loved, attracting older or mature partners. May over-give."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~hoa-loc",
+   "major": "thien_luong",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Thiên Lương hóa Lộc là lộc từ uy tín và che chở: giúp người rồi được trả ơn. Cần minh bạch.",
+    "en": "Heavenly Beam transformed to Lu is gain from reputation: help given returns. Stay transparent."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~hoa-quyen",
+   "major": "thien_luong",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Thiên Lương hóa Quyền là che chở có thực quyền: cố vấn, giám sát, đứng ra bảo vệ. Dễ giáo huấn quá.",
+    "en": "Heavenly Beam transformed to Quan gives real shelter authority: advisory, oversight. May lecture."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "thien_luong~hoa-khoa",
+   "major": "thien_luong",
+   "group": "hoa-khoa",
+   "text": {
+    "vi": "Thiên Lương hóa Khoa là uy tín học thức, người đáng nghe. Hợp nghề giúp, giáo dục; ít chủ động.",
+    "en": "Heavenly Beam transformed to Ke is scholarly authority. Suited to helping professions; slow to initiate."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~ta-huu",
+   "major": "that_sat",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Thất Sát có người đỡ lưng để xông pha. Bớt cô độc; đừng làm một mình quá.",
+    "en": "Zuo/You support Seven Killings's charge. Less lonely; do not do it all alone."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~xuong-khuc",
+   "major": "that_sat",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Thất Sát tinh tế hơn: chiến lược gọn, nói ít mà trúng. Dễ lạnh nếu quá logic.",
+    "en": "Chang/Qu refine Seven Killings: neat strategy, few words, on target. May seem cold if too logical."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~khoi-viet",
+   "major": "that_sat",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Thất Sát có quý nhân đúng lúc khủng hoảng. Cần chủ động nhờ.",
+    "en": "Kui/Yue send Seven Killings help in crisis. Ask proactively."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~loc-ton",
+   "major": "that_sat",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Thất Sát cứng mà có nền, tiền kiếm từ làm thật. Ít chia sẻ, dễ thành cô độc.",
+    "en": "Wealth Store gives Seven Killings a base, money from real work. Little sharing, can isolate."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~kinh-da",
+   "major": "that_sat",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà với Thất Sát là cặp sát tụ: mạnh mẽ, thẳng, hợp nghề kỷ luật, nhưng dễ va chạm, tai nạn. Cần dừng đúng lúc.",
+    "en": "Qing/Tuo with Seven Killings pile up force: strong, direct, suited to discipline-based work, but collisions and accidents loom. Stop at the right moment."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~hoa-linh",
+   "major": "that_sat",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Thất Sát bốc và gấp: dám hành động. Quyết định vội dễ phải làm lại.",
+    "en": "Huo/Ling make Seven Killings explosive and urgent, bold. Rash decisions mean redoing."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~khong-kiep",
+   "major": "that_sat",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp với Thất Sát khiến con đường đổi hướng: đập đi xây lại, dễ khủng hoảng ý nghĩa. Nhiều người trưởng thành nhờ vậy.",
+    "en": "Kong/Jie with Seven Killings turn paths: tear down and rebuild, crises of meaning. Many mature this way."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~ma",
+   "major": "that_sat",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Thất Sát hành động và di chuyển, hợp công việc ngoài. Xông xáo nhưng nên có nơi trở về.",
+    "en": "Heavenly Horse makes Seven Killings active and mobile, outdoors. Bold, but have somewhere to return."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "that_sat~dao-hy",
+   "major": "that_sat",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Thất Sát mềm đi một chút, duyên đến muộn mà sâu. Đừng quá lạnh.",
+    "en": "Red Phoenix/Heavenly Joy soften Seven Killings, affinity late but deep. Do not be too cold."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~ta-huu",
+   "major": "pha_quan",
+   "group": "ta-huu",
+   "text": {
+    "vi": "Tả Hữu làm Phá Quân có người cùng đổi mới; đội nhỏ nhanh. Cần ai giữ kỷ luật.",
+    "en": "Zuo/You give Army Breaker partners in change; a small, fast team. Someone must hold discipline."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~xuong-khuc",
+   "major": "pha_quan",
+   "group": "xuong-khuc",
+   "text": {
+    "vi": "Xương Khúc làm Phá Quân có ý tưởng sáng tạo, nghệ thuật. Nhiều dự án dở dang; chọn.",
+    "en": "Chang/Qu give Army Breaker creative and artistic ideas. Many unfinished projects; choose."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~khoi-viet",
+   "major": "pha_quan",
+   "group": "khoi-viet",
+   "text": {
+    "vi": "Khôi Việt làm Phá Quân có người dẫn khi đổi hướng. Nhờ vậy ít liều mù.",
+    "en": "Kui/Yue guide Army Breaker through change. Less blind risk."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~loc-ton",
+   "major": "pha_quan",
+   "group": "loc-ton",
+   "text": {
+    "vi": "Lộc Tồn làm Phá Quân có tiền để phá-xây, nhưng vẫn hao khi đổi. Chia vốn thành phần an toàn và thử nghiệm.",
+    "en": "Wealth Store gives Army Breaker funds to break and build, yet loses in change. Split capital: safe and experimental."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~kinh-da",
+   "major": "pha_quan",
+   "group": "kinh-da",
+   "text": {
+    "vi": "Kình Đà làm Phá Quân tăng cứng và sức phá, xung đột lớn, mạo hiểm. Dễ hao tổn và thương tích.",
+    "en": "Qing/Tuo raise Army Breaker's hardness and disruption: big clashes, risk. Losses and injury likely."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~hoa-linh",
+   "major": "pha_quan",
+   "group": "hoa-linh",
+   "text": {
+    "vi": "Hỏa Linh làm Phá Quân như thêm xăng: thay đổi nhanh và nóng. Quyết định lúc nóng nên chờ.",
+    "en": "Huo/Ling add fuel to Army Breaker: fast hot change. Wait on hot decisions."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~khong-kiep",
+   "major": "pha_quan",
+   "group": "khong-kiep",
+   "text": {
+    "vi": "Không Kiếp làm Phá Quân phá tới tận gốc, mất rồi lại dựng, hay tay trắng làm lại. Biết bắt đầu lại là sức mạnh.",
+    "en": "Kong/Jie let Army Breaker break to the root, lose then rebuild. Knowing how to restart is strength."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~ma",
+   "major": "pha_quan",
+   "group": "ma",
+   "text": {
+    "vi": "Thiên Mã làm Phá Quân biến động và đi xa, đổi nghề, đổi nơi sống. Giữ nền tối thiểu.",
+    "en": "Heavenly Horse gives Army Breaker upheaval and distance, job and home moves. Keep a minimum base."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~dao-hy",
+   "major": "pha_quan",
+   "group": "dao-hy",
+   "text": {
+    "vi": "Hồng Loan, Thiên Hỷ làm Phá Quân tình cảm đổi nhanh, duyên nhiều biến. Hãy rõ ràng.",
+    "en": "Red Phoenix/Heavenly Joy make Army Breaker's love shift quickly. Be clear."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~hoa-loc",
+   "major": "pha_quan",
+   "group": "hoa-loc",
+   "text": {
+    "vi": "Phá Quân hóa Lộc là lợi từ phá cũ: đổi mới, khởi nghiệp, đảo cục. Lộc đến khi dám đổi, dễ đến rồi đi.",
+    "en": "Army Breaker transformed to Lu is gain from breaking the old: renewal, startups. Money comes when you dare, and may go."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "pha_quan~hoa-quyen",
+   "major": "pha_quan",
+   "group": "hoa-quyen",
+   "text": {
+    "vi": "Phá Quân hóa Quyền là quyền cải cách: dẫn đổi mới, dám làm. Đừng phá thứ đang tốt.",
+    "en": "Army Breaker transformed to Quan holds reform power: leads renewal. Do not break what works."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  }
+ ],
+ "clusters": [
+  {
+   "id": "ta-huu-dong-cung",
+   "members": [
+    "ta_phu",
+    "huu_bat"
+   ],
+   "name": {
+    "vi": "Tả Hữu đồng cung",
+    "en": "Tả Hữu đồng cung"
+   },
+   "text": {
+    "vi": "Tả Phụ và Hữu Bật nằm chung cung thì sự giúp đỡ đến từ nhiều phía cùng lúc: người dưới, đồng nghiệp, bạn bè đều sẵn lòng. Cung đó có thêm cánh tay phải, nhất là ở Quan lộc hay Mệnh nơi cần đội ngũ. Điều cần canh là phụ thuộc: mọi việc đều có người làm hộ nên mình dễ thiếu tự quyết, và người giúp cũng đem theo thị phi nếu thiếu ranh giới.",
+    "en": "Left Assistant and Right Assistant in one palace bring help from several sides at once: juniors, colleagues and friends alike. That palace gains an extra pair of hands, especially in Career or Life where teamwork counts. Watch dependence: with others doing the work you may decide too little, and helpers can bring gossip when boundaries are loose."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "ta-huu-giap",
+   "members": [
+    "ta_phu",
+    "huu_bat"
+   ],
+   "name": {
+    "vi": "Tả Hữu giáp mệnh/cung",
+    "en": "Tả Hữu giáp mệnh/cung"
+   },
+   "text": {
+    "vi": "Tả và Hữu đứng hai bên cung gọi là giáp: người ngay ở cung ở giữa có người nâng đỡ từ hai phía mà ít khi phải hô hào. Sách cổ xếp vào cách tốt cho người cần quý nhân. Nếu chính tinh ở giữa hãm hoặc có sát, sự giúp đỡ chỉ giảm áp lực chứ chưa đổi hẳn cục diện; vẫn cần tự làm.",
+    "en": "When Zuo and You flank a palace, the star between them is supported from both sides without having to ask loudly. Classics list it among favourable patterns for those needing patrons. If the middle star is dim or hit by malefics, help eases pressure but does not rewrite the situation; you still have to act."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5f1d5979"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "xuong-khuc-dong-cung",
+   "members": [
+    "van_xuong",
+    "van_khuc"
+   ],
+   "name": {
+    "vi": "Xương Khúc đồng cung",
+    "en": "Xương Khúc đồng cung"
+   },
+   "text": {
+    "vi": "Văn Xương (chữ nghĩa, kỷ luật học thuật) và Văn Khúc (lời nói, nghệ thuật) đứng chung làm cung thiên về học, viết, nói năng có duyên. Hợp học hành, thi cử, nghệ thuật, truyền đạt. Mặt cần canh: hơi lý thuyết và đa cảm, dễ đẹp lời hơn việc, nhất là khi hãm và gặp sát tinh thì danh nhiều hơn thực như sách cổ nhắc.",
+    "en": "Literary Brilliance (written, scholarly discipline) and Literary Art (speech, arts) together tilt a palace toward learning, writing and graceful speech. They suit study, exams, arts and communication. Watch for theory-heavy, sentimental streaks and fine words outrunning deeds; the classics note that in dim positions with malefics reputation exceeds substance."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "schools-differ",
+   "review": "ai-draft"
+  },
+  {
+   "id": "khoi-viet-dong-cung",
+   "members": [
+    "thien_khoi",
+    "thien_viet"
+   ],
+   "name": {
+    "vi": "Khôi Việt hội",
+    "en": "Khôi Việt hội"
+   },
+   "text": {
+    "vi": "Thiên Khôi và Thiên Việt là cặp quý nhân: khi hội hoặc đồng cung, người ta dễ gặp người lớn, thầy hoặc người có vị thế giúp đúng lúc, đặc biệt trong học hành và thi cử. Ở Mệnh và Thiên di còn có ý dễ nổi tiếng khi ra ngoài. Cần canh: nếu gặp Đà, Kỵ hoặc Không Kiếp, quý nhân hay đến muộn hoặc kèm điều kiện.",
+    "en": "Heavenly Leader and Heavenly Halberd are the benefactor pair: together they bring seniors, teachers or well-placed people who help at the right time, especially in study and exams. In Life and Travel they hint at a name made abroad. Note that with Spinning Top, Ji or Kong/Jie, help comes late or with strings."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "khoi-viet-giap",
+   "members": [
+    "thien_khoi",
+    "thien_viet"
+   ],
+   "name": {
+    "vi": "Khôi Việt giáp mệnh/cung",
+    "en": "Khôi Việt giáp mệnh/cung"
+   },
+   "text": {
+    "vi": "Khôi và Việt đứng hai bên cung giữa được xem là cách đặc biệt tốt, người ở giữa có quý nhân hai phía. Sách cổ nhận là kỳ cách nhưng nhiều trang hiện đại chỉ nhắc ngắn. Tác dụng thật là mở thêm cơ hội gặp người dẫn đường; còn việc có nắm bắt không thuộc về mình.",
+    "en": "Kui and Yue on either side of a palace is read as a distinctive favourable pattern, with patrons on both flanks. The classics call it exceptional, though modern pages mention it only briefly. In practice it opens extra chances to meet guides; seizing them remains up to you."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "thin",
+   "review": "ai-draft"
+  },
+  {
+   "id": "kinh-da-giap-ky",
+   "members": [
+    "kinh_duong",
+    "da_la",
+    "hoa_ky"
+   ],
+   "name": {
+    "vi": "Kình Đà giáp Kỵ",
+    "en": "Kình Đà giáp Kỵ"
+   },
+   "text": {
+    "vi": "Hóa Kỵ nằm giữa Kình Dương và Đà La là cách được coi là xấu nhất trong nhóm giáp sát: vấn đề của cung bị đẩy hai chiều, vừa gắt vừa dây dưa, hay vướng thị phi, rắc rối giấy tờ và áp lực kéo dài. Việc nên làm là đơn giản hóa quan hệ, rõ ràng văn bản và đặt giới hạn sớm; Tử Vi hay các cát tinh mạnh được nói là làm dịu bớt.",
+    "en": "Obstruction sandwiched between Ram Blade and Spinning Top is read as the worst of the flanking patterns: that palace's issue is pushed from both directions, sharp and lingering, with gossip, paperwork snags and long-running pressure. Simplify relationships, document clearly and set limits early; Purple Star or strong auspicious stars are said to soften it."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "kinh-da-giap-loc",
+   "members": [
+    "kinh_duong",
+    "da_la",
+    "loc_ton"
+   ],
+   "name": {
+    "vi": "Kình Đà giáp Lộc",
+    "en": "Kình Đà giáp Lộc"
+   },
+   "text": {
+    "vi": "Lộc Tồn luôn có Kình và Đà bên cạnh, nên người có Lộc Tồn hay gắn với chuyện kiếm được nhưng giữ chặt, ít chia sẻ, đôi khi cô độc. Đây không phải bại cục mà là tính chất sẵn của Lộc Tồn; điều cần canh là tiết kiệm đến mức khép kín.",
+    "en": "Wealth Store always has Ram Blade and Spinning Top on its sides, so it tends to mean earning but guarding tightly, sometimes loneliness. This is not a bad pattern but the built-in nature of Wealth Store; the risk is thrift hardening into withdrawal."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "khong-kiep-dong-cung",
+   "members": [
+    "dia_khong",
+    "dia_kiep"
+   ],
+   "name": {
+    "vi": "Không Kiếp đồng cung/hội",
+    "en": "Không Kiếp đồng cung/hội"
+   },
+   "text": {
+    "vi": "Địa Không (trống rỗng, bỏ đi) và Địa Kiếp (cướp, cắt) cùng xuất hiện làm cung biến động mạnh: có lúc thành, có lúc bại, kết quả không đều. Mặt tích cực là hợp việc độc đáo, tâm linh, nghiên cứu, bớt dính danh lợi. Khi cùng cát tinh (Hóa Khoa, Lộc Tồn, Tả Hữu) tính phá giảm; thêm Kỵ, Kình Đà thì áp lực chồng lên.",
+    "en": "Earthly Void (emptiness, letting go) and Earthly Robbery (raiding, cutting) together make a palace volatile: some gains, some losses, uneven results. The upside is suitability for unusual, spiritual or research paths and less attachment to fame and profit. With auspicious stars (Fame, Wealth Store, Zuo/You) the disruption eases; with Ji or Qing/Tuo pressure stacks up."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "khong-kiep-giap",
+   "members": [
+    "dia_khong",
+    "dia_kiep"
+   ],
+   "name": {
+    "vi": "Không Kiếp giáp mệnh/cung",
+    "en": "Không Kiếp giáp mệnh/cung"
+   },
+   "text": {
+    "vi": "Không và Kiếp đứng hai bên cung giữa thường được sách cổ coi là cách bất lợi: chính tinh ở giữa phải làm việc trong điều kiện thiếu hỗ trợ, nhiều thay đổi. Cách nhìn hiện đại là đây là nhắc phải tự lực, không đặt cược một chỗ, và tìm giá trị ngoài vật chất.",
+    "en": "With Kong and Jie on both flanks, classics treat it as unfavorable: the middle star works with less support and many changes. A modern reading is a reminder to rely on yourself, avoid single bets and find value beyond material gain."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "b8f81d5f"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    }
+   ],
+   "consensus": "schools-differ",
+   "review": "ai-draft"
+  },
+  {
+   "id": "hoa-tham",
+   "members": [
+    "hoa_tinh",
+    "linh_tinh",
+    "tham_lang"
+   ],
+   "name": {
+    "vi": "Hỏa Tham / Linh Tham",
+    "en": "Hỏa Tham / Linh Tham"
+   },
+   "text": {
+    "vi": "Tham Lang gặp Hỏa Tinh (hay Linh Tinh) là cách bứt phá nổi tiếng: cơ hội, tiền hoặc danh bất ngờ, nhất là khi ở vị trí hợp (sách cổ nhắc cung tứ mộ Thìn, Tuất, Sửu, Mùi). Nó nhanh nên cũng dễ tụt nếu không giữ kỷ luật. Người có cách này nên chuẩn bị sẵn kế hoạch cho cơ hội đột ngột và đừng tiêu hết khi vừa lên.",
+    "en": "Greedy Wolf with Fire Star (or Bell Star) is the famous breakthrough pattern: sudden chances, money or name, especially in the favorable positions (the classics point to the four storage palaces Chen, Xu, Chou, Wei). Because it is fast it can fall fast without discipline. Prepare for sudden opportunity and do not spend it all on the rise."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "hoa-linh-giap",
+   "members": [
+    "hoa_tinh",
+    "linh_tinh"
+   ],
+   "name": {
+    "vi": "Hỏa Linh đồng cung / giáp",
+    "en": "Hỏa Linh đồng cung / giáp"
+   },
+   "text": {
+    "vi": "Hỏa Tinh và Linh Tinh đi cùng làm cung thêm bốc và gấp: nhiệt huyết lớn nhưng dễ nổi nóng rồi nguội, hay biến động. Khi hãm và gặp thêm Kình Dương, chuyện công danh dễ trắc trở. Giáp cung (hai bên) được sách cổ xem là bất lợi, nhưng chủ yếu là áp lực nên kỷ luật việc và nghỉ ngơi sẽ giúp.",
+    "en": "Fire Star and Bell Star together make a palace hot and hurried: great zeal, quick flare-ups, frequent turns. When dim and joined by Ram Blade, career can be rocky. The classics see flanking as unfavourable, but mostly as pressure; disciplined work and rest help."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "e3995417"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "loc-ma-giao-tri",
+   "members": [
+    "loc_ton",
+    "thien_ma"
+   ],
+   "name": {
+    "vi": "Lộc Mã giao trì",
+    "en": "Lộc Mã giao trì"
+   },
+   "text": {
+    "vi": "Lộc (Lộc Tồn hoặc Hóa Lộc) gặp Thiên Mã là cách tiền chảy, hợp thương mại, xuất nhập khẩu, vận chuyển, làm ăn xa xứ. Cần chủ động đi, vì Lộc đứng yên thì Mã không có đường. Cách bị giảm khi gặp Tuần, Triệt, Không Kiếp hoặc sát tinh: khi đó nhiều bận rộn hơn tiền về.",
+    "en": "Lu (Wealth Store or Prosperity) meeting Heavenly Horse is money in motion, suited to trade, import-export, logistics and work away from home. You have to go out and move, since Lu standing still gives Ma no road. It weakens with Xun, Jue, Kong/Jie or malefics, giving more busyness than income."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "981c0de0"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "song-loc",
+   "members": [
+    "loc_ton",
+    "hoa_loc"
+   ],
+   "name": {
+    "vi": "Song Lộc",
+    "en": "Song Lộc"
+   },
+   "text": {
+    "vi": "Lộc Tồn và Hóa Lộc cùng cung hoặc cùng hội chiếu về Mệnh/Tài cho dòng tiền dồi dào và nhiều đường vào. Nhưng nếu dính Tuần, Triệt, Không Kiếp thì lộc thành hư. Đáng nhớ là hai Lộc dễ tạo cảm giác dư dả nên cần có quỹ dự phòng.",
+    "en": "Wealth Store and Prosperity in one palace or both sighting Life/Wealth give a rich flow with many channels. But with Xun, Jue or Kong/Jie the Lu becomes hollow. Two Lu easily feel plentiful, so keep a reserve."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "761bfafe"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "loc-quyen-khoa-hoi",
+   "members": [
+    "hoa_loc",
+    "hoa_quyen",
+    "hoa_khoa"
+   ],
+   "name": {
+    "vi": "Lộc Quyền Khoa hội (Tam Hóa)",
+    "en": "Lộc Quyền Khoa hội (Tam Hóa)"
+   },
+   "text": {
+    "vi": "Ba cát hóa cùng hội chiếu một cung gọi là Tam Hóa liên châu: có tiền (Lộc), có tiếng nói (Quyền), có danh tiếng nhã (Khoa) nên dễ đạt vị trí vững. Cách chỉ thật tốt khi không bị Kỵ, Không, Kiếp xen vào hoặc ba hóa đứng rời rạc. Cần canh tâm thế tự mãn.",
+    "en": "Lu, Quan and Ke converging on a palace is the 'three transformations' pattern: income, voice and a refined name, making a solid standing likely. It works only if Ji, Kong or Jie do not intrude and the three are not scattered. Watch complacency."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "ky-sat-tinh",
+   "members": [
+    "hoa_ky",
+    "kinh_duong",
+    "da_la",
+    "hoa_tinh",
+    "linh_tinh",
+    "dia_khong",
+    "dia_kiep"
+   ],
+   "name": {
+    "vi": "Hóa Kỵ gặp sát tinh",
+    "en": "Hóa Kỵ gặp sát tinh"
+   },
+   "text": {
+    "vi": "Hóa Kỵ làm chuyện của cung dễ vướng, thêm Kình Đà Hỏa Linh Không Kiếp thì áp lực chồng: tranh chấp, hụt hao, tai nạn hay lo lắng kéo dài, tùy cung. Cách xử là xác định điểm yếu sớm, bảo hiểm, giấy tờ rõ và giảm rủi ro khi đi lại hoặc làm việc nặng.",
+    "en": "Obstruction tangles that palace's affairs, and adding Qing/Tuo, Huo/Ling or Kong/Jie stacks pressure: disputes, shortfalls, accidents or lingering worry, depending on palace. Respond by finding the weak point early, insuring, documenting clearly and reducing risk in travel and heavy work."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "loc-ky-dong-cung",
+   "members": [
+    "hoa_loc",
+    "hoa_ky"
+   ],
+   "name": {
+    "vi": "Lộc Kỵ đồng cung / Lộc phùng xung phá",
+    "en": "Lộc Kỵ đồng cung / Lộc phùng xung phá"
+   },
+   "text": {
+    "vi": "Hóa Lộc và Hóa Kỵ cùng cung là được mất lẫn lộn, trong phúc có lo: tiền hoặc cơ hội đến cùng phiền toái. Nếu Kỵ ở cung đối xung Lộc thì Lộc dễ đến rồi hao. Hướng làm: có cơ hội thì chốt ngay phần chắc, giữ giấy tờ và đừng dồn hết một chỗ.",
+    "en": "Prosperity and Obstruction in one palace mix gain and loss: money or chances arrive with trouble. If Ji sits opposite Lu, gains tend to come then drain. Lock in the solid part right away, keep paperwork and avoid putting everything in one place."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5c3c99"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "d95df1c5"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  },
+  {
+   "id": "hong-dao-hy",
+   "members": [
+    "hong_loan",
+    "thien_hy"
+   ],
+   "name": {
+    "vi": "Hồng Loan Thiên Hỷ (Tam Minh)",
+    "en": "Hồng Loan Thiên Hỷ (Tam Minh)"
+   },
+   "text": {
+    "vi": "Hồng Loan (duyên, tình) và Thiên Hỷ (tin mừng) đi cùng, nhất là ở Tý, Ngọ, Mão, Dậu với Đào Hoa, tạo bộ Tam Minh: nhân duyên và tin vui dễ đến, giao tiếp được mến. Ở tứ mộ thì tình cảm dễ trầm hơn; gặp Hỏa, Linh hoặc Kình thì dễ vướng chuyện tình không lành mạnh. Hợp mọi cách sống: mừng có thể là bạn bè, công việc hay gia đình.",
+    "en": "Red Phoenix (affinity, romance) and Heavenly Joy (glad tidings) together, especially in Zi, Wu, Mao, You with Peach Blossom, form the 'three brightness' set: ties and happy news come easily and people warm to you. In the four storage branches feeling runs quieter; with Huo/Ling or Qing it can tangle in unhealthy romance. It fits any life: the joy may be friends, work or family."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "df5014d6"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "2cc095ad"
+    }
+   ],
+   "consensus": "schools-differ",
+   "review": "ai-draft"
+  },
+  {
+   "id": "khoi-viet-xuong-khuc",
+   "members": [
+    "thien_khoi",
+    "thien_viet",
+    "van_xuong",
+    "van_khuc"
+   ],
+   "name": {
+    "vi": "Khôi Việt Xương Khúc hội",
+    "en": "Khôi Việt Xương Khúc hội"
+   },
+   "text": {
+    "vi": "Bốn cát tinh học vấn và quý nhân cùng hội cho người học nhanh, được thầy giỏi chỉ điểm và dễ lấy được văn bằng, chức danh. Ở Quan lộc, thăng tiến thường đi cùng bằng cấp hay chuyên môn. Cần canh việc quá trông cậy vào học vị mà thiếu thực hành.",
+    "en": "Four stars of learning and patrons together mean quick study, good teachers and a likelihood of degrees or titles. In Career, advancement tends to follow credentials or expertise. Beware relying on paper qualifications without practice."
+   },
+   "sources": [
+    {
+     "kind": "classic",
+     "opened": true,
+     "id": "ad06ffec"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "94a1488b"
+    },
+    {
+     "kind": "modern",
+     "opened": true,
+     "id": "5589a1ed"
+    }
+   ],
+   "consensus": "consensus",
+   "review": "ai-draft"
+  }
+ ]
+}

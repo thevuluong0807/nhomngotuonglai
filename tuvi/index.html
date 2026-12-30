@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="/css/tuvi.css">
 <script src="/js/boot.js"></script>
 <link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/assistant.css">
 </head>
 <body class="tuvi" data-step="birth">
 <a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
@@ -52,7 +53,7 @@
 </nav>
 
 <section class="step birth" data-step="birth" aria-labelledby="h-birth">
-  <form id="form" autocomplete="off" spellcheck="false" novalidate>
+  <form id="form" data-private autocomplete="off" spellcheck="false" novalidate>
     <header class="v-hero">
       <a class="v-back" href="/#dong" data-i18n="tv.back">Cổng Đông</a>
       <h1 id="h-birth" tabindex="-1" data-i18n="tv.h1">Tử vi</h1>
@@ -92,7 +93,7 @@
     </div>
     <div class="cta"><button type="submit" class="btn" data-i18n="tv.go">Lập lá số</button><p class="hint" data-i18n="tv.priv">Tính ngay trên máy bạn. Ngày giờ sinh không gửi đi đâu và mất khi đóng tab.</p></div>
   </form>
-  <section class="log" id="log" aria-labelledby="h-log" hidden><h2 id="h-log" data-i18n="tv.log">Lá số trong phiên này</h2><ul id="log-list"></ul></section>
+  <section class="log" id="log" data-private aria-labelledby="h-log" hidden><h2 id="h-log" data-i18n="tv.log">Lá số trong phiên này</h2><ul id="log-list"></ul></section>
   <div id="opts-birth"></div>
 </section>
 
@@ -127,8 +128,9 @@
 <script src="/js/shell.js"></script>
 <script src="/js/tuvi-core.js"></script>
 <script src="/js/tuvi-weight.js"></script>
-<script src="/js/tuvi-chat.js" defer></script>
+<script src="/js/tuvi-combine.js"></script>
 <script src="/js/tuvi.js"></script>
 <script src="/js/feedback.js"></script>
+<script src="/js/assistant.js" defer></script>
 </body>
 </html>

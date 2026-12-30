@@ -1,0 +1,1501 @@
+[
+ {
+  "id": "cu_mon+thai_duong",
+  "stars": [
+   "cu_mon",
+   "thai_duong"
+  ],
+  "name": {
+   "vi": "Cự Nhật",
+   "en": "Giant Gate and Sun"
+  },
+  "text": {
+   "vi": "Thái Dương rọi vào Cự Môn vốn nhiều lời, nên chuyện miệng lưỡi dễ biến từ cãi vã thành tiếng nói có sức nặng: biết trình bày, giảng giải, phản biện có lý. Cặp này chỉ đứng chung ở Dần hoặc Thân, và Dần (mặt trời lên) thường được xem thuận hơn. Điểm mạnh là các việc cần nói công khai như luật, dạy học, truyền thông, ngoại giao. Dễ vấp là cãi từng chi tiết nhỏ, nói nhiều hơn làm, và khi một trong hai sao kém sáng thì đường đi lên xuống thất thường.",
+   "en": "The Sun lights up talkative Giant Gate, so words tend to turn from quarrels into voice with weight: explaining, teaching, arguing with reason. The pair shares a palace only in Yin or Shen, and Yin (sunrise) is usually read as the easier one. Its strength lies in work that is spoken in public such as law, teaching, media or diplomacy. The usual snags are arguing over small details, talking more than doing, and an up-and-down path when either star is dim."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Hay là người đứng ra phát biểu, đại diện cho nhóm; cần tập dừng đúng lúc để lời nói không thành tranh luận.",
+    "en": "Often the one who speaks for the group; learn to stop at the right moment so talk does not become debate."
+   },
+   "phu-the": {
+    "vi": "Bạn đời nhiều khả năng nói giỏi, quảng giao; hai người dễ bất đồng bằng lời, nên bàn chuyện lớn lúc bình tĩnh.",
+    "en": "A partner likely to be articulate and sociable; disagreements tend to happen in words, so settle big matters when calm."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến chủ yếu từ nói, dạy, môi giới, thuyết phục; thu nhập đợt cao đợt thấp nên cần quỹ dự phòng.",
+    "en": "Money comes mainly from speaking, teaching, brokering, persuading; income is uneven, so keep a reserve."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài dễ được chú ý nhờ ăn nói; càng đi nhiều, quan hệ càng rộng nhưng cũng dễ vướng lời qua tiếng lại.",
+    "en": "Out in the world you get noticed for how you speak; wider circles come with more room for gossip."
+   },
+   "no-boc": {
+    "vi": "Quanh bạn nhiều người nói chuyện, trao đổi; nhóm thân thường là những người chịu nghe lẫn chịu cãi.",
+    "en": "Plenty of talkers around you; close friends are those who both listen and argue back."
+   },
+   "quan-loc": {
+    "vi": "Hợp công việc công khai, đứng trước đám đông hoặc xử lý tranh chấp; giữ danh tiếng ngay thẳng thì đường nghề vững.",
+    "en": "Suits public-facing work or handling disputes; a straight reputation keeps the career steady."
+   },
+   "phuc-duc": {
+    "vi": "Đầu óc hay nghĩ, hay cân nhắc đúng sai; thanh thản hơn khi biết bỏ qua những điều không cần phân xử.",
+    "en": "A mind that weighs right and wrong; calmer once you let go of what needs no ruling."
+   }
+  },
+  "sources": [
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "7172e99a"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "51d1c97a"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "cu_mon+thien_co",
+  "stars": [
+   "cu_mon",
+   "thien_co"
+  ],
+  "name": {
+   "vi": "Cơ Cự đồng cung",
+   "en": "Heavenly Mechanism and Giant Gate"
+  },
+  "text": {
+   "vi": "Thiên Cơ nhanh trí gặp Cự Môn giỏi lý lẽ, nên người này suy luận sắc, nói có logic và rất hay thắc mắc 'tại sao'. Cặp đứng chung ở Mão hoặc Dậu; cổ thư khen Mão là thế đẹp, còn Dậu thì kém trôi chảy hơn. Mạnh ở các nghề cần phân tích và diễn đạt như luật, tư vấn, nghiên cứu, báo chí. Dễ vấp là nghi ngờ quá mức, nghĩ nhiều thành do dự, và hay cãi cho ra lẽ khiến người đối diện mệt.",
+   "en": "Quick-witted Heavenly Mechanism meets reasoning Giant Gate, giving sharp analysis, logical speech and a habit of asking why. The pair shares a palace in Mao or You; the classic praises Mao as the better seat and treats You as less smooth. It does well in work built on analysis and explanation such as law, consulting, research and journalism. The snags are over-suspicion, overthinking that turns into hesitation, and arguing a point until others tire."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Tính hay phân tích, khó tin ngay; hợp làm người soi lại kế hoạch, nhưng cần tập tin tưởng khi đã đủ dữ kiện.",
+    "en": "An analyst by nature who does not trust at once; good at checking plans, but learn to trust once the facts are in."
+   },
+   "phu-the": {
+    "vi": "Bạn đời thông minh, ăn nói sắc; chuyện chung dễ có tranh luận, nên thống nhất cách bàn bạc hơn là thắng thua.",
+    "en": "A bright, quick-spoken partner; talks easily turn to debate, so agree on how to discuss rather than who wins."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến từ trí óc, thông tin, nhiều nguồn nhỏ; cẩn thận khi tính toán quá nhiều rồi bỏ lỡ thời điểm.",
+    "en": "Money from brains and information, in many small streams; beware of calculating so long that timing is missed."
+   },
+   "tat-ach": {
+    "vi": "Căng thẳng do lo nghĩ nhiều; thói quen thức khuya suy tính, ăn uống thất thường đáng để ý.",
+    "en": "Strain from worrying; watch the habits of late-night planning and irregular meals."
+   },
+   "thien-di": {
+    "vi": "Ngoài xã hội khéo đối đáp, nhưng dễ bị hiểu nhầm lời; nói rõ ý trước khi người khác tự suy diễn.",
+    "en": "Outside you answer well but can be misread; state your meaning before others fill the gap."
+   },
+   "quan-loc": {
+    "vi": "Hợp việc dùng lý lẽ và giấy tờ, như luật, phân tích, tư vấn; hay đổi hướng nên cần một chuyên môn gốc.",
+    "en": "Fits work using reasoning and documents such as law, analysis, consulting; you switch course often, so keep a core skill."
+   },
+   "phuc-duc": {
+    "vi": "Đầu óc ít khi nghỉ; ngủ và thư giãn có kỷ luật giúp tâm trí nhẹ hơn.",
+    "en": "The mind rarely rests; disciplined sleep and downtime lighten it."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "7172e99a"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "b6632f11"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "cu_mon+thien_dong",
+  "stars": [
+   "cu_mon",
+   "thien_dong"
+  ],
+  "name": {
+   "vi": "Đồng Cự đồng cung",
+   "en": "Heavenly Concord and Giant Gate"
+  },
+  "text": {
+   "vi": "Thiên Đồng ôn hòa muốn êm chuyện, Cự Môn lại hay nghi và bắt bẻ, nên bên ngoài dễ gần mà bên trong luôn có tiếng nói phản biện. Cặp đứng chung ở Sửu hoặc Mùi. Quan hệ thường bắt đầu ấm rồi mới lộ chỗ lăn tăn; công việc hay khởi đầu nhỏ rồi tốt dần theo thời gian. Dễ vấp là lo xa, nói bóng nói gió, hoặc ngại nói thẳng rồi để hiểu lầm tích lại.",
+   "en": "Easygoing Heavenly Concord wants peace while Giant Gate doubts and probes, so the outside is friendly and the inside keeps an argumentative voice. The pair shares a palace in Chou or Wei. Relationships often start warm and show friction later; work tends to start small and improve with time. The snags are worrying ahead, hinting rather than saying, and letting misunderstandings pile up from reluctance to speak plainly."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Hiền mà hay băn khoăn; khi nói thẳng được điều mình nghĩ thì nhẹ người hơn nhiều.",
+    "en": "Gentle yet restless inside; saying plainly what you think lightens the load."
+   },
+   "huynh-de": {
+    "vi": "Anh em bạn bè gần gũi nhưng đôi khi mích lòng vì lời nói; chủ động hỏi lại thay vì đoán.",
+    "en": "Close with siblings and friends but sometimes bruised by words; ask rather than guess."
+   },
+   "phu-the": {
+    "vi": "Ban đầu êm, về sau dễ có những lần cãi vặt vì lời nói; hợp với người chịu nghe và nói rõ.",
+    "en": "Smooth at first, small quarrels over words later; suits someone who listens and speaks clearly."
+   },
+   "tai-bach": {
+    "vi": "Tiền lúc đầu ít, về sau khá hơn; thu chi lên xuống nên nên có quy tắc chi tiêu cố định.",
+    "en": "Money starts small and improves; since flow varies, keep a fixed spending rule."
+   },
+   "tat-ach": {
+    "vi": "Hay lo nghĩ ảnh hưởng ăn ngủ; chú ý thói quen ăn uống và nhịp sinh hoạt.",
+    "en": "Worry affects eating and sleep; watch eating routine and daily rhythm."
+   },
+   "quan-loc": {
+    "vi": "Làm tốt ở môi trường giao tiếp, dịch vụ, tư vấn; cần giữ chuyện đồn đại và tranh cãi khỏi công việc.",
+    "en": "Does well in communication, service or advisory settings; keep gossip and quarrels out of work."
+   },
+   "phuc-duc": {
+    "vi": "Muốn thảnh thơi nhưng đầu óc hay bận; sở thích nhẹ nhàng giúp cân bằng.",
+    "en": "Wants calm but the mind stays busy; gentle hobbies balance it."
+   }
+  },
+  "sources": [
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "31fcbd37"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "liem_trinh+pha_quan",
+  "stars": [
+   "liem_trinh",
+   "pha_quan"
+  ],
+  "name": {
+   "vi": "Liêm Phá đồng cung",
+   "en": "Chastity and Army Breaker"
+  },
+  "text": {
+   "vi": "Liêm Trinh có lý tưởng và khí phách, Phá Quân thích phá cũ dựng mới, nên cặp này nổi lên ở sự thay đổi liên tục và khéo tay, cổ thư còn nói 'tế xảo, nghề lạ'. Cặp chỉ gặp ở Mão hoặc Dậu, Phá Quân ở đó không mạnh. Hợp việc kỹ thuật, thủ công tinh xảo, thiết kế, sửa chữa. Dễ vấp là cuộc sống nhiều bước ngoặt, rời nhà sớm, tiền ra vào mạnh nên cần xây tài sản ổn định riêng.",
+   "en": "Chastity brings drive and pride, Army Breaker likes tearing down and rebuilding, so this pair shows constant change and skilled hands; the classic speaks of fine, unusual craft. It meets only in Mao or You, where Army Breaker is not strong. It suits technical, hand-skilled, design or repair work. The snags are a life full of turning points, leaving home early, and swinging money, so build stable assets of your own."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Người nhiều thay đổi, tay nghề khéo; có nghề kỹ thuật làm điểm tựa thì đỡ chông chênh.",
+    "en": "Changeable and good with hands; a technical trade gives an anchor."
+   },
+   "phu-the": {
+    "vi": "Quan hệ nhiều sóng gió nếu thiếu thỏa thuận rõ ràng; hôn nhân muộn và nhiều trao đổi thường dễ hơn.",
+    "en": "Relationships can be stormy without clear agreements; later union and open talk tend to help."
+   },
+   "tai-bach": {
+    "vi": "Tiền vào nhanh, ra cũng nhanh; nên khóa một phần vào tài sản ổn định.",
+    "en": "Money comes and goes fast; lock part of it into steady assets."
+   },
+   "thien-di": {
+    "vi": "Hay đi xa, thay đổi chỗ ở và môi trường; thích nghi nhanh là điểm mạnh.",
+    "en": "Often travels or changes setting; fast adaptation is a strength."
+   },
+   "quan-loc": {
+    "vi": "Hợp việc chuyên môn, kỹ thuật, sửa chữa, sáng tạo; ít hợp việc văn phòng lặp lại.",
+    "en": "Fits skilled, technical, repair or creative work; less suited to repetitive desk jobs."
+   },
+   "dien-trach": {
+    "vi": "Nhà cửa dễ thay đổi, sửa sang; khó giữ nguyên một nền cũ lâu dài.",
+    "en": "Home tends to change and be remodeled; hard to keep one setup for long."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "c4eda6d4"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "liem_trinh+tham_lang",
+  "stars": [
+   "liem_trinh",
+   "tham_lang"
+  ],
+  "name": {
+   "vi": "Liêm Tham đồng cung",
+   "en": "Chastity and Greedy Wolf"
+  },
+  "text": {
+   "vi": "Liêm Trinh vừa đào hoa vừa có nguyên tắc, Tham Lang thì nhiều ham muốn và linh hoạt; ghép lại thành người có sức hút, khéo giao tiếp và giàu cảm xúc nhưng bên trong thường giằng co giữa 'nên' và 'muốn'. Cặp đứng chung ở Tỵ hoặc Hợi. Mạnh ở nghề cần gu và tiếp xúc người như nghệ thuật, thời trang, ẩm thực, quan hệ công chúng. Dễ vấp là sa vào ăn chơi, tiêu tiền cho hình ảnh, quan hệ rối vì thiếu ranh giới; có sách cổ còn cảnh báo chuyện tranh chấp pháp lý nếu buông lỏng.",
+   "en": "Chastity is both romantic and principled, Greedy Wolf is hungry and adaptable; together they give charm, social ease and rich feeling, with a constant pull between 'should' and 'want'. The pair shares a palace in Si or Hai. It excels in work of taste and people such as arts, fashion, food and public relations. The snags are over-indulgence, spending on image, and tangled relationships from missing boundaries; an old text even warns of legal trouble if limits are loosened."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Sức hút mạnh, thích trải nghiệm; đặt quy tắc chi tiêu và quan hệ từ đầu để khỏi sa đà.",
+    "en": "Strong charm and appetite for experience; set rules for spending and relationships early."
+   },
+   "phu-the": {
+    "vi": "Gặp nhiều người thu hút, mối quan hệ dễ phức tạp; nói rõ ranh giới và cam kết ngay từ đầu.",
+    "en": "Attractive people come easily and ties get complicated; state boundaries and commitments from the start."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến qua quan hệ, dịch vụ, thẩm mỹ; chi cho hưởng thụ cũng nhanh, cần mức chi cố định.",
+    "en": "Money through networks, service, aesthetics; enjoyment spending is fast too, so fix a limit."
+   },
+   "tat-ach": {
+    "vi": "Thói quen ăn uống, rượu, thức khuya là chỗ cần để ý nhất.",
+    "en": "Eating, drinking and late nights are the habits to watch."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài nổi bật, dễ có duyên xã giao; dễ bị mời gọi theo các cuộc vui nên biết điểm dừng.",
+    "en": "Stands out in public with easy social charm; invitations pile up, so know when to stop."
+   },
+   "quan-loc": {
+    "vi": "Hợp nghề tiếp xúc người và thẩm mỹ; danh tiếng cần giữ gìn vì ranh giới công tư dễ nhòe.",
+    "en": "Suits people-facing, aesthetic work; guard reputation because work and personal lines blur."
+   },
+   "phuc-duc": {
+    "vi": "Đời sống nội tâm nhiều hứng thú và dao động; có sở thích lành mạnh để dồn năng lượng.",
+    "en": "A lively, shifting inner life; a healthy hobby gives the energy somewhere to go."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "144d1861"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "35631f04"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "liem_trinh+that_sat",
+  "stars": [
+   "liem_trinh",
+   "that_sat"
+  ],
+  "name": {
+   "vi": "Liêm Sát đồng cung",
+   "en": "Chastity and Seven Killings"
+  },
+  "text": {
+   "vi": "Liêm Trinh có khí phách, Thất Sát có tính xung trận, nên cặp này rất cương: quyết đoán, bướng, không ngại đối đầu quyền uy và thích tự đứng vững. Đứng chung ở Sửu hoặc Mùi. Mạnh ở môi trường cạnh tranh, áp lực cao như quân cảnh, thể thao, khởi nghiệp. Có sách cổ đọc cặp này rất nặng, còn nguồn hiện đại cho rằng nếu sao đủ sáng và có cát tinh thì thành sức bền; dễ vấp là cứng đầu, va chạm thẳng với người trên, chấn thương do liều.",
+   "en": "Chastity has pride and Seven Killings charges forward, so the pair is very forceful: decisive, stubborn, unafraid of authority and set on standing alone. It shares a palace in Chou or Wei. It shines in competitive, high-pressure settings such as police, sport or start-ups. Some old texts read it harshly while modern sources say that bright stars with helpers become endurance; the snags are obstinacy, direct clashes with superiors and injuries from rashness."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Ý chí mạnh, ít khi nhượng bộ; học cách đề xuất chứ không đối đầu sẽ đỡ nhiều va chạm.",
+    "en": "Strong will that rarely yields; proposing instead of confronting saves a lot of friction."
+   },
+   "huynh-de": {
+    "vi": "Quan hệ anh em bạn bè thẳng thắn, ít khách sáo; đôi khi lời nặng làm mất lòng.",
+    "en": "Frank ties with siblings and friends; blunt words sometimes hurt."
+   },
+   "phu-the": {
+    "vi": "Bạn đời cũng cá tính; cả hai đều khó nhún nhường nên cần luật chơi chung rõ ràng.",
+    "en": "The partner is strong-minded too; since neither yields easily, agree on shared rules."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến từ cạnh tranh, dám làm; có đợt lớn, nên giữ phần dự trữ khi thắng.",
+    "en": "Money from competition and daring; some big spells, so set aside reserves after a win."
+   },
+   "tat-ach": {
+    "vi": "Liều lĩnh dễ gây va đập, chấn thương tay chân; chú ý an toàn khi vận động, lái xe.",
+    "en": "Recklessness can cause knocks and limb injuries; mind safety in sport and driving."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài dám xông pha, tự lập; chọn chỗ đứng chứ đừng đối đầu với mọi nơi.",
+    "en": "Bold and independent abroad; pick your ground rather than fight everywhere."
+   },
+   "quan-loc": {
+    "vi": "Hợp vị trí tiên phong, đối đầu thị trường; xung đột với cấp trên là điểm cần xử lý khéo.",
+    "en": "Suits frontline roles and facing the market; handle clashes with superiors with care."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "46c805b4"
+   }
+  ],
+  "consensus": "schools-differ",
+  "review": "ai-draft"
+ },
+ {
+  "id": "liem_trinh+thien_phu",
+  "stars": [
+   "liem_trinh",
+   "thien_phu"
+  ],
+  "name": {
+   "vi": "Liêm Phủ đồng cung",
+   "en": "Chastity and Heavenly Storehouse"
+  },
+  "text": {
+   "vi": "Liêm Trinh sôi nổi, hơi liều gặp Thiên Phủ vững vàng, biết giữ của, nên cặp này thường là người cứng ngoài mà chắc trong, làm quản lý tốt và biết cân đối giữa tham vọng và an toàn. Cặp đứng chung ở Thìn hoặc Tuất, nơi sách nói cần nhiều cát tinh để thế được mở. Mạnh ở quản trị, hành chính, tài chính trong tổ chức lớn. Dễ vấp là quá thận trọng, giữ chặt rồi bỏ lỡ cơ hội, hoặc để tính hiếu thắng làm hỏng chuyện đang ổn.",
+   "en": "Chastity's drive and mild recklessness meet Heavenly Storehouse's steadiness and thrift, giving people firm outside and solid inside who manage well and balance ambition with safety. The pair shares a palace in Chen or Xu, where books say it needs several helpful stars to open up. It does well in management, administration and finance inside large bodies. The snags are excessive caution that misses chances, or competitiveness that spoils a stable situation."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Bề ngoài quyết liệt, bên trong thực tế; có vai trò điều hành thì phát huy tốt.",
+    "en": "Forceful outside, practical inside; a managing role brings the best out."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả là chắc chắn, biết lo; muốn gần gũi thì cần chủ động bày tỏ cảm xúc chứ đừng chỉ lo việc.",
+    "en": "Described as a steady, provident partner; show feelings instead of only handling tasks."
+   },
+   "tai-bach": {
+    "vi": "Có khả năng tích lũy và giữ vốn, khéo cân đối; nên tránh đặt cược quá lớn vì khí chất liều của Liêm Trinh.",
+    "en": "Good at saving and protecting capital; avoid oversized bets from Chastity's daring streak."
+   },
+   "quan-loc": {
+    "vi": "Hợp quản lý, hành chính, tài chính trong tổ chức lớn; tiến chắc từng bậc.",
+    "en": "Fits management, administration or finance in large organizations; steady step-by-step rise."
+   },
+   "dien-trach": {
+    "vi": "Thiên về tích góp nhà đất, giữ gìn tài sản lâu dài; nguồn khác nhau về mức dư dả nên cứ tiến chậm mà chắc.",
+    "en": "Leans to saving for property and keeping it long; sources differ on how ample, so go slow and steady."
+   },
+   "phuc-duc": {
+    "vi": "Muốn có sự an toàn và trật tự; chia thời gian nghỉ ngơi để tâm bớt căng.",
+    "en": "Wants safety and order; schedule rest so the mind eases."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "0bc01991"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "liem_trinh+thien_tuong",
+  "stars": [
+   "liem_trinh",
+   "thien_tuong"
+  ],
+  "name": {
+   "vi": "Liêm Tướng đồng cung",
+   "en": "Chastity and Heavenly Minister"
+  },
+  "text": {
+   "vi": "Thiên Tướng là sao biết giữ lễ nghi, giúp đỡ, Liêm Trinh thêm tính hơn thua, nên cặp này nề nếp bên ngoài và rất nhạy với chuyện bất công bên trong. Đứng chung ở Tý hoặc Ngọ. Hợp pháp chế, hành chính, tuân thủ, vai trò phụ tá có luật lệ. Dễ vấp là cứng nhắc với quy tắc, hoặc bực bội khi thấy bất công rồi phản ứng quá lời; sách nhắc gặp Kình Dương thì chuyện kiện tụng, điều tiếng dễ phát sinh hơn.",
+   "en": "Heavenly Minister keeps etiquette and helps others, Chastity adds a competitive edge, so the pair looks orderly outside and is very alert to unfairness inside. It shares a palace in Zi or Wu. It suits law, administration, compliance and rule-bound assistant roles. The snags are rigidity about rules, or over-reacting to perceived injustice; books note that with Goat Blade, disputes and gossip are more likely."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Giữ nề nếp và ghét thiên vị; khi phản ứng nên chọn kênh chính thức hơn là bộc phát.",
+    "en": "Keeps order and dislikes favoritism; use proper channels instead of outbursts."
+   },
+   "huynh-de": {
+    "vi": "Bạn bè anh em coi bạn là người công bằng; đôi khi hơi nghiêm nên đừng soi mói.",
+    "en": "Friends see you as fair; at times a bit strict, so avoid picking at details."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả là hiền và đáng tin; cần tránh biến chuyện nhà thành luật lệ.",
+    "en": "A gentle, reliable partner; do not turn household matters into rules."
+   },
+   "tai-bach": {
+    "vi": "Thu nhập từ buôn bán hoặc công việc có quy củ, chi tiêu có chừng mực.",
+    "en": "Income from trade or structured work, with measured spending."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài giữ tác phong, tạo thiện cảm; dễ bị cuốn vào tranh chấp nếu bênh vực quá hăng.",
+    "en": "Poised in public and well liked; may be dragged into disputes by over-eager defending."
+   },
+   "quan-loc": {
+    "vi": "Mạnh ở pháp lý, hành chính, kiểm soát; làm chuyên viên đáng tin hơn làm người đứng đầu.",
+    "en": "Strong in law, administration, control; works better as a trusted specialist than as head."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "58db9326"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "pha_quan+tu_vi",
+  "stars": [
+   "pha_quan",
+   "tu_vi"
+  ],
+  "name": {
+   "vi": "Tử Phá đồng cung",
+   "en": "Purple Star and Army Breaker"
+  },
+  "text": {
+   "vi": "Tử Vi muốn trật tự và uy, Phá Quân lại thích đập cũ làm mới, nên người này vừa có tầm nhìn vừa hay thay đổi, hợp vai cải cách hơn là giữ nếp cũ. Cặp đứng chung ở Sửu hoặc Mùi. Mạnh ở việc đổi mới, tái cấu trúc, làm mới một cơ nghiệp có sẵn. Có sách cổ đọc là có danh mà thiếu thực, còn nguồn hiện đại thấy đây là cặp dám làm lớn; dễ vấp là chi tiêu bốc đồng, tâm trạng lên xuống và người ngoài đánh giá trái chiều.",
+   "en": "Purple Star wants order and authority while Army Breaker tears down the old, so the person has vision and love of change, better suited to reform than to preserving old ways. The pair shares a palace in Chou or Wei. It is strong in renewal, restructuring and refreshing an existing enterprise. An old text reads it as name without substance while modern sources see a pair that dares big moves; the snags are impulsive spending, mood swings and mixed opinions from others."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Dám phá thế cũ, quyết tâm cao; đặt mục tiêu rõ để không đổi hướng chỉ vì chán.",
+    "en": "Dares to break old patterns with high resolve; set clear goals so changes are not just boredom."
+   },
+   "phu-the": {
+    "vi": "Bạn đời mạnh mẽ, khác thường; quan hệ nhiều thay đổi, nên trò chuyện đều đặn để cùng thích nghi.",
+    "en": "A strong-minded, unconventional partner; many shifts, so talk regularly to adapt together."
+   },
+   "tai-bach": {
+    "vi": "Tiền vào ra theo từng đợt lớn; lập quỹ dự phòng và quy tắc chi tiêu.",
+    "en": "Money moves in big waves; set a reserve and spending rule."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài mạnh dạn, gây chú ý; dễ có phản ứng trái chiều nên giữ thái độ khiêm tốn.",
+    "en": "Bold in public and noticed; reactions are mixed, so stay modest."
+   },
+   "quan-loc": {
+    "vi": "Hợp tái cơ cấu, đổi mới, việc nhiều biến động; danh tiếng có thể đến trước tiền.",
+    "en": "Fits restructuring, innovation, turbulent work; recognition may come before money."
+   },
+   "dien-trach": {
+    "vi": "Có thể làm mới hoặc cải tạo một nền sẵn có như nhà, cơ sở cũ; cần tính ngân sách kỹ.",
+    "en": "Can renovate an existing base such as an old house or premises; budget carefully."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm nhiều thôi thúc đổi mới, khó ngồi yên; có hoạt động thể chất hoặc sáng tạo giúp tiêu bớt năng lượng.",
+    "en": "An inner push for change makes stillness hard; physical or creative outlets help."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "35a219d3"
+   }
+  ],
+  "consensus": "schools-differ",
+  "review": "ai-draft"
+ },
+ {
+  "id": "pha_quan+vu_khuc",
+  "stars": [
+   "pha_quan",
+   "vu_khuc"
+  ],
+  "name": {
+   "vi": "Vũ Phá đồng cung",
+   "en": "Martial Star and Army Breaker"
+  },
+  "text": {
+   "vi": "Vũ Khúc nghiêng về tiền bạc và hành động, Phá Quân thích đột phá, nên cặp này dám làm, quyết đoán, nhưng đường tiền hay lên xuống mạnh. Đứng chung ở Tỵ hoặc Hợi, mức thế là 'hòa bình' theo cổ thư. Hợp công việc kỷ luật hoặc kỹ thuật như quân cảnh, tư pháp, cơ khí, và nghề thủ công khéo tay. Dễ vấp là tay trắng rồi mới khá, tiền dễ ra đi, nên tự đặt quy tắc tài chính.",
+   "en": "Martial Star leans to money and action, Army Breaker to breakthroughs, so the pair dares and decides, but the money line swings hard. It shares a palace in Si or Hai, rated 'neutral' by the classic. It suits disciplined or technical work such as police, judiciary or mechanics, and skilled craft. The snag is a lean start with later improvement and cash that leaves easily, so set financial rules yourself."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Người dám chịu rủi ro, ngoài cứng trong thận trọng; hợp việc cần ra quyết định nhanh.",
+    "en": "Takes risks, firm outside and careful inside; fits work needing fast decisions."
+   },
+   "phu-the": {
+    "vi": "Bạn đời mạnh mẽ; kết hôn muộn và bàn bạc tài chính rõ ràng thường giúp dễ chịu hơn.",
+    "en": "A strong partner; later union and clear money talk usually help."
+   },
+   "tai-bach": {
+    "vi": "Tiền lên xuống mạnh, 'không rồi mới có'; ghi chép thu chi và khóa một phần vào tài sản bền.",
+    "en": "Big swings, 'nothing first, then something'; track cash flow and lock part into lasting assets."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài tự lập, dám xông pha; chú ý an toàn khi đi xa.",
+    "en": "Independent abroad and bold; mind safety when traveling."
+   },
+   "quan-loc": {
+    "vi": "Hợp quân cảnh, tư pháp, kỹ thuật, nghề cần tay nghề; ít hợp việc nhẹ nhàng ổn định.",
+    "en": "Fits police, judiciary, technical or craft work; less fits gentle, steady jobs."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "50096065"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thai_am+thai_duong",
+  "stars": [
+   "thai_am",
+   "thai_duong"
+  ],
+  "name": {
+   "vi": "Nhật Nguyệt đồng cung",
+   "en": "Sun and Moon"
+  },
+  "text": {
+   "vi": "Thái Dương là ban ngày, Thái Âm là ban đêm; cùng đứng nên người này mang cả hai mặt: ngoài cởi mở ấm áp, trong nhạy cảm kín đáo. Cặp chỉ đứng chung ở Sửu hoặc Mùi, Mùi được xem mạnh hơn, và cổ thư nhắc nếu tam phương thiếu Hóa cát thì phúc khó đầy. Mạnh ở việc cần cả lãnh đạo lẫn tính toán tiền bạc, và dần tốt dần về trung niên. Dễ vấp là hai sao không sáng cùng lúc nên ánh sáng bị kéo xuống, hay tâm trạng lệch giữa việc ngoài và lòng trong.",
+   "en": "The Sun is day and the Moon is night; sharing a palace, the person carries both: warm and open outside, sensitive and private inside. They meet only in Chou or Wei, with Wei seen as stronger, and the classic notes that without helpful Transformations in the trine, fortune does not fill out. It does well where leadership and money handling meet, improving toward middle age. The snags are that the two lights are not both bright together, and a gap between outer duties and inner mood."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Hai mặt sáng tối trong một người; chia thời gian cho việc ngoài và nghỉ ngơi nội tâm.",
+    "en": "Light and dark in one person; split time between outer duties and inner rest."
+   },
+   "huynh-de": {
+    "vi": "Anh em bạn bè có cả người ấm áp lẫn người kín đáo; kiên nhẫn với từng kiểu.",
+    "en": "Siblings and friends include warm and reserved types; be patient with each."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả là hỗ trợ, ổn định; hai người nên chia sẻ cả việc ngoài lẫn chuyện cảm xúc.",
+    "en": "Described as supportive and stable; share both outer tasks and feelings."
+   },
+   "tai-bach": {
+    "vi": "Thái Âm là sao tiền nên khá giỏi quản lý; tiền đến chậm lúc đầu, tăng dần về trung niên.",
+    "en": "Moon is a wealth star so money management is a skill; slow start, growth toward middle age."
+   },
+   "quan-loc": {
+    "vi": "Hợp vai kết hợp điều hành và tài chính, hành chính; cần cát tinh giúp mở thế.",
+    "en": "Fits roles combining management and finance; helpful stars open the pattern."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm phong phú, hay nghĩ nhiều về chuyện ngoài lẫn trong; ngủ đủ và có thời gian riêng giúp cân bằng.",
+    "en": "A rich inner life that dwells on both outer and inner matters; enough sleep and private time balance it."
+   }
+  },
+  "sources": [
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "7172e99a"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "23e09aa8"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thai_am+thien_co",
+  "stars": [
+   "thai_am",
+   "thien_co"
+  ],
+  "name": {
+   "vi": "Cơ Âm đồng cung",
+   "en": "Heavenly Mechanism and Moon"
+  },
+  "text": {
+   "vi": "Thiên Cơ cho đầu óc linh hoạt, Thái Âm cho sự tinh tế, nên người này quan sát sắc, tính toán kỹ, ngoài hiền mà trong nhiều suy nghĩ. Cặp chỉ đứng chung ở Dần hoặc Thân, Dần mạnh hơn vì Thái Âm miếu. Hợp công việc cần đầu óc như văn phòng, hành chính, nghiên cứu, tài chính ở nơi ổn định hơn là kinh doanh liều. Dễ vấp là nghĩ quá nhiều, đa nghi, và đôi khi thiếu quyết đoán khi cần chốt.",
+   "en": "Heavenly Mechanism gives a flexible mind and Moon gives fineness, so the person observes sharply and plans carefully, gentle outside and thoughtful within. The pair meets only in Yin or Shen, with Yin stronger as the Moon is bright there. It suits mind-work such as clerical, administrative, research and finance in stable settings rather than risky trade. The snags are overthinking, suspicion, and at times too little decisiveness when it is time to commit."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Tinh tế, hay cân nhắc; rất hợp làm tham mưu, kế hoạch, ít hợp việc ồn ào.",
+    "en": "Fine and deliberate; well suited to planning and advisory roles, less to noisy work."
+   },
+   "huynh-de": {
+    "vi": "Anh chị em hoặc bạn bè thân thiên về chia sẻ tinh tế; nên chủ động nói điều mình nghĩ.",
+    "en": "Close siblings or friends share subtle bonds; speak up about what you think."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả dịu dàng, thông minh; tình cảm thiên về trao đổi tinh thần nhưng đôi khi nghĩ nhiều.",
+    "en": "Described as gentle and bright; closeness through mental exchange, though overthinking creeps in."
+   },
+   "tai-bach": {
+    "vi": "Quản lý tiền kỹ, hay lập kế hoạch; hợp thu nhập ổn định hơn là cược mạo hiểm.",
+    "en": "Careful money management and planning; fits steady income more than risky bets."
+   },
+   "tat-ach": {
+    "vi": "Lo nghĩ làm khó ngủ; chú ý nhịp nghỉ và giờ đi ngủ.",
+    "en": "Worry disturbs sleep; keep rest rhythm and bedtime."
+   },
+   "quan-loc": {
+    "vi": "Hợp việc văn phòng, nghiên cứu, hành chính, tài chính; làm ở tổ chức ổn định thì phát huy.",
+    "en": "Fits office, research, administration and finance; thrives in stable organizations."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm sâu, hay trầm tư; viết nhật ký hoặc trò chuyện với người tin cậy giúp nhẹ lòng.",
+    "en": "Deep inner life and brooding; journaling or talking to someone trusted helps."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "144d1861"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "f13195db"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thai_am+thien_dong",
+  "stars": [
+   "thai_am",
+   "thien_dong"
+  ],
+  "name": {
+   "vi": "Đồng Âm đồng cung",
+   "en": "Heavenly Concord and Moon"
+  },
+  "text": {
+   "vi": "Thiên Đồng ôn hòa, Thái Âm tinh tế và đa cảm, ghép lại thành cặp dịu dàng, biết chăm sóc, thích cuộc sống êm và đẹp. Đứng chung ở Tý hoặc Ngọ, Tý mạnh hơn vì Thái Âm miếu. Hợp công việc ổn định, thiên về chăm sóc, giáo dục, văn thư, thẩm mỹ. Dễ vấp là mềm lòng, ranh giới mờ, ngại xung đột, bị cuốn vào vòng cảm xúc lặp lại, và thiếu quyết đoán khi cần cạnh tranh.",
+   "en": "Gentle Heavenly Concord and refined, feeling Moon form a soft, caring pair that loves a calm, pleasant life. It shares a palace in Zi or Wu, with Zi stronger as the Moon is bright there. It suits stable work in care, education, clerical or aesthetic fields. The snags are a soft heart, blurry boundaries, avoiding conflict, repeating emotional loops, and little drive when competition is needed."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Hiền, tinh tế, được lòng người; cần luyện nói không và đặt ranh giới.",
+    "en": "Gentle, refined and liked; practice saying no and setting boundaries."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả hiền hòa; cả hai nên chủ động nói điều làm mình khó chịu thay vì nhịn.",
+    "en": "Described as gentle; both should voice what bothers them instead of enduring."
+   },
+   "tu-tuc": {
+    "vi": "Gần gũi và dịu dàng với con cháu hay người trẻ mình dìu dắt; tôn trọng mọi hình thức gia đình.",
+    "en": "Warm and gentle with children or those you mentor; respects every kind of family."
+   },
+   "tai-bach": {
+    "vi": "Thu nhập thiên về ổn định; chi tiêu chú trọng chất lượng sống, nên có hạn mức.",
+    "en": "Income leans steady; spending favors quality of life, so set a limit."
+   },
+   "tat-ach": {
+    "vi": "Thói quen ăn uống, đồ ngọt, ít vận động nên để ý; không phải chẩn đoán.",
+    "en": "Watch eating habits, sweets and low movement; not a diagnosis."
+   },
+   "quan-loc": {
+    "vi": "Hợp công việc cố định, giáo dục, chăm sóc, văn thư, thẩm mỹ; ít hợp môi trường cạnh tranh gay gắt.",
+    "en": "Fits steady jobs in education, care, clerical or aesthetics; less in fierce competition."
+   },
+   "phuc-duc": {
+    "vi": "Thích nhẹ nhàng, hưởng thụ vừa phải; dễ lười vận động nên cần thói quen đều.",
+    "en": "Likes ease and mild pleasures; may under-exercise, so keep a regular habit."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "144d1861"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "17242fb4"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thai_duong+thien_luong",
+  "stars": [
+   "thai_duong",
+   "thien_luong"
+  ],
+  "name": {
+   "vi": "Nhật Lương đồng cung",
+   "en": "Sun and Heavenly Beam"
+  },
+  "text": {
+   "vi": "Thái Dương và Thiên Lương đều mang chất 'quý' và che chở: người này ngay thẳng, trọng công bằng, thích giúp người và nói điều mình thấy là đúng. Cặp đứng chung ở Mão hoặc Dậu, Mão sáng hơn. Mạnh ở nghề liên quan công lý, giáo dục, y tế, công tác xã hội. Dễ vấp là quá nguyên tắc, lo chuyện người khác, hơi tự thấy mình cao; nếu thiếu cát tinh thì vẻ cao quý chỉ ở trong lòng chứ chưa chuyển thành vị thế.",
+   "en": "The Sun and Heavenly Beam both carry nobility and shelter: the person is upright, fair-minded, glad to help and speaks what they see as right. The pair shares a palace in Mao or You, with Mao brighter. It suits justice, education, health and social work. The snags are rigid principles, worrying over others' problems and a mild sense of being above; without helpful stars the nobility stays inward and does not become standing."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Ngay thẳng, hay đứng ra bênh vực; cần học cách mềm mỏng để lời đúng không thành lời nặng.",
+    "en": "Upright and quick to defend others; learn gentleness so a right word is not a heavy one."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả có trách nhiệm, đáng tin; kết hôn muộn thường dễ hợp hơn.",
+    "en": "Described as responsible and reliable; a later union often fits better."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến từ nghề chính đáng, chi tiêu có chừng mực; mức dư tùy độ sáng của hai sao.",
+    "en": "Money from honest work with measured spending; surplus depends on how bright the stars are."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài gặp quý nhân và người tin tưởng; giữ sự khiêm tốn để duy trì thiện cảm.",
+    "en": "Meets helpful people and trust abroad; stay modest to keep goodwill."
+   },
+   "quan-loc": {
+    "vi": "Hợp pháp lý, giảng dạy, y tế, từ thiện; được tin vì liêm chính.",
+    "en": "Fits law, teaching, health, charity; trusted for integrity."
+   },
+   "phuc-duc": {
+    "vi": "Thích sống đàng hoàng, có lý tưởng; học cách để mình thả lỏng, không gánh hết.",
+    "en": "Likes to live with decency and ideals; learn to relax instead of carrying all."
+   },
+   "phu-mau": {
+    "vi": "Nhận được che chở từ bậc trên, nhưng bạn cũng hay gánh trách nhiệm cho họ.",
+    "en": "Receives shelter from elders, and often carries responsibility for them in return."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "980422e7"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "3ab8d287"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "tham_lang+tu_vi",
+  "stars": [
+   "tham_lang",
+   "tu_vi"
+  ],
+  "name": {
+   "vi": "Tử Tham đồng cung",
+   "en": "Purple Star and Greedy Wolf"
+  },
+  "text": {
+   "vi": "Tử Vi muốn vị thế và kiểm soát, Tham Lang muốn trải nghiệm và cơ hội, nên cặp này vừa có quyền vừa có duyên: khéo giao tế, nhiều tài lẻ, thích hưởng thụ. Cặp chỉ đứng chung ở Mão hoặc Dậu, Mão mạnh hơn. Hợp các nghề tiếp xúc người như bán hàng, quan hệ công chúng, giải trí, ẩm thực, thẩm mỹ. Có sách cổ đánh giá khá thấp, cho rằng khó giữ chữ tín với cấp trên, trong khi nguồn hiện đại nhìn rộng hơn; dễ vấp là sa vào ham vui, tiền theo quan hệ và danh vị đến rồi đi.",
+   "en": "Purple Star wants standing and control, Greedy Wolf wants experience and chances, so the pair has both authority and charm: social ease, many small talents, love of enjoyment. It meets only in Mao or You, with Mao stronger. It suits people-facing work such as sales, PR, entertainment, food and aesthetics. An old text rates it fairly low, saying trust with superiors is hard to keep, while modern sources read it more broadly; the snags are drifting into pleasure, money tied to relationships, and status that comes and goes."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Có duyên và có chí; nên xác định mục tiêu dài hạn để không bị cuốn vào các cuộc vui.",
+    "en": "Charm and ambition together; fix a long-term goal so pleasures do not carry you off."
+   },
+   "phu-the": {
+    "vi": "Bạn đời hoạt bát, hấp dẫn; mối quan hệ cần tin cậy lẫn nhau và ranh giới rõ.",
+    "en": "A lively, attractive partner; the relationship needs trust and clear boundaries."
+   },
+   "tai-bach": {
+    "vi": "Tiền đến qua quan hệ và mạng lưới; thích tiêu cho trải nghiệm, nên tích lũy đều đặn.",
+    "en": "Money through relationships and networks; you spend on experience, so save steadily."
+   },
+   "tat-ach": {
+    "vi": "Thói quen ăn uống, rượu và thức khuya đáng để ý; không phải chẩn đoán.",
+    "en": "Eating, drinking and late nights are the habits to watch; not a diagnosis."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài được chú ý, dễ có cơ hội; chọn lọc những lời mời để khỏi phân tán.",
+    "en": "Gets noticed outside with easy chances; be selective with invitations."
+   },
+   "quan-loc": {
+    "vi": "Mạnh ở nghề tiếp xúc người, đàm phán, giải trí; vị thế đến từ uy tín quan hệ.",
+    "en": "Strong in people-facing work, negotiation and entertainment; standing comes from reputation."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm nhiều ham muốn, thích thú vui; thể thao hoặc sáng tạo là lối thoát lành mạnh.",
+    "en": "A strong inner appetite; sport or creative work is a healthy outlet."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "144d1861"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "ef1461ba"
+   }
+  ],
+  "consensus": "schools-differ",
+  "review": "ai-draft"
+ },
+ {
+  "id": "tham_lang+vu_khuc",
+  "stars": [
+   "tham_lang",
+   "vu_khuc"
+  ],
+  "name": {
+   "vi": "Vũ Tham đồng cung",
+   "en": "Martial Star and Greedy Wolf"
+  },
+  "text": {
+   "vi": "Vũ Khúc thực tế, quyết đoán, Tham Lang nhiều ham muốn và khéo quan hệ, nên cặp này thường được coi là kiểu đại khí vãn thành: càng lớn tuổi càng nổi, thường sau khoảng 30. Đứng chung ở Sửu hoặc Mùi, nơi cổ thư cho là thế miếu. Mạnh ở việc kết nối nguồn lực, làm ăn, và việc thực địa. Dễ vấp là đặt quá nhiều mục tiêu rồi phân tán vốn, vội vàng khi gặp cơ hội, và tuổi trẻ nhiều bước thử trước khi vào guồng.",
+   "en": "Martial Star is practical and decisive, Greedy Wolf hungry and networked, so the pair is read as a late bloomer, rising as years pass, often after about 30. It meets in Chou or Wei, where the classic rates it as a strong seat. It excels at connecting resources, business and hands-on field work. The snags are too many goals that scatter capital, haste when chances appear, and a youth full of trial steps before things settle."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Chăm chỉ và biết nắm cơ hội; chọn một hai mục tiêu chính để vốn và sức không tản mát.",
+    "en": "Hard-working and quick on chances; pick one or two main goals so capital and energy do not scatter."
+   },
+   "phu-the": {
+    "vi": "Hôn nhân muộn thường vững hơn; bạn đời thực tế, giỏi giang, cần chia sẻ cả chuyện tình cảm.",
+    "en": "A later union tends to be steadier; a practical, capable partner, so share feelings as well as tasks."
+   },
+   "tai-bach": {
+    "vi": "Tiền thường đến muộn nhưng lớn hơn khi vào guồng; tránh đầu tư dàn trải.",
+    "en": "Money often comes later but bigger once on track; avoid spreading investments thin."
+   },
+   "tat-ach": {
+    "vi": "Công việc dồn dập, ăn uống vội, thức khuya là thói quen cần chỉnh.",
+    "en": "Rush jobs, hurried meals and late nights are habits to correct."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài gặp nhiều cơ hội, làm ăn xa; nên chọn lọc đối tác.",
+    "en": "Many chances and distant ventures outside; choose partners carefully."
+   },
+   "quan-loc": {
+    "vi": "Hợp việc kinh doanh, thực địa, quản lý nguồn lực; thành tựu rõ nét sau tuổi 30.",
+    "en": "Fits business, field work, managing resources; achievements show more after 30."
+   },
+   "dien-trach": {
+    "vi": "Tích lũy nhà đất thường đến muộn nhưng bền; cân nhắc kỹ trước khi vay lớn.",
+    "en": "Property tends to come late but last; think carefully before large borrowing."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "144d1861"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "48bc4c47"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "2ec21a60"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "that_sat+tu_vi",
+  "stars": [
+   "that_sat",
+   "tu_vi"
+  ],
+  "name": {
+   "vi": "Tử Sát đồng cung",
+   "en": "Purple Star and Seven Killings"
+  },
+  "text": {
+   "vi": "Tử Vi có uy, Thất Sát có tính xung trận; ghép lại thành người có chủ kiến mạnh, quyết nhanh, muốn tự chủ và nắm quyền quyết định. Cặp đứng chung ở Tỵ hoặc Hợi. Có sách cổ nói nếu gặp cát tinh thì vua dùng được tướng, có sách nói khó được địa vị; chỗ này các nguồn chưa thống nhất. Mạnh ở khởi nghiệp, quân cảnh, tài chính, việc đòi quyết đoán; dễ vấp là nóng tính, nghi ngờ, tiền vào lớn nhưng ra cũng nhanh.",
+   "en": "Purple Star carries authority and Seven Killings charges ahead; together the person has strong views, decides fast and wants independence and the final word. The pair meets in Si or Hai. One classic passage says with helpful stars the ruler can use the general, while another says rank is hard to reach; sources are not settled here. It does well in start-ups, police, finance and decision-heavy work; the snags are a hot temper, suspicion, and money that comes in big and leaves fast."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Chủ kiến mạnh, quyết nhanh; luyện cách nghe góp ý trước khi chốt để tránh những quyết định nóng.",
+    "en": "Strong views and fast decisions; listen to input before final calls to avoid heated ones."
+   },
+   "phu-the": {
+    "vi": "Bạn đời cũng cá tính; cả hai khó nhún nhường, thường hợp hơn khi cưới muộn và chia việc rõ ràng.",
+    "en": "The partner is strong-willed too; neither yields easily, so a later union and clear roles tend to fit better."
+   },
+   "tai-bach": {
+    "vi": "Có thể kiếm khoản lớn nhưng chi cũng quyết liệt; đặt phần dự trữ cố định.",
+    "en": "Can earn big and spends decisively; set a fixed reserve."
+   },
+   "tat-ach": {
+    "vi": "Căng thẳng do nóng nảy và ép bản thân; đừng dồn việc, nghỉ đều.",
+    "en": "Strain from temper and pushing yourself; avoid overload and rest regularly."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài tự tin, dám đối đầu; hãy chọn trận đáng đánh.",
+    "en": "Confident and willing to confront abroad; choose battles worth fighting."
+   },
+   "no-boc": {
+    "vi": "Quanh bạn có người giỏi và trung thành lẫn người bướng; chọn lọc theo năng lực và độ tin cậy.",
+    "en": "Around you are able, loyal people and stubborn ones; filter by ability and reliability."
+   },
+   "quan-loc": {
+    "vi": "Hợp vai chốt quyết định, khởi nghiệp, quân cảnh, tài chính; ghét làm theo lối mòn.",
+    "en": "Fits decision-making roles, start-ups, police, finance; dislikes routine paths."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "44429388"
+   }
+  ],
+  "consensus": "schools-differ",
+  "review": "ai-draft"
+ },
+ {
+  "id": "that_sat+vu_khuc",
+  "stars": [
+   "that_sat",
+   "vu_khuc"
+  ],
+  "name": {
+   "vi": "Vũ Sát đồng cung",
+   "en": "Martial Star and Seven Killings"
+  },
+  "text": {
+   "vi": "Vũ Khúc là tiền bạc và hành động, Thất Sát là xung trận; cặp này cực kỳ dứt khoát, thích làm thực việc và có khí chất chỉ huy. Đứng chung ở Mão hoặc Dậu, cổ thư xếp là thế lợi cho võ nghiệp. Hợp quân cảnh, an ninh, tài chính, nghề có quyền và kỷ luật. Dễ vấp là tay trắng gây dựng, tiền lớn đến rồi đi nhanh, và đã quyết thì khó thay đổi nên cần kiểm tra lại trước khi hành động.",
+   "en": "Martial Star is money and action, Seven Killings is the charge; the pair is very decisive, likes real work and has a commanding air. It meets in Mao or You, ranked by the classic as a seat favorable to martial careers. It suits police, security, finance and roles with authority and discipline. The snags are building from nothing, big sums that come and go fast, and firm decisions that are hard to revise, so re-check before acting."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Dứt khoát, chịu áp lực, tự lập; học cách xin ý kiến trước khi thực hiện việc lớn.",
+    "en": "Decisive, pressure-tolerant, self-reliant; ask for views before big moves."
+   },
+   "phu-the": {
+    "vi": "Bạn đời mạnh mẽ, nhiều chính kiến; chia sẻ chuyện tiền bạc sớm và kết hôn khi đã sẵn sàng giúp giảm va chạm.",
+    "en": "A strong, opinionated partner; early money talk and marrying when ready ease friction."
+   },
+   "tai-bach": {
+    "vi": "Tiền tự gây dựng, có đợt lớn nhưng cũng dễ hao vì tranh chấp; cẩn trọng với hợp đồng.",
+    "en": "Self-built money in big spells, but disputes can drain it; be careful with contracts."
+   },
+   "tat-ach": {
+    "vi": "Làm việc cường độ cao, dễ va đập; chú ý an toàn và nghỉ ngơi.",
+    "en": "High-intensity work and knocks; mind safety and rest."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài mạnh dạn, cứng cỏi; giữ lịch sự để không gây va chạm không cần thiết.",
+    "en": "Bold and tough outside; keep courtesy to avoid needless clashes."
+   },
+   "no-boc": {
+    "vi": "Quanh bạn dễ lọc ra người thật sự có năng lực và trung thành, ít người xã giao.",
+    "en": "You sift out those who are truly able and loyal; few casual acquaintances."
+   },
+   "quan-loc": {
+    "vi": "Mạnh ở việc có quyền và kỷ luật như quân cảnh, an ninh, tài chính; thích tự quyết.",
+    "en": "Strong in authority and discipline roles like police, security, finance; likes deciding."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "4182be3d"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_co+thien_luong",
+  "stars": [
+   "thien_co",
+   "thien_luong"
+  ],
+  "name": {
+   "vi": "Cơ Lương đồng cung",
+   "en": "Heavenly Mechanism and Heavenly Beam"
+  },
+  "text": {
+   "vi": "Thiên Cơ nhanh trí, Thiên Lương che chở, nên cặp này vừa mưu lược vừa thiện lương: giỏi bày kế, hay lo cho người khác và có xu hướng nghiên cứu, tôn giáo, giáo dục. Đứng chung ở Thìn hoặc Tuất, cổ thư nói 'không nhỏ' khi đủ cát. Hợp y tế, giáo dục, phúc lợi, tham mưu. Dễ vấp là lo thay cho người, nghĩ nhiều rồi hành động chậm, tài lộc tăng từ từ và có thể cần đổi nghề vài lần mới ổn định.",
+   "en": "Heavenly Mechanism is quick and Heavenly Beam shelters, so the pair is strategic and kind: good at plans, often worried for others, inclined to research, faith or education. It meets in Chen or Xu, which the classic calls 'no small help' when supported. It suits health, education, welfare and advisory work. The snags are carrying others' worries, overthinking and slow action, and fortune that builds gradually, sometimes after a few career changes."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Thiện lương, hay giúp người; cần chừa thời gian cho bản thân thay vì gánh việc của mọi người.",
+    "en": "Kind and helpful; leave time for yourself instead of carrying everyone's tasks."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả ngay thẳng, đáng tin; thường hợp hơn khi cưới muộn.",
+    "en": "Described as upright and dependable; a later union often fits better."
+   },
+   "tai-bach": {
+    "vi": "Tiền từ chuyên môn và kế hoạch, ít bùng nổ; tích lũy dần, đôi khi qua vài lần đổi hướng.",
+    "en": "Money through skill and planning, rarely explosive; accumulates slowly, sometimes after a few changes of direction."
+   },
+   "quan-loc": {
+    "vi": "Hợp tham mưu, y tế, giáo dục, phúc lợi; khó nổi bật nếu thiếu cát tinh nhưng bền.",
+    "en": "Fits advisory, health, education and welfare; less prominent without helpers but lasting."
+   },
+   "dien-trach": {
+    "vi": "Nguồn so sánh Cơ Lương, Nhật Lương, Đồng Lương trong cung này; tóm lại thiên về ổn định nhẹ nhàng, nhà là nơi nghỉ.",
+    "en": "Sources compare this with Sun-Beam and Concord-Beam here; in short, quiet stability, home as a place of rest."
+   },
+   "phuc-duc": {
+    "vi": "Nhiều lo nghĩ vì người khác, thiên về tâm linh hoặc triết lý; thiền hay đi bộ giúp giảm nghĩ.",
+    "en": "Much worry for others and a spiritual or philosophical bent; meditation or walking quiets the mind."
+   },
+   "phu-mau": {
+    "vi": "Dựa nhiều vào lời khuyên của người lớn tuổi; cũng hay là người cha mẹ chăm lo cho nhà.",
+    "en": "Leans on elders' advice; often the one who looks after the family."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "2c2f49b6"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_dong+thien_luong",
+  "stars": [
+   "thien_dong",
+   "thien_luong"
+  ],
+  "name": {
+   "vi": "Đồng Lương đồng cung",
+   "en": "Heavenly Concord and Heavenly Beam"
+  },
+  "text": {
+   "vi": "Thiên Đồng phúc hậu hiền hòa, Thiên Lương che chở nên cặp này dễ có người lớn tuổi hoặc quý nhân giúp, sống thoải mái, thiện lương. Đứng chung ở Dần hoặc Thân, Dần thường được tả khá hơn về tiền. Hợp việc phục vụ, y tế, giáo dục, công tác xã hội và công chức. Dễ vấp là thiếu động lực vì quá thoải mái, ngại cạnh tranh, và nếu gặp thêm sao thủ thế thì thành bảo thủ; tiền thường tự gây dựng và khá lên ở trung niên.",
+   "en": "Easygoing Heavenly Concord and sheltering Heavenly Beam make this pair kind-hearted and comfortable, often helped by elders or benefactors. It meets in Yin or Shen, with Yin usually described as better for money. It suits service, health, education, social work and civil roles. The snags are low drive from too much comfort, shyness about competition, and conservatism if cautious stars join; money usually builds through own effort and improves in middle age."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Hiền, dễ chịu, được lòng người; đặt mục tiêu cụ thể để không trôi theo thói quen.",
+    "en": "Gentle, easy and liked; set concrete goals so you do not drift."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả hiền và đáng tin; sức bền của quan hệ đến từ sự thấu hiểu, không cần ồn ào.",
+    "en": "Described as kind and dependable; durability comes from understanding, not drama."
+   },
+   "tai-bach": {
+    "vi": "Tiền từ nghề đều đặn, khá hơn ở trung niên; ưu tiên lựa chọn ít rủi ro.",
+    "en": "Money from steady work, improving in middle age; prefer low-risk choices."
+   },
+   "quan-loc": {
+    "vi": "Hợp công việc phục vụ, giáo dục, y tế, công chức; kinh doanh khi có cát tinh hỗ trợ.",
+    "en": "Fits service, education, health, civil roles; business when helpers support."
+   },
+   "dien-trach": {
+    "vi": "Nguồn so sánh Đồng Lương với Cơ Lương, Nhật Lương trong cung này; nghiêng về nhà ấm, không quá phô trương.",
+    "en": "Sources compare it with other Beam pairs here; leans to a warm, modest home."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm an hòa, ít tranh giành; cần thêm thử thách nhỏ để không nhàm.",
+    "en": "Peaceful inside with little scramble; a few small challenges keep it from dullness."
+   },
+   "phu-mau": {
+    "vi": "Có người lớn che chở và chỉ bảo; bạn cũng hay chăm lo lại.",
+    "en": "Elders shelter and guide you; you tend to care for them in turn."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "4b312314"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_phu+tu_vi",
+  "stars": [
+   "thien_phu",
+   "tu_vi"
+  ],
+  "name": {
+   "vi": "Tử Phủ đồng cung",
+   "en": "Purple Star and Heavenly Storehouse"
+  },
+  "text": {
+   "vi": "Tử Vi cho uy và tầm nhìn, Thiên Phủ cho sự vững vàng và biết giữ của, nên cặp này điềm đạm, đáng tin, hợp làm người điều hành và giữ gìn. Cổ thư nói 'Tử Phủ đồng cung, cả đời phúc dày', còn nguồn hiện đại nhắc cần Tả Phụ, Hữu Bật; gặp Không, Kiếp thì khí chất giảm đi. Đứng chung ở Dần hoặc Thân. Mạnh ở quản trị, tích lũy, bất động sản. Dễ vấp là quá thận trọng, sĩ diện, giữ chặt khuôn nếp nên bỏ lỡ thay đổi.",
+   "en": "Purple Star brings authority and vision, Heavenly Storehouse steadiness and thrift, so the pair is composed, dependable and suited to running and preserving things. The classic says 'Purple and Storehouse together, a life of deep blessing' while modern sources add that Left and Right Assistants help and Void and Robbery erode it. It meets in Yin or Shen. It excels in administration, saving and property. The snags are over-caution, face-saving and sticking to routine so changes are missed."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Điềm đạm, có uy, hợp vị trí điều hành; bớt giữ thể diện sẽ dễ nghe góp ý.",
+    "en": "Composed and authoritative, fit for managing; less face-saving makes feedback easier to take."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả vững vàng, có năng lực; nhiều nguồn khuyên cưới muộn để hợp hơn.",
+    "en": "Described as steady and capable; many sources suggest later marriage."
+   },
+   "tai-bach": {
+    "vi": "Thiên về tích lũy, đầu tư thận trọng; thu nhập theo vị trí hơn là cược.",
+    "en": "Leans to saving and careful investing; income follows position more than speculation."
+   },
+   "quan-loc": {
+    "vi": "Hợp quản lý trong tổ chức lớn; có Tả Hữu thì đường lên rõ.",
+    "en": "Fits management in large organizations; Left and Right Assistants clarify the rise."
+   },
+   "dien-trach": {
+    "vi": "Thiên về tích trữ bất động sản và nền nhà vững; biết giữ gìn lâu dài.",
+    "en": "Leans to saving property and a solid home base; keeps things long-term."
+   },
+   "phuc-duc": {
+    "vi": "Nội tâm đề cao trật tự, thanh thản khi mọi thứ vào nề nếp; nên cho phép mình linh hoạt.",
+    "en": "Values order inside, calm when things are in place; allow yourself some flexibility."
+   },
+   "phu-mau": {
+    "vi": "Thường có người lớn nghiêm nghị mà đáng tin; bạn cũng quen nhận vai trò dẫn dắt trong gia đình.",
+    "en": "Often an upright, reliable elder; you also tend to take the guiding role at home."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "05727ccb"
+   },
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "c7fa9692"
+   }
+  ],
+  "consensus": "consensus",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_phu+vu_khuc",
+  "stars": [
+   "thien_phu",
+   "vu_khuc"
+  ],
+  "name": {
+   "vi": "Vũ Phủ đồng cung",
+   "en": "Martial Star and Heavenly Storehouse"
+  },
+  "text": {
+   "vi": "Vũ Khúc kiếm tiền và quyết đoán, Thiên Phủ giữ của và vững, nên cặp này được xem như bộ tiền bạc cân đối: biết làm, biết giữ, chi tiêu có tính toán. Đứng chung ở Tý hoặc Ngọ, cổ thư coi là thế vượng. Hợp ngân hàng, chứng khoán, kế toán, tài chính doanh nghiệp, cả công chức. Dễ vấp là chú ý tiền hơn tình cảm, bề ngoài hiền nhưng bên trong tính toán, và tránh đầu cơ vì không hợp bản chất giữ vốn.",
+   "en": "Martial Star earns and decides, Heavenly Storehouse keeps and steadies, so the pair is a balanced money setup: able to earn, careful to keep and spend by plan. It meets in Zi or Wu, which the classic rates as a strong seat. It suits banking, securities, accounting, corporate finance and public service. The snags are putting money ahead of feelings, a gentle look with a calculating inside, and speculation that fights the capital-keeping nature."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Thực tế, chắc tay, nói ít làm nhiều; nên mở lòng hơn với người thân.",
+    "en": "Practical and steady, says little and does much; open up more to loved ones."
+   },
+   "phu-the": {
+    "vi": "Bạn đời thực tế, giỏi tiền bạc; cần chủ động quan tâm cảm xúc vì dễ bị bỏ quên.",
+    "en": "A practical, money-wise partner; actively attend to feelings, which are easily overlooked."
+   },
+   "tai-bach": {
+    "vi": "Cấu hình tài chính khá cân đối: kiếm và giữ đi cùng nhau; đầu tư dài hạn hợp hơn đầu cơ.",
+    "en": "A balanced money setup: earning and keeping go together; long-term investing suits better than speculation."
+   },
+   "quan-loc": {
+    "vi": "Hợp ngân hàng, kế toán, tài chính doanh nghiệp, công chức; tiến lên bền từng bước.",
+    "en": "Fits banking, accounting, corporate finance, civil roles; a steady stepwise rise."
+   },
+   "dien-trach": {
+    "vi": "Biết gom tài sản cố định dần dần; chọn nhà đất có tính toán hơn là chạy theo.",
+    "en": "Gathers fixed assets step by step; choose property by calculation, not by chasing."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "7172e99a"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "a3897281"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_tuong+tu_vi",
+  "stars": [
+   "thien_tuong",
+   "tu_vi"
+  ],
+  "name": {
+   "vi": "Tử Tướng đồng cung",
+   "en": "Purple Star and Heavenly Minister"
+  },
+  "text": {
+   "vi": "Tử Vi đứng đầu, Thiên Tướng biết giúp và giữ lễ, nên cặp này vừa có uy vừa gần gũi: ấm áp, nguyên tắc, thương người khó và ghét bất công. Đứng chung ở Thìn hoặc Tuất. Hợp hành chính, pháp lý, vai trò trợ lý, thư ký, tham mưu trong cơ quan lớn. Dễ vấp là chịu nhiều trách nhiệm cho người khác, ngại tranh giành nên dễ thiệt, và thiếu thêm cát tinh thì khó thể hiện hết.",
+   "en": "Purple Star leads while Heavenly Minister helps and keeps manners, so the pair is authoritative yet approachable: warm, principled, caring toward the struggling and averse to unfairness. It meets in Chen or Xu. It suits administration, law, assistant, secretary and advisory roles in larger bodies. The snags are carrying others' responsibilities, shying from competition and losing out, and not showing full strength without extra helpful stars."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Ấm áp, nguyên tắc, hay đứng ra giúp; chú ý đặt giới hạn để không bị lạm dụng.",
+    "en": "Warm, principled, quick to help; set limits so you are not taken advantage of."
+   },
+   "phu-the": {
+    "vi": "Bạn đời được mô tả tế nhị, hiền hòa; quan hệ vững nhưng cần thêm điều mới để không đơn điệu.",
+    "en": "A considerate, good-tempered partner; steady, but add novelty to avoid monotony."
+   },
+   "tai-bach": {
+    "vi": "Thu nhập từ lương hoặc quản lý, tích lũy đều; không hợp đầu cơ.",
+    "en": "Income from salary or management, saved steadily; not suited to speculation."
+   },
+   "quan-loc": {
+    "vi": "Hợp hành chính, pháp lý, trợ lý, tham mưu; đường tiến theo năng lực và tín nhiệm.",
+    "en": "Fits administration, law, assistant and advisory roles; progress by ability and trust."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "061dd244"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ },
+ {
+  "id": "thien_tuong+vu_khuc",
+  "stars": [
+   "thien_tuong",
+   "vu_khuc"
+  ],
+  "name": {
+   "vi": "Vũ Tướng đồng cung",
+   "en": "Martial Star and Heavenly Minister"
+  },
+  "text": {
+   "vi": "Vũ Khúc quyết đoán, Thiên Tướng giữ nguyên tắc và lễ nghĩa, nên cặp này ngay thẳng, trọng công bằng và thận trọng với tiền. Đứng chung ở Dần hoặc Thân, cổ thư xếp là thế 'đắc địa'. Hợp kế toán, kiểm toán, tài chính, pháp lý, nơi cần minh bạch. Tiền thường từ công việc ổn định hoặc người nâng đỡ, tích lũy chậm. Dễ vấp là quan hệ lịch sự nhưng thiếu nồng ấm, cứng nhắc theo quy tắc và ngại mạo hiểm.",
+   "en": "Martial Star is decisive and Heavenly Minister keeps principle and courtesy, so the pair is upright, fair and careful with money. It meets in Yin or Shen, which the classic calls a 'well-placed' seat. It suits accounting, auditing, finance and law, where transparency matters. Money usually comes from steady work or supporters and builds slowly. The snags are relationships that are polite but lack warmth, rigidity about rules and reluctance to take risks."
+  },
+  "byPalace": {
+   "menh": {
+    "vi": "Ngay thẳng, thận trọng với tiền; đừng để sự đúng mực che mất cảm xúc thật.",
+    "en": "Upright and careful with money; do not let propriety hide real feelings."
+   },
+   "phu-the": {
+    "vi": "Bạn đời thực tế, đáng tin; quan hệ lịch sự hòa thuận, cần thêm bày tỏ tình cảm.",
+    "en": "A practical, reliable partner; polite and harmonious, needs more open affection."
+   },
+   "tai-bach": {
+    "vi": "Quản lý tiền kỷ luật, tích lũy chậm từ công việc ổn định hoặc người nâng đỡ; khó nhận lợi nhanh.",
+    "en": "Disciplined money handling, slow savings from steady work or supporters; little quick gain."
+   },
+   "thien-di": {
+    "vi": "Ra ngoài giữ đúng mực, dễ tạo lòng tin; nên chủ động mở rộng quan hệ.",
+    "en": "Proper outside and easy to trust; take initiative widening your circle."
+   },
+   "quan-loc": {
+    "vi": "Hợp kế toán, kiểm toán, tài chính, pháp lý; minh bạch và chuẩn mực là điểm cộng.",
+    "en": "Fits accounting, auditing, finance and law; transparency and standards are assets."
+   }
+  },
+  "sources": [
+   {
+    "kind": "classic",
+    "opened": true,
+    "id": "de999558"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "96bfe800"
+   },
+   {
+    "kind": "modern",
+    "opened": true,
+    "id": "24425b2f"
+   }
+  ],
+  "consensus": "thin",
+  "review": "ai-draft"
+ }
+]

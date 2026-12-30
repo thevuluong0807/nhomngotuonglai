@@ -116,7 +116,7 @@
     $$("#phases li").forEach(li => { const me = li.dataset.for === s; me ? li.setAttribute("aria-current", "step") : li.removeAttribute("aria-current"); li.classList.toggle("done", !me && li.dataset.for === "birth"); $("button", li).disabled = me || li.dataset.for === "chart" && !chart; });
     $("#back").hidden = s === "birth"; $("#panel").classList.remove("open");
     $("#opts-" + s).append($("#opts")); $("#o-res").textContent = "";
-    if (s === "birth") { log(); preview(); } else draw();
+    if (s === "birth") { log(); preview(); tell(); } else draw();
     if (move) { scrollTo({ top: 0, behavior: "instant" }); $(s === "birth" ? "#h-birth" : "#h-chart").focus({ preventScroll: true }); }
   }
   function go(s) { history.pushState({ tv: s }, ""); show(s, true); if (s === "chart") { const b = $("#board"); b.classList.add("fresh"); setTimeout(() => b.classList.remove("fresh"), 900); } }
@@ -161,14 +161,14 @@
     ln.siHua.filter(x => x.palace === i).forEach(x => out.push(h("span", "", nm(T.STARS[x.star]) + " ", hoaTag(x.hoa, t("tv.ls"))))); if (ln.tieuHan === i) out.push(el("i", "th", t("tv.th"))); return out;
   }
   function heart() {
-    const P = chart.pillars, box = el("div", "hc");
+    const P = chart.pillars, box = el("div", "hc"); box.dataset.private = "";
     put(box, el("h3", "", birth.name || t("tv.noname")), el("p", "sub", nm(chart.amDuong) + " · " + nm(chart.cuc)));
     put(box, h("div", "pil", ...["year", "month", "day", "hour"].map(k => h("div", "", el("small", "", t("tv.i." + k)), el("b", "", nm(P[k])), han(P[k])))), facts()); return box;
   }
   function facts() {
     const L = chart.lunar, d = el("dl", "facts"), lunar = F("tv.l.date", { d: L.day, m: L.month, n: L.leap ? t("tv.l.leap") : "" }), at = i => inPalace(i) + ", " + F("tv.i.at", { x: nm(T.BRANCHES[i]) });
     [["solar", dmy(birth) + ", " + clock(birth)], ["lunar", lunar + ", " + F("tv.l.year", { y: nm(chart.pillars.year) })], ["nap", nm(chart.banMenh)], ["cuc", nm(chart.cuc)], ["menh", F("tv.i.at", { x: nm(T.BRANCHES[chart.menh]) })], ["than", at(chart.than)], ["mc", nm(chart.menhChu)], ["tc", nm(chart.thanChu)]]
-      .forEach(([k, v]) => { const r = h("div", "", el("dt", "", t("tv.i." + k)), el("dd", "", v)); r.dataset.k = k; d.append(r); }); return d;
+      .forEach(([k, v]) => { const r = h("div", "", el("dt", "", t("tv.i." + k)), el("dd", "", v)); r.dataset.k = k; d.append(r); }); d.dataset.private = ""; return d;
   }
 
   // Tô sáng: tam phương tứ chính, đại vận, năm, sao đang xem
@@ -197,7 +197,7 @@
   $("#board").addEventListener("click", e => { const c = e.target.closest(".cell"); if (!c) return; const s = wide.matches && e.target.closest(".st"); pick(+c.dataset.i, s && s.dataset.s); });
   $("#p-close").addEventListener("click", () => { const i = view; clear(); $("#c-" + i).focus({ preventScroll: true }); });
   const clear = () => { focus = star = null; $("#panel").classList.remove("open"); mark(); panel(); };
-  addEventListener("keydown", e => { if (e.key === "Escape" && step === "chart" && !e.defaultPrevented && !$("dialog[open]") && (focus !== null || star || $("#panel").classList.contains("open"))) clear(); });
+  addEventListener("keydown", e => { if (e.key === "Escape" && step === "chart" && !e.defaultPrevented && !e.target.closest(".as-panel") && !$("dialog[open]") && (focus !== null || star || $("#panel").classList.contains("open"))) clear(); });
 
   // ===== Khung chi tiết =====
   const dl = rows => h("dl", "p-dl", ...rows.filter(r => r[1]).map(([k, v]) => h("div", "", el("dt", "", t(k)), h("dd", "", v))));
@@ -207,8 +207,8 @@
   function load() {
     if (bookLoad || book && !bookErr) return; bookErr = false;
     const get = f => fetch("/data/tuvi/" + f + ".json").then(r => r.ok ? r.json() : Promise.reject(r.status)), map = l => Object.fromEntries(l.map(x => [x.id.replace(/-/g, "_"), x]));      // cung trong dữ liệu ghi phu-mau, lõi ghi phu_mau
-    const soft = f => get(f).catch(e => { if (e !== 404) bookErr = true; return []; });      // tệp sao × cung: thiếu thì dùng lời chung của sao
-    bookLoad = Promise.all([...["palaces", "extras", "stars-major", "stars-minor", "stars-more", "stars-thin"].map(get), ...["combos-a", "combos-b", "combos-c", "combos-minor"].map(soft)]).then(([p, x, ...st]) => { book = { palace: map(p), star: map(st.slice(0, 4).flat()), combo: map(st.slice(4).flat()), x }; }, () => { bookErr = true; }).then(() => {
+    const soft = f => get(f).catch(e => { if (e !== 404 && !(e instanceof SyntaxError)) bookErr = true; return []; });      // tệp tổ hợp: thiếu thì bỏ qua (Pages trả trang chủ thay cho tệp thiếu, nên JSON hỏng cũng là thiếu)
+    bookLoad = Promise.all([...["palaces", "extras", "stars-major", "stars-minor", "stars-more", "stars-thin"].map(get), ...["combos-a", "combos-b", "combos-c", "combos-minor", "pairs", "helpers", "conclusions"].map(soft)]).then(([p, x, ...st]) => { const [pairs, help, end] = st.splice(8), rows = o => Array.isArray(o) ? o : o.helpers || o.pairs || [], ends = Array.isArray(end) ? end : (end.data || []).map(c => ({ sources: end.sources, consensus: end.consensus, ...c })); book = { palace: map(p), star: map(st.slice(0, 4).flat()), combo: map(st.slice(4).flat()), x, pairs, helpers: rows(help), clusters: help.clusters || [], end: Object.fromEntries(ends.map(c => [TUVI_COMBINE.norm(c.palace), c])) }; }, () => { bookErr = true; }).then(() => {
       bookLoad = null; const old = $("#p-body .p-read"); if (!chart || step !== "chart" || !old) return;
       const a = document.activeElement, k = old.contains(a) && ["s", "go"].find(k => a.dataset[k]), sel = k && `[data-${k}="${a.dataset[k]}"]`; old.replaceWith(reading()); foot(); const f = sel && $("#p-body .p-read " + sel); if (f) f.focus({ preventScroll: true });
     });
@@ -240,28 +240,51 @@
     const item = (s, at, away) => { const k = combo(s.id, p), g = book && book.star[s.id]; return h("div", "p-star " + s.kind, h("h5", "", starBtn(s, at, !away), away && el("i", "now", F("tv.d.lent", { p: inPalace(at) }))), ...(k ? comboText(s, k, away) : g ? [el("p", "", first(g.essence))] : [])); };
     return [el("p", "scope", c ? first(c.covers) : t("tv.c." + p.id)), h("section", "p-t p-own", el("h4", "", t("tv.d.own")), wait,
       ...mj.map(s => item(s, p.index)), !mj.length && el("p", "p-none", F(lent.length ? "tv.d.none.lent" : "tv.d.none", { p: inPalace(m12(p.index + 6)) })), ...lent.map(s => item(s, m12(p.index + 6), true)),
-      ...told.map(s => item(s, p.index)), rest.length && h("div", "p-rest", el("h5", "", t(mj.length + told.length ? "tv.d.rest" : "tv.d.rest0")), h("div", "", ...rest.map(s => starBtn(s, p.index, true)))), gist(p, mj.length ? mj : lent, told)), c && theory(p, c)];
+      ...told.map(s => item(s, p.index)), rest.length && h("div", "p-rest", el("h5", "", t(mj.length + told.length ? "tv.d.rest" : "tv.d.rest0")), h("div", "", ...rest.map(s => starBtn(s, p.index, true))))), together(p), conclusion(p), c && theory(p, c)];
   }
-  // Tóm lại: chọn câu có sẵn trong lời của sao nổi nhất, không viết thêm ý. Một sao thì đoạn trên đã đủ. Dò trên bản Việt, bản Anh lấy câu cùng thứ tự.
-  const WARN = [/canh|mặt trái|cái giá|dễ vướng|coi chừng|cẩn thận|lưu ý/i, /nhưng|(^| )dễ |nên |tránh|đừng|để ý/i], cut = x => x.split(/(?<=[.!?]) /);
-  function gist(p, lead, told) {
-    const all = [...lead, ...told].filter(s => combo(s.id, p)), cand = all.filter(s => lead.includes(s)); if (all.length < 2 || !cand.length) return "";
-    const own = p.stars.includes(cand[0]), top = cand.reduce((a, s) => own && LIT[s.brightness] > LIT[a.brightness] ? s : a), x = combo(top.id, p).text, vi = cut(x.vi), here = cut(tx(x)), at = WARN.map(r => vi.findLastIndex((q, i) => i && r.test(q))).find(i => i > 0);
-    return h("p", "p-gist", el("b", "", t("tv.d.gist") + " "), F("tv.d.gist.top", { s: nm(top) + (own && top.brightness ? " (" + nm(T.BRIGHTNESS[top.brightness]) + ")" : "") }), at && " " + (here.length === vi.length ? here[at] : here[here.length - 1]));
+  // Sao đi cùng nhau + kết luận: tuvi-combine.js ghép và chấm giọng, ở đây chỉ dựng chữ
+  const D_AT = { 6: "tv.d.from.opp", 4: "tv.d.from.tri", 8: "tv.d.from.tri", 1: "tv.d.from.side", "-1": "tv.d.from.side" }, spotAt = (p, d) => m12(p.index + d);
+  const mixed = p => book ? TUVI_COMBINE.mix(chart, p, book).filter(x => has(x.row.text)) : [];
+  const placeText = (x, p) => { const o = Object.entries(x.row.byPalace || {}).find(([k]) => TUVI_COMBINE.norm(k) === p.id); return o && has(o[1]) ? o[1] : null; };
+  const mixName = r => { const k = "tv.cl." + r.id; return t(k) !== k ? t(k) : has(r.name) ? tx(r.name) : ""; }, SOFT = { thin: "tv.d.soft.thin", "schools-differ": "tv.d.soft.differ" };
+  function mixRow(x, p, brief) {
+    const away = [...new Set(x.stars.filter(q => q.d && !(x.lent && q.d === 6 && q === x.stars[0])).map(q => D_AT[q.d]))], at = placeText(x, p), names = x.stars.map(q => starBtn(q.s, spotAt(p, q.d))), title = mixName(x.row), soft = SOFT[x.row.consensus];
+    return h("div", "p-mix", title && el("h5", "p-mixn", title), h("div", "p-mixs", ...names.flatMap((b, i) => i ? [el("span", "plus", "+"), b] : [b]), x.lent && x.type === "pair" ? el("i", "now", t("tv.d.from.lent")) : away.length > 0 && el("i", "now", away.map(k => t(k)).join(", ")), !brief && soft && el("i", "soft", t(soft))),
+      brief ? el("p", "", first(x.row.text)) : para(x.row.text), at && h("p", "lit", el("b", "", F("tv.d.inp", { p: nm(p) }) + ": "), tx(at)), !brief && remark(x.row));
+  }
+  const MIX = 6;
+  function together(p) { const l = mixed(p).map(x => mixRow(x, p)); return l.length > 0 && h("section", "p-t p-together", el("h4", "", t("tv.d.mix")), ...l.slice(0, MIX), l.length > MIX && more(F("tv.d.mix.more", { n: l.length - MIX }), ...l.slice(MIX))); }
+  // Câu "Vì sao": đúng những sao đã vào điểm, sao trong cung nêu trước
+  function why(p, r) {
+    const own = p.stars.filter(s => s.kind === "major"), lent = across(p), lit = l => l.map(s => nm(s) + (s.brightness ? " (" + nm(T.BRIGHTNESS[s.brightness]) + ")" : "")).join(", ");
+    const list = l => { const n = l.map(x => (x.hoa ? F("tv.d.why.hoa", { h: nm(T.HOA[x.hoa]), s: nm(T.STARS[x.id]) }) : nm(T.STARS[x.id])) + (x.d ? " (" + t(x.d === 6 ? "tv.d.why.opp" : "tv.d.why.tri") + ")" : "")); return n.slice(0, 5).join(", ") + (n.length > 5 ? F("tv.d.why.more", { n: n.length - 5 }) : ""); };
+    return h("p", "p-why", el("b", "", t("tv.d.why") + " "), [own.length ? F(r.light >= 1 ? "tv.d.why.lit" : r.light < 0 ? "tv.d.why.dim" : "tv.d.why.mid", { s: lit(own) }) : F("tv.d.why.none", { s: lent.map(nm).join(", "), p: inPalace(m12(p.index + 6)) }), r.good.length && F("tv.d.why.good", { l: list(r.good) }), r.bad.length && F("tv.d.why.bad", { l: list(r.bad) })].filter(Boolean).join(" "));
+  }
+  const verdict = p => { const c = book && book.end[p.id], r = c && TUVI_COMBINE.tone(chart, p), o = r && c.tones && c.tones[r.id]; return o && has(o.lead) ? { c, r, o } : null; };
+  function conclusion(p) {
+    const v = verdict(p); if (!v) return false; const { c, r, o } = v;
+    const box = h("section", "p-t p-end", el("h4", "", F("tv.d.end", { p: nm(p) })), el("p", "p-lead", tx(o.lead)), has(o.body) && para(o.body), has(o.tip) && h("p", "p-tip", el("b", "", t("tv.d.tip") + " "), tx(o.tip)), why(p, r), remark(c)); box.dataset.tone = r.id; return box;
+  }
+  // Khung sao: các sao cùng cung (bấm để nhảy) và lời ngắn của những tổ hợp trong cung có sao này
+  const mates = (s, p) => p.stars.filter(x => x.id !== s.id && (x.kind === "major" || x.kind === "minor"));
+  const mixOf = (s, p) => mixed(p).filter(x => !x.lent && x.stars.every(q => !q.d) && x.stars.some(q => q.s.id === s.id)).slice(0, 3);
+  function company(s, p, l) {
+    const m = mates(s, p); return (m.length > 0 || l.length > 0) && h("section", "p-t p-with", el("h4", "", t("tv.d.with")), m.length > 0 && h("div", "p-mixs", ...m.map(x => starBtn(x, p.index))), ...l.map(x => mixRow(x, p, true)));
   }
   function theory(p, c) {
     const link = k => { const b = btn("lk", inPalace(m12(p.index + k))); b.dataset.go = m12(p.index + k); return b; }, T3 = book.x.tamPhuong, long = tx(c.covers).slice(first(c.covers).length).trim();
     return more(t("tv.d.how"), long && el("p", "", long), para(c.starsMeaning), para(c.balance), para(c.readWith), dl([["tv.tri", h("span", "", link(4), link(8))], ["tv.opp", link(6)]]), para(T3.what), para(T3.why), para(T3.caution));
   }
   function starRead(s, p, c) {
-    const lit = LIT[s.brightness], X = book.x, H = s.siHua && X.siHua[HK(s.siHua)], own = H && c.siHua && c.siHua[HK(s.siHua)], k = combo(s.id, p), S = T.STARS[s.id], B = X.brightnessScale, out = [];
+    const lit = LIT[s.brightness], X = book.x, H = s.siHua && X.siHua[HK(s.siHua)], own = H && c.siHua && c.siHua[HK(s.siHua)], k = combo(s.id, p), S = T.STARS[s.id], B = X.brightnessScale, mine = mixOf(s, p), out = [];
     if (k) out.push(h("section", "p-t p-own", el("h4", "", F("tv.d.at", { s: nm(s), p: nm(p) })), ...comboText(s, k)));
+    out.push(company(s, p, mine));
     const short = first(c.essence, 2), long = tx(c.essence).slice(short.length).trim(); out.push(k ? sec("tv.d.core", el("p", "", short)) : el("p", "", short));
     const side = q => c[q] && h("section", "p-t side" + (lit ? " on" : ""), h("h4", "", t("tv.d." + q + (s.brightness ? "" : "0"))), para(c[q])), shown = lit === 1 ? ["strong"] : lit === -1 ? ["weak"] : ["strong", "weak"];
     if (lit === 0) out.push(el("p", "hint", t("tv.d.mid"))); out.push(...shown.map(side));
     const faces = ["light", "shadow", "watch"].filter(q => c[q]); if (faces.length) out.push(h("dl", "p-dl", ...faces.map(q => h("div", "", el("dt", "", t("tv.d." + q)), el("dd", "", tx(c[q]))))));
     // sao đi cùng: chỉ nêu khi sao kia có mặt trong cùng cung hoặc tam phương tứ chính
-    const rel = [[0, "tv.d.same"], [4, "tv.tri"], [8, "tv.tri"], [6, "tv.opp"]], met = (c.withStars || []).flatMap(w => { const r = rel.find(([d]) => chart.palaces[m12(p.index + d)].stars.some(x => x.id === w.with)); return r ? [h("li", "", h("b", "", nm(T.STARS[w.with])), " ", el("i", "now", r[0] ? t(r[1]) + ": " + inPalace(m12(p.index + r[0])) : t(r[1])), para(w))] : []; });
+    const rel = [[0, "tv.d.same"], [4, "tv.tri"], [8, "tv.tri"], [6, "tv.opp"]], met = (c.withStars || []).filter(w => !mine.some(x => x.stars.some(q => q.s.id === w.with))).flatMap(w => { const r = rel.find(([d]) => chart.palaces[m12(p.index + d)].stars.some(x => x.id === w.with)); return r ? [h("li", "", h("b", "", nm(T.STARS[w.with])), " ", el("i", "now", r[0] ? t(r[1]) + ": " + inPalace(m12(p.index + r[0])) : t(r[1])), para(w))] : []; });
     if (met.length) out.push(sec("tv.d.met", h("ul", "p-met", ...met)));
     if (H) out.push(h("section", "p-t h-" + s.siHua, el("h4", "", F("tv.d.hoa", { h: nm(T.HOA[s.siHua]) })), ...(own ? [para(own)] : [el("p", "hint", t("tv.d.hoa.none")), para(H.essence)])));
     const deep = [long && el("p", "", long), remark(c), lit && !shown.includes(lit > 0 ? "weak" : "strong") && side(lit > 0 ? "weak" : "strong"), s.brightness && para(B.levels[s.brightness]), s.brightness && para(B.caution), own && para(H.essence), H && para(H.watch), H && H.note && para(H.note), S && dl([["tv.s.by", t("tv.by." + by(s))], ["tv.s.src", [...new Set(S.sources.map(q => t("tv.src." + q)))].join(", ")]])].filter(Boolean);
@@ -270,15 +293,22 @@
   // Chân khung: một dòng cho cả khung. Cổ thư trong dữ liệu đều là các quyển của một bộ Toàn Thư: tính là 1
   function foot() {
     const p = chart.palaces[view], s = star && spot(p, star); if (!book) return;
-    const told = s ? [s] : [...p.stars, ...across(p)], used = [!s && book.palace[p.id], ...told.flatMap(x => [combo(x.id, p), (s || x.kind === "major" && !combo(x.id, p)) && book.star[x.id]])].filter(Boolean), open = used.flatMap(c => c.sources || []).filter(x => x.opened);
+    const mix = s ? mixOf(s, p) : mixed(p), told = s ? [s] : [...p.stars, ...across(p)], used = [!s && book.palace[p.id], ...told.flatMap(x => [combo(x.id, p), (s || x.kind === "major" && !combo(x.id, p)) && book.star[x.id]]), ...mix.map(x => x.row), !s && (verdict(p) || {}).c].filter(Boolean), open = used.flatMap(c => c.sources || []).filter(x => x && x.opened);
     const n = new Set(open.filter(x => /^(modern|book|folk)$/.test(x.kind)).map(x => x.id || x.url || x.name)).size;
     const thin = told.filter(x => [combo(x.id, p), s && book.star[x.id]].some(c => c && c.consensus === "thin")).map(nm).join(", ");
     $("#p-body .p-foot").textContent = [t("tv.d.trend"), n ? F(open.some(x => x.kind === "classic") ? "tv.d.src" : "tv.d.src.new", { n }) + "." : used.length ? t("tv.d.src.none") + "." : "", thin && F("tv.d.thin", { s: thin }), t("tv.d.draft")].filter(Boolean).join(" ");
   }
+  // mã các sao khác trong cung cho trợ lý ("van_xuong" hoặc "van_xuong:ky"), chính tinh trước, tối đa 12
+  const codes = (p, s) => ["major", "minor", "aux"].flatMap(k => p.stars.filter(x => x.kind === k && !(s && x.id === s.id))).slice(0, 12).map(x => x.id + (x.siHua ? ":" + x.siHua : ""));
+  // Báo cho trợ lý (assistant.js) đang xem gì; chưa chọn cung hay sao thì null
+  function tell(p, s) {
+    const on = step === "chart" && chart && (s || focus !== null), ctx = on && { page: "tuvi", kind: s ? "star" : "palace", id: s ? s.id : p.id, palace: p.id, ...(s ? { brightness: s.brightness ? T.BRIGHTNESS[s.brightness].en : "", siHua: s.siHua || "" } : {}), others: codes(p, s) };
+    document.dispatchEvent(new CustomEvent("nntl:ctx", { detail: on ? { label: s ? F("tv.ctx.star", { s: nm(s), p: nm(p) }) : F("tv.p.palace", { p: nm(p) }), ctx } : null }));
+  }
   function panel() {
     const p = chart.palaces[view], s = star && spot(p, star), box = $("#p-body"); if (!s) star = null;
     if (bookErr) load();
-    box.replaceChildren(...(s ? starView(s, p) : palaceView(p)), ...(window.TUVI_CHAT ? [TUVI_CHAT.box(s ? { kind: "star", id: s.id, palace: p.id, brightness: s.brightness ? T.BRIGHTNESS[s.brightness].en : "", siHua: s.siHua || "" } : { kind: "palace", id: p.id }, t, lang)] : []), el("p", "p-foot")); foot(); $("#panel").scrollTop = 0;
+    box.replaceChildren(...(s ? starView(s, p) : palaceView(p)), el("p", "p-foot")); foot(); $("#panel").scrollTop = 0; tell(p, s);
   }
   function palaceView(p) {
     const ln = year === null ? null : T.liuNian(chart, year), i = p.index, link = (id, x) => { const b = btn("lk", x); b.dataset.s = id; return b; }, voids = ["tuan", "triet"].filter(k => p[k]).map(k => link(k, t("tv." + k)));
