@@ -34,16 +34,22 @@
     <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
   </div>
 </header>
-<div class="sky" aria-hidden="true"><i class="stars"></i><i class="stars far"></i><i class="land"></i><b></b><b></b><b></b><b></b><b></b></div>
+<nav class="hnav" id="hnav" data-i18n-attr="aria-label:hd.nav">
+  <a class="back" href="/#tay" data-i18n-attr="title:hd.back"><span data-i18n="hd.back">Cổng Phương Tây</span></a>
+  <h1 data-i18n="hd.h1">Cung Hoàng Đạo</h1>
+  <!-- Thêm chế độ mới (vd. lá số): thêm một nút data-go ở đây và một hàm cùng tên trong GO của hoangdao.js -->
+  <div class="modes-nav"><button type="button" data-go="me" data-i18n="hd.go.me">Cung của tôi</button><button type="button" data-go="all" data-i18n="hd.go.all">12 cung</button><button type="button" data-go="pair" data-i18n="hd.go.pair">Cặp đôi</button></div>
+  <p class="mine" id="mine" data-private hidden><b id="mine-date"></b> <span id="mine-at"></span></p>
+  <div class="acts" id="acts" data-private hidden><button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button><button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button></div>
+</nav>
+<div class="sky" aria-hidden="true"><i class="neb"></i><i class="stars"></i><i class="stars far"></i><i class="land"></i><b></b><b></b><b></b><b></b><b></b></div>
 
 <main id="main" tabindex="-1">
-<a class="back" href="/#tay" data-i18n="hd.back">Cổng Tây</a>
 <p class="notice" id="load" role="status" hidden></p>
 
 <section class="intro" id="intro" aria-labelledby="h-intro">
   <div class="copy">
-    <h1 id="h-intro" tabindex="-1" data-i18n="hd.h1">Cung Hoàng Đạo</h1>
-    <p class="lede" data-i18n="hd.lede">Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?</p>
+    <h2 id="h-intro" tabindex="-1" data-i18n="hd.lede">Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?</h2>
     <form id="form" novalidate data-private>
       <fieldset aria-describedby="err">
         <legend data-i18n="hd.date">Ngày sinh dương lịch</legend>
@@ -83,14 +89,8 @@
   <div class="wheel full" id="wheel-0" aria-hidden="true"></div>
 </section>
 
-<div class="mine" id="mine" data-private hidden>
-  <b id="mine-date"></b><span id="mine-at"></span>
-  <button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button>
-  <button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button>
-</div>
-
-<div class="strip">
-  <h2 id="strip-h" data-i18n="hd.strip">Hoặc mở thẳng một cung để đọc</h2>
+<div class="strip" id="strip" hidden>
+  <h2 id="strip-h" tabindex="-1" data-i18n="hd.strip">Mười hai cung</h2>
   <div class="tabs" id="tabs" role="tablist" aria-labelledby="strip-h"></div>
 </div>
 
@@ -99,6 +99,8 @@
   <section id="panel" role="tabpanel" aria-labelledby="h-sign">
     <div class="stage">
       <div class="arc" id="arc" aria-hidden="true"></div>
+      <svg class="sigil" aria-hidden="true"><use id="sigil" href="/assets/hoangdao/signs.svg#aries"/></svg>
+      <div class="chartlet" id="chartlet" aria-hidden="true"></div>
       <div class="sum">
         <div class="trio" id="trio" role="group" data-i18n-attr="aria-label:hd.trio" data-private hidden></div>
         <p class="kind" id="kind"></p>
@@ -109,7 +111,6 @@
         <p class="core" id="core"></p>
         <p class="rest" id="rest"></p>
         <div class="notes" id="notes" data-private hidden></div>
-        <button type="button" class="btn ghost" id="home"></button>
       </div>
     </div>
     <aside class="cusp" id="cusp" aria-labelledby="h-cusp" data-private hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#cusp"/></svg><div><h3 id="h-cusp"></h3><p id="cusp-p"></p></div><button type="button" class="btn ghost" id="cusp-go"></button></aside>
@@ -118,14 +119,14 @@
       <div class="third"><h3 id="h-decan"></h3><div class="fan" id="fan" aria-hidden="true"></div><div class="dtabs" id="dtabs" role="tablist" aria-labelledby="h-decan"></div></div>
       <div class="dread" id="dread" role="tabpanel" tabindex="0"><p class="dtag" id="d-tag"></p><p id="d-essence"></p><dl><div><dt data-i18n="hd.d.shows">Dễ thấy ở đâu</dt><dd id="d-shows"></dd></div><div><dt data-i18n="hd.d.watch">Cần để ý</dt><dd id="d-watch"></dd></div></dl><p class="drule" id="d-rule"></p></div>
     </section>
-    <div class="poles"><article class="strengths"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#strengths"/></svg><h3 data-i18n="hd.s.strengths">Điểm mạnh</h3><p data-s="strengths"></p></article><article class="shadow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#shadow"/></svg><h3 data-i18n="hd.s.shadow">Mặt cần để ý</h3><p data-s="shadow"></p></article></div>
+    <div class="poles"><article class="strengths"><i class="orn" aria-hidden="true"></i><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#strengths"/></svg><h3 data-i18n="hd.s.strengths">Điểm mạnh</h3><p data-s="strengths"></p></article><article class="shadow"><i class="orn" aria-hidden="true"></i><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#shadow"/></svg><h3 data-i18n="hd.s.shadow">Mặt cần để ý</h3><p data-s="shadow"></p></article></div>
     <div class="quad" id="quad"></div>
     <section class="grow" id="grow" aria-labelledby="h-grow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#growth"/></svg><div><h3 id="h-grow" data-i18n="hd.s.growth">Nên làm</h3><p data-s="growth"></p></div></section>
   </section>
 
   <section class="match" id="match" aria-labelledby="h-match">
     <div class="wheel duo" id="wheel-2" aria-hidden="true"></div>
-    <div class="pick"><h2 id="h-match" data-i18n="hd.match">Hợp với cung nào?</h2><p class="dim" id="match-p"></p><div class="mates" id="mates" role="group" aria-labelledby="match-p"></div></div>
+    <div class="pick"><h2 id="h-match" tabindex="-1" data-i18n="hd.match">Hợp với cung nào?</h2><label class="first"><span data-i18n="hd.first">Cung thứ nhất</span><select id="first"></select></label><p class="dim" id="match-p"></p><div class="mates" id="mates" role="group" aria-labelledby="match-p"></div></div>
     <article class="pair" id="pair" hidden>
       <h3 id="pair-h" tabindex="-1"></h3><p class="rel" id="pair-rel"></p><p id="pair-text"></p>
       <div class="sf"><div><h4 data-i18n="hd.p.spark">Dễ hợp ở đâu</h4><p id="pair-spark"></p></div><div><h4 data-i18n="hd.p.friction">Dễ lệch ở đâu</h4><p id="pair-friction"></p></div></div>
