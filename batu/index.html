@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bát tự — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Dựng bốn trụ năm, tháng, ngày, giờ từ lúc bạn sinh, cùng ngũ hành và Đại Vận, tính ngay trong trình duyệt của bạn.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/han.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/batu.css">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/assistant.css">
+</head>
+<body class="batu" data-view="form">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="roof" aria-hidden="true"></div>
+
+<main id="main" tabindex="-1">
+<div class="ways"><a class="back" href="/#dong" data-i18n="bt.back">Cổng Đông</a><button type="button" class="back up" id="up" data-i18n="bt.up" hidden>Nhập lại</button>
+  <div class="mine" id="mine" data-private hidden><b id="mine-date"></b><span id="mine-at"></span><button type="button" class="link" id="wipe" data-i18n="bt.wipe">Xóa</button></div>
+</div>
+
+<section class="intro" id="intro" aria-labelledby="h-intro">
+  <header>
+    <h1 id="h-intro" tabindex="-1" data-i18n="bt.h1">Bát tự</h1>
+    <p class="lede" data-i18n="bt.lede">Năm, tháng, ngày, giờ bạn sinh ra dựng thành bốn cây cột.</p>
+  </header>
+  <div class="hall preview" id="preview" aria-hidden="true" data-private></div>
+  <form id="form" novalidate data-private autocomplete="off">
+    <fieldset class="f-date"><legend data-i18n="bt.date">Ngày sinh dương lịch</legend>
+      <div class="dmy">
+        <label><span data-i18n="bt.d">Ngày</span><input name="d" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-day" placeholder="–"></label>
+        <label><span data-i18n="bt.m">Tháng</span><input name="m" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-month" placeholder="–"></label>
+        <label class="yy"><span data-i18n="bt.y">Năm</span><input name="y" type="text" inputmode="numeric" maxlength="4" autocomplete="bday-year" placeholder="––––"></label>
+      </div>
+    </fieldset>
+    <fieldset class="f-time" aria-describedby="p-time"><legend data-i18n="bt.time">Giờ sinh</legend>
+      <div class="line"><div class="hm"><input name="h" type="text" inputmode="numeric" maxlength="2" placeholder="––" data-i18n-attr="aria-label:bt.h"><b aria-hidden="true">:</b><input name="mi" type="text" inputmode="numeric" maxlength="2" placeholder="––" data-i18n-attr="aria-label:bt.mi"></div>
+      <label class="tick"><input name="nt" type="checkbox"><span data-i18n="bt.nt">Không rõ giờ</span></label></div>
+      <p class="fine" id="p-time" data-i18n="bt.time.p">Trụ tháng đổi theo tiết khí, tính đến từng phút.</p>
+    </fieldset>
+    <div class="f-place"><label class="lg" for="place" data-i18n="bt.place">Nơi sinh</label>
+      <div class="combo"><input id="place" name="place" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="places" aria-describedby="p-place" data-i18n-attr="placeholder:bt.place.ph"><ul id="places" role="listbox" data-i18n-attr="aria-label:bt.place" hidden></ul></div>
+      <p class="fine" id="p-place" data-i18n="bt.place.p">Để lấy đúng múi giờ lúc đó. Bỏ trống là Việt Nam.</p>
+    </div>
+    <fieldset class="f-sex" aria-describedby="p-sex"><legend data-i18n="bt.sex">Giới tính</legend>
+      <div class="pair" id="sex"><button type="button" data-sex="m" aria-pressed="false" data-i18n="bt.sex.m">Nam</button><button type="button" data-sex="f" aria-pressed="false" data-i18n="bt.sex.f">Nữ</button></div>
+      <p class="fine" id="p-sex" data-i18n="bt.sex.p">Quyết định chiều Đại Vận. Bỏ trống vẫn ra bốn trụ.</p>
+    </fieldset>
+    <div class="f-go"><p class="err" id="err" role="alert"></p><button type="submit" class="btn" data-i18n="bt.go">Dựng bốn trụ</button><p class="fine" data-i18n="bt.priv">Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.</p></div>
+    <details class="adv" id="adv"><summary data-i18n="bt.adv">Tùy chọn nâng cao</summary><div>
+      <fieldset><legend data-i18n="bt.zi">Ngày mới bắt đầu lúc</legend><div class="picks"><label><input type="radio" name="zi" value="early23" checked><span data-i18n="bt.zi.23">23h, đầu giờ Tý</span></label><label><input type="radio" name="zi" value="late0"><span data-i18n="bt.zi.0">0h, nửa đêm</span></label></div><p class="fine" data-i18n="bt.zi.p">Chỉ khác khi sinh từ 23h đến 24h.</p></fieldset>
+      <div><label class="tick"><input name="tst" type="checkbox"><span data-i18n="bt.tst">Dùng giờ mặt trời thật</span></label><p class="fine" data-i18n="bt.tst.p">Chỉnh theo kinh độ nơi sinh. Cần chọn một thành phố.</p></div>
+      <fieldset id="vn" hidden><legend data-i18n="bt.vn">Giờ Việt Nam trước 1976</legend><div class="picks"><label><input type="radio" name="off" value="auto" checked><span data-i18n="bt.vn.auto">Tự chọn theo nơi sinh</span></label><label><input type="radio" name="off" value="420"><span>UTC+7</span></label><label><input type="radio" name="off" value="480"><span>UTC+8</span></label></div><p class="fine" data-i18n="bt.vn.p">Giờ hai miền từng lệch nhau. Đổi ở đây nếu bạn biết chắc.</p></fieldset>
+    </div></details>
+  </form>
+</section>
+
+<p class="sr" id="live" role="status"></p>
+<div id="out" data-private hidden>
+  <section class="board" aria-labelledby="h-four">
+    <div class="left"><h2 id="h-four" tabindex="-1" data-i18n="bt.four">Bốn trụ của bạn</h2><aside class="flags" id="flags" hidden></aside><div class="hall" id="hall"></div><div class="steps" id="steps"></div></div>
+    <div class="right"><nav class="quick" id="quick" data-i18n-attr="aria-label:bt.quick"></nav><article class="reader" id="r-board" aria-live="off"></article></div>
+  </section>
+  <section class="five" aria-labelledby="h-five">
+    <div><h2 id="h-five" data-i18n="bt.five">Năm hành trong lá số</h2><p class="dim" data-i18n="bt.five.p"></p><div class="wuxing"><div class="ring" id="ring" aria-hidden="true"></div><div class="els" id="els"></div></div></div>
+    <div class="yong"><h2><span data-i18n="bt.yong">Cách đọc Dụng Thần</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><p class="dim" data-i18n="bt.yong.p"></p><dl id="yong"></dl><p class="sumup" id="yong-sum"></p><p class="fine" data-i18n="bt.yong.fine"></p></div>
+    <article class="reader wide" id="r-five" hidden></article>
+  </section>
+  <section class="luck" aria-labelledby="h-luck"><h2 id="h-luck" data-i18n="bt.luck">Đại Vận</h2><p class="dim" id="luck-p"></p><div class="pair" id="luck-ask" hidden></div><div class="slips" id="slips" tabindex="-1"></div><article class="reader wide" id="r-luck" hidden></article></section>
+  <section class="ties" aria-labelledby="h-ties">
+    <div><h2 id="h-ties" data-i18n="bt.ties">Các chi gặp nhau</h2><div class="list" id="ties"></div></div>
+    <div><h2><span data-i18n="bt.sha">Thần sát</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><div class="list" id="sha"></div><p class="fine" id="sha-no"></p></div>
+    <article class="reader wide" id="r-ties" hidden></article>
+  </section>
+</div>
+</main>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="bt.disc">Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.</p>
+  <p data-i18n="bt.geo">Dữ liệu thành phố: GeoNames (CC BY 4.0)</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/batu-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/hoangdao-astro.js"></script>
+<script src="/js/battu-core.js"></script>
+<script src="/js/batu.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/assistant.js" defer></script>
+</body>
+</html>
