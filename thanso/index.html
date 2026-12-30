@@ -34,7 +34,7 @@
     <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
   </div>
 </header>
-<div class="sky" aria-hidden="true"></div>
+<div class="sky" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
 
 <main id="main" tabindex="-1">
 <a class="back" href="/#tay" data-i18n="ts.back">Cổng Tây</a>
@@ -76,7 +76,7 @@
 <div id="read" hidden>
   <section id="panel" role="tabpanel" aria-labelledby="h-num">
     <div class="top">
-      <div class="wheel" id="wheel"><p class="big" id="big" aria-hidden="true"></p></div>
+      <div class="wheel" id="wheel"><span class="melt" id="melt" aria-hidden="true" data-private></span><p class="big" id="big" aria-hidden="true"></p></div>
       <div class="sum">
         <p class="kind" id="kind"></p>
         <h2 id="h-num" tabindex="-1"><span class="sr" id="h-sr"></span><span id="h-title"></span></h2>
@@ -84,30 +84,32 @@
         <p class="core" id="core"></p>
         <p class="rest" id="rest"></p>
         <button type="button" class="btn ghost" id="home"></button>
-        <div class="how" id="how" data-private></div>
       </div>
     </div>
-    <div class="secs">
-      <details open><summary><span data-i18n="ts.s.strengths">Điểm mạnh</span></summary><p data-f="strengths"></p></details>
-      <details open><summary><span data-i18n="ts.s.challenges">Thử thách</span></summary><p data-f="challenges"></p></details>
-      <details><summary><span data-i18n="ts.s.love">Tình cảm</span></summary><p data-f="love"></p></details>
-      <details><summary><span data-i18n="ts.s.career">Công việc</span></summary><p data-f="career"></p></details>
-      <details><summary><span data-i18n="ts.s.money">Thói quen tiền bạc</span></summary><p data-f="money"></p></details>
-      <details><summary><span data-i18n="ts.s.growth">Nên làm</span></summary><p data-f="growth"></p></details>
-      <details id="s-master"><summary><span data-i18n="ts.s.master">Số bậc thầy</span></summary><p data-f="master"></p></details>
-      <details><summary><span data-i18n="ts.s.compatible">Số hay hợp</span></summary><div><p data-i18n="ts.comp">Vài số thường được cho là dễ hiểu nhau. Gợi ý nhẹ thôi, hợp hay không còn ở hai người.</p><div class="comp" id="comp"></div></div></details>
-      <p class="note" id="note" hidden></p>
+    <div class="how" id="how" data-private></div>
+    <div class="duo">
+      <details data-s="strengths"><summary><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#strengths"/></svg><span class="tt" role="heading" aria-level="3" data-i18n="ts.s.strengths">Điểm mạnh</span><span class="lead"></span></summary><p></p></details>
+      <details data-s="challenges"><summary><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#challenges"/></svg><span class="tt" role="heading" aria-level="3" data-i18n="ts.s.challenges">Thử thách</span><span class="lead"></span></summary><p></p></details>
     </div>
+    <div class="trio">
+      <details data-s="love"><summary><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#love"/></svg><span class="tt" role="heading" aria-level="3" data-i18n="ts.s.love">Tình cảm</span><span class="lead"></span></summary><p></p></details>
+      <details data-s="career"><summary><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#career"/></svg><span class="tt" role="heading" aria-level="3" data-i18n="ts.s.career">Công việc</span><span class="lead"></span></summary><p></p></details>
+      <details data-s="money"><summary><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#money"/></svg><span class="tt" role="heading" aria-level="3" data-i18n="ts.s.money">Thói quen tiền bạc</span><span class="lead"></span></summary><p></p></details>
+    </div>
+    <section class="master" id="s-master" aria-labelledby="h-master"><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#master"/></svg><div><h3 id="h-master" data-i18n="ts.s.master">Số bậc thầy</h3><p id="master"></p></div></section>
+    <section class="grow" aria-labelledby="h-grow"><div class="art" id="grow-art" aria-hidden="true"></div><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#growth"/></svg><div><h3 id="h-grow" data-i18n="ts.s.growth">Nên làm</h3><p id="growth"></p></div></section>
+    <section class="kin" aria-labelledby="h-kin"><div><h3 id="h-kin"><svg class="ic" aria-hidden="true"><use href="/assets/thanso/icons.svg#compatible"/></svg><span data-i18n="ts.s.compatible">Số hay hợp</span></h3><p data-i18n="ts.comp">Vài số thường được cho là dễ hiểu nhau. Gợi ý nhẹ thôi, hợp hay không còn ở hai người.</p></div><div class="comp" id="comp"></div></section>
+    <p class="note" id="note" hidden></p>
   </section>
   <section class="others" id="others" aria-labelledby="h-others" hidden>
     <h2 id="h-others" data-i18n="ts.others">Ba con số khác của bạn</h2>
     <div class="cards">
-      <article data-private><h3 data-i18n="ts.bd">Số ngày sinh</h3><p class="n" id="bd-n"></p><p id="bd-t"></p></article>
-      <article><h3 data-i18n="ts.at">Số thái độ</h3><p class="n" id="at-n"></p><p class="kw" id="at-k"></p><p data-i18n="ts.at.p">Thường được đọc là ấn tượng đầu tiên bạn để lại, tính từ ngày cộng tháng.</p></article>
-      <article class="py"><div><h3 id="h-py" data-i18n="ts.py">Số năm cá nhân</h3><p class="n" id="py-n"></p>
-        <div class="step" role="group" aria-labelledby="py-l"><label for="py-y" id="py-l" data-i18n="ts.py.y">Xem cho năm</label><span><button type="button" id="py-a" data-i18n-attr="aria-label:ts.py.prev">−</button><input id="py-y" type="text" inputmode="numeric" maxlength="4" autocomplete="off"><button type="button" id="py-b" data-i18n-attr="aria-label:ts.py.next">+</button></span></div></div>
-        <div aria-live="polite"><p class="theme" id="py-theme"></p><dl><dt data-i18n="ts.py.focus">Nên dồn sức</dt><dd id="py-focus"></dd><dt data-i18n="ts.py.watch">Để ý</dt><dd id="py-watch"></dd><dt data-i18n="ts.py.tip">Thử làm</dt><dd id="py-tip"></dd></dl></div>
-        <p class="fine" data-i18n="ts.py.note">Ở đây đổi năm vào 1/1; một số người tính từ sinh nhật.</p></article>
+      <article data-private><div class="medal" id="bd-m"><p class="n" id="bd-n"></p></div><div><h3 data-i18n="ts.bd">Số ngày sinh</h3><p class="say" id="bd-t"></p></div></article>
+      <article><div class="medal" id="at-m"><p class="n" id="at-n"></p></div><div><h3 data-i18n="ts.at">Số thái độ</h3><p class="say" id="at-k"></p><p class="dim" data-i18n="ts.at.p">Thường được đọc là ấn tượng đầu tiên bạn để lại, tính từ ngày cộng tháng.</p></div></article>
+      <article class="py"><div class="dial"><div class="medal cyc" id="py-m"><p class="n" id="py-n"></p></div>
+        <div class="step" role="group" aria-labelledby="py-l"><label for="py-y" id="py-l" data-i18n="ts.py.y">Xem cho năm</label><span><button type="button" id="py-a" data-i18n-attr="aria-label:ts.py.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><input id="py-y" type="text" inputmode="numeric" maxlength="4" autocomplete="off"><button type="button" id="py-b" data-i18n-attr="aria-label:ts.py.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span></div></div>
+        <div><h3 data-i18n="ts.py">Số năm cá nhân</h3><div aria-live="polite"><p class="say" id="py-theme"></p><dl><dt data-i18n="ts.py.focus">Nên dồn sức</dt><dd id="py-focus"></dd><dt data-i18n="ts.py.watch">Để ý</dt><dd id="py-watch"></dd><dt data-i18n="ts.py.tip">Thử làm</dt><dd id="py-tip"></dd></dl></div>
+        <p class="fine" data-i18n="ts.py.note">Ở đây đổi năm vào 1/1; một số người tính từ sinh nhật.</p></div></article>
     </div>
   </section>
 </div>

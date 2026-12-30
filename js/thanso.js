@@ -12,26 +12,47 @@
   const form = $("#form"), inp = k => form.elements[k], now = () => new Date().getFullYear();
   let LP, BD, PY, birth = null, cur = 0, year = now(), errKey = null;
 
-  // ===== Vòng chín số: nối các bội của số gốc (1×n, 2×n… rút về một chữ số) thành hình riêng của số đó =====
-  function wheel(host, n) {
-    const NS = "http://www.w3.org/2000/svg", mk = (tag, at, txt) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (txt) e.textContent = txt; return e; };
-    const at = (i, r) => { const a = i * Math.PI / 4.5; return [200 + r * Math.sin(a), 200 - r * Math.cos(a)].map(x => x.toFixed(1)).join(" "); };
-    const b = n ? root9(n) : 4, svg = mk("svg", { viewBox: "0 0 400 400", "aria-hidden": "true" }), orbit = [];
-    let all = "", own = "";
-    if (b === 9) for (let i = 1; i < 9; i++) own += "M" + at(0, 150) + "L" + at(i, 150);            // mọi bội của 9 đều về 9
-    else {
-      for (let i = 0; i < 9; i++) all += "M" + at(i, 150) + "L" + at(i + b, 150);
-      for (let i = b; !orbit.includes(i % 9); i += b) orbit.push(i % 9);
-      own = "M" + orbit.map(i => at(i, 150)).join("L") + "Z";
+  // ===== Hình của mỗi số =====
+  // Căng chỉ trên vòng tròn: điểm i nối tới điểm i×(n+1). Các sợi tự tạo thành hình có đúng n cánh (1 = hình tim, 2 = hai cánh…).
+  const NS = "http://www.w3.org/2000/svg", C = 200;
+  const mk = (tag, at, ...kids) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); e.append(...kids); return e; };
+  const xy = (turn, r) => { const a = turn * 2 * Math.PI; return [C + r * Math.sin(a), C - r * Math.cos(a)].map(x => +x.toFixed(1)); };
+  const svg = (cls, ...kids) => mk("svg", { class: cls, viewBox: "0 0 400 400", "aria-hidden": "true" }, ...kids);
+  function threads(n, r, dense) {
+    const N = n * Math.max(5, Math.round(dense / n)); let d = "";                                     // N chia hết cho n thì các cánh mới đều nhau
+    for (let i = 1; i < N; i++) if (i * n % N) d += "M" + xy(i / N, r) + "L" + xy(i * (n + 1) / N, r);
+    return svg("threads", mk("path", { d }));
+  }
+  const swap = (host, sel, e) => { const old = $(sel, host); if (old) old.replaceWith(e); else host.prepend(e); };
+  const circ = (cls, r) => mk("circle", { class: cls, cx: C, cy: C, r });
+  function medal(host, n, dense) { if (host.dataset.num !== String(n)) { host.dataset.num = n; swap(host, ".threads", threads(n, 190, dense)); } }
+
+  // Vòng lớn: mặt chỉ ở giữa, chín số quanh vành. from = số gốc của ngày, tháng, năm: có dây dẫn về số n (n = 0: dây nối lần lượt với nhau).
+  function wheel(host, n, from) {
+    const own = n ? root9(n) : 0, key = n || 9;
+    if (host.dataset.num !== String(key)) {
+      host.dataset.num = key; swap(host, ".threads", threads(key, 141, 190));
+      if (!$(".ticks", host)) host.prepend(svg("ticks", circ("", 193)));
+      $(".ticks circle", host).setAttribute("pathLength", 180);
     }
-    svg.append(mk("circle", { class: "w-tick", cx: 200, cy: 200, r: 190, pathLength: 180 }), mk("circle", { class: "w-ring", cx: 200, cy: 200, r: 150 }));
-    if (n > 9) svg.append(mk("circle", { class: "w-ring hi", cx: 200, cy: 200, r: 181 }));
-    const web = mk("g", { class: "w-web" }); web.append(mk("path", { class: "w-all", d: all }), mk("path", { class: "w-own", d: own, pathLength: 1 })); svg.append(web);
+    const src = [...new Set(from)].filter(i => i !== own), ring = svg("ring", circ("", 170), circ("rim", 148), circ("", 143));
+    if (n > 9) ring.append(circ("rim", 199), circ("", 186));
+    (own ? src.map(i => [i, own]) : src.slice(1).map((b, i) => [src[i], b])).forEach(([a, b]) => {
+      let mid = (a + b) / 18; if (Math.abs(a - b) > 4.5) mid += .5;                                   // uốn dây ra phía ngoài, không cắt con số ở giữa
+      ring.append(mk("path", { class: "cord", pathLength: 1, d: "M" + xy(a / 9, 170) + "Q" + xy(mid, 128) + " " + xy(b / 9, 170) }));
+    });
     for (let i = 1; i < 10; i++) {
-      const g = mk("g", { class: n && i === b ? "w-n on" : "w-n" }), [x, y] = at(i, 150).split(" ");
-      g.append(mk("circle", { cx: x, cy: y, r: n && i === b ? 19 : 15 }), mk("text", { x, y, dy: ".34em" }, String(i))); svg.append(g);
+      const [x, y] = xy(i / 9, 170);
+      ring.append(mk("g", { class: i === own ? "on" : src.includes(i) ? "src" : "" }, mk("circle", { cx: x, cy: y, r: i === own ? 21 : 16 }), mk("text", { x, y, dy: ".34em" }, String(i))));
     }
-    const old = $("svg", host); if (old) old.remove(); host.prepend(svg);
+    const old = $(".ring", host); if (old) old.replaceWith(ring); else $(".threads", host).after(ring);
+  }
+  // Chu kỳ chín năm: cung đã đi và chấm của năm đang xem.
+  function cycle(host, n) {
+    const s = svg("threads", circ("", 176)), [ax, ay] = xy(1 / 9, 176), [bx, by] = xy(n / 9, 176);
+    if (n > 1) s.append(mk("path", { class: "gone", d: `M${ax} ${ay}A176 176 0 ${n > 5 ? 1 : 0} 1 ${bx} ${by}` }));
+    for (let i = 1; i < 10; i++) { const [x, y] = xy(i / 9, 176); s.append(mk("g", { class: i === n ? "on" : i < n ? "past" : "" }, mk("circle", { cx: x, cy: y, r: i === n ? 32 : 22 }), mk("text", { x, y, dy: ".35em" }, String(i)))); }
+    host.dataset.num = n; swap(host, ".threads", s);
   }
 
   // ===== Dữ liệu =====
@@ -49,7 +70,7 @@
   function tabs() {
     const me = birth && result().lifePath;
     $("#tabs").replaceChildren(...IDS.map((n, i) => {
-      const b = el("button", n === me ? "me" : "", String(n)); b.type = "button"; b.id = "t-" + n; b.dataset.n = n;
+      const b = el("button", n === me ? "me" : ""); b.append(threads(n, 190, 54), el("span", "", String(n))); b.dataset.num = n; b.type = "button"; b.id = "t-" + n; b.dataset.n = n;
       b.setAttribute("role", "tab"); b.setAttribute("aria-controls", "panel"); b.setAttribute("aria-selected", n === cur); b.tabIndex = n === cur || !cur && !i ? 0 : -1;
       b.setAttribute("aria-label", F("ts.tab", { n, t: LP[n].title[lang()] }) + (n === me ? " (" + t("ts.tab.me") + ")" : ""));
       return b;
@@ -72,17 +93,24 @@
     if (birth) $("#mine-date").textContent = lang() === "en" ? new Date(Date.UTC(birth.y, birth.m - 1, birth.d)).toLocaleDateString("en-GB", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }) : [birth.d, birth.m, birth.y].join("/");
     if (on && LP) { number(); if (birth) others(); }
     tell();
+    const bar = $("#tabs"), sel = $("[aria-selected=true]", bar); if (sel) bar.scrollLeft = sel.offsetLeft - (bar.clientWidth - sel.offsetWidth) / 2;   // điện thoại: dải cuộn ngang
   }
+  const split = s => s.split(/(?<=[.!?])\s+/);
   function number() {
-    const l = lang(), x = LP[cur], r = birth && result(), mine = r && r.lifePath === cur, alt = r && !mine && r.differs && r.lifePathAllDigits === cur, ess = x.essence[l].split(/(?<=[.!?])\s+/);
-    wheel($("#wheel"), cur);
-    const big = $("#big"), s = show(cur).split("/"); big.replaceChildren(s[0], ...(s[1] ? [el("small", "", "/" + s[1])] : [])); big.classList.toggle("two", !!s[1]);
+    const l = lang(), x = LP[cur], r = birth && result(), mine = r && r.lifePath === cur, alt = r && !mine && r.differs && r.lifePathAllDigits === cur, ess = split(x.essence[l]);
+    const w = $("#wheel"), fresh = w.dataset.num !== String(cur), s = show(cur).split("/");
+    $("#panel").dataset.num = cur; wheel(w, cur, mine ? Object.values(r.parts).map(root9) : []); medal($("#grow-art"), cur, 150);
+    if (fresh) {                                                                                      // phần tử mới để hoạt cảnh chạy lại; đổi ngôn ngữ thì không chạy lại
+      $("#big").replaceChildren(el("span", "", s[0]), ...(s[1] ? [el("small", "", "/" + s[1])] : [])); $("#big").classList.toggle("two", !!s[1]);
+      $("#melt").replaceChildren(...(mine && r.sum !== cur ? [el("span", "", String(r.sum))] : []));  // tổng hiện trước rồi tan vào số chủ đạo
+    }
     $("#kind").textContent = t(mine ? "ts.kind.me" : alt ? "ts.kind.alt" : "ts.kind.look");
     $("#h-sr").textContent = F("ts.num", { n: show(cur) }) + " "; $("#h-title").textContent = x.title[l];
     $("#keys").replaceChildren(...x.keywords[l].map(k => el("li", "", k)));
     $("#core").textContent = ess[0]; $("#rest").textContent = ess.slice(1).join(" ");
-    $$("[data-f]").forEach(p => { p.textContent = x[p.dataset.f] ? x[p.dataset.f][l] : ""; }); $("#s-master").hidden = !x.master;
-    $("#comp").replaceChildren(...x.compatible.map(c => { const b = btn("chip", "", () => { pick(+c); toTop(); }); b.append(el("b", "", show(+c)), LP[c].title[l]); return b; }));
+    $$("[data-s]").forEach(d => { const [a, ...z] = split(x[d.dataset.s][l]); $(".lead", d).textContent = a; $("p", d).textContent = z.join(" "); d.classList.toggle("flat", !z.length); });
+    $("#growth").textContent = x.growth[l]; $("#s-master").hidden = !x.master; $("#master").textContent = x.master ? x.master[l] : "";
+    $("#comp").replaceChildren(...x.compatible.map(c => { const b = btn("kin-b", "", () => { pick(+c); toTop(); }), m = el("span", "medal"); m.append(el("b", "", show(+c))); medal(m, +c, 54); b.append(m, el("span", "", LP[c].title[l])); return b; }));
     $("#note").hidden = !x.note; $("#note").textContent = x.note ? t("ts.note") + x.note[l] : "";
     $("#home").hidden = !!mine; $("#home").textContent = r ? F("ts.home", { n: show(r.lifePath) }) : t("ts.calc");
     how(mine || alt ? r : null);
@@ -90,8 +118,10 @@
   function btn(cls, txt, fn) { const b = el("button", cls, txt); b.type = "button"; b.addEventListener("click", fn); return b; }
   function how(r) {
     const box = $("#how"); box.hidden = !r; box.replaceChildren(); if (!r) return;
-    const step = (a, b) => a === b ? String(a) : a + " → " + b, dl = el("dl");
-    [["ts.d", step(birth.d, r.parts.day)], ["ts.m", step(birth.m, r.parts.month)], ["ts.y", step(birth.y, r.parts.year)], ["ts.how.sum", step(r.sum, r.lifePath)]].forEach(([k, v]) => { const d = el("div"); d.append(el("dt", "", t(k)), el("dd", "", v)); dl.append(d); });
+    // Mỗi ô: số gốc, phép cộng chữ số, kết quả. Ví dụ 1991: 1+9+9+1 = 20, 2+0 = 2.
+    const work = (n, to) => { let o = []; while (n !== to) { const d = [...String(n)]; n = d.reduce((a, c) => a + +c, 0); o.push(d.join("+") + " = " + n); } return o.join(", "); };
+    const cell = (k, n, to, cls) => { const d = el("div", cls); d.append(el("dt", "", t(k)), el("dd", "raw", String(n)), el("dd", "work", work(n, to)), el("dd", "coin", String(to))); return d; }, dl = el("dl");
+    dl.append(cell("ts.d", birth.d, r.parts.day), cell("ts.m", birth.m, r.parts.month), cell("ts.y", birth.y, r.parts.year), cell("ts.how.sum", r.sum, r.lifePath, "tot"));
     box.append(el("h3", "", t("ts.how")), dl);
     if (r.differs) {
       const p = el("p", "diff", F("ts.diff", { n: show(r.lifePathAllDigits) }) + " ");
@@ -102,7 +132,8 @@
   }
   function others() {
     const l = lang(), r = result(), py = PY[r.personalYear];
-    $("#bd-n").textContent = show(r.birthday); $("#bd-t").textContent = BD[birth.d].essence[l];
+    $("#bd-n").textContent = show(r.birthday); $("#bd-n").classList.toggle("two", r.birthday > 9); $("#at-n").classList.toggle("two", r.attitude > 9); $("#bd-t").textContent = BD[birth.d].essence[l];
+    medal($("#bd-m"), r.birthday, 90); medal($("#at-m"), r.attitude, 90); cycle($("#py-m"), r.personalYear);
     $("#at-n").textContent = show(r.attitude); $("#at-k").textContent = LP[r.attitude].keywords[l].join(", ");
     $("#py-n").textContent = r.personalYear; if (document.activeElement !== $("#py-y")) $("#py-y").value = year;
     ["theme", "focus", "watch", "tip"].forEach(k => { $("#py-" + k).textContent = py[k][l]; });
@@ -136,14 +167,18 @@
     say(null); birth = b; store.set("nntl_thanso", b); cur = result().lifePath; if (LP) tabs(); draw();
     if (LP) { $("#live").textContent = F("ts.live", { n: show(cur), t: LP[cur].title[lang()] }); toTop(); }
   });
+  // Vòng ở màn nhập: sáng dần theo ngày đang gõ; rê vào một huy hiệu thì đổi sang hình của số đó.
+  const hint = n => wheel($("#wheel-0"), n || 0, n ? [] : ["d", "m", "y"].map(k => inp(k).value).filter((v, i) => +v > 0 && (i < 2 || v.length === 4)).map(v => root9(+v)));
+  ["pointerover", "focusin"].forEach(k => $("#tabs").addEventListener(k, e => { const b = e.target.closest("button"); if (b && !cur) hint(+b.dataset.n); }));
+  ["pointerleave", "focusout"].forEach(k => $("#tabs").addEventListener(k, () => { if (!cur) hint(0); }));
   // Gõ đủ ngày/tháng thì nhảy sang ô kế.
   form.addEventListener("input", e => {
-    const i = e.target, v = i.value = i.value.replace(/\D/g, ""); if (errKey) say(null);
+    const i = e.target, v = i.value = i.value.replace(/\D/g, ""); if (errKey) say(null); hint(0);
     if (e.inputType && e.inputType.startsWith("insert") && (i.name === "d" && (v.length === 2 || +v > 3) || i.name === "m" && (v.length === 2 || +v > 1))) inp(i.name === "d" ? "m" : "y").focus();
   });
   form.addEventListener("focusin", e => { if (e.target.select) e.target.select(); });
   const fill = b => ["d", "m", "y"].forEach(k => { inp(k).value = b ? b[k] : ""; });
-  function toForm() { cur = 0; $("#live").textContent = ""; tabs(); draw(); scrollTo({ top: 0, behavior: "instant" }); inp("d").focus({ preventScroll: true }); }
+  function toForm() { cur = 0; hint(0); $("#live").textContent = ""; tabs(); draw(); scrollTo({ top: 0, behavior: "instant" }); inp("d").focus({ preventScroll: true }); }
   $("#edit").addEventListener("click", toForm);
   $("#wipe").addEventListener("click", () => { birth = null; year = now(); store.set("nntl_thanso", false); fill(null); $("#how").replaceChildren(); $("#mine-date").textContent = ""; toForm(); });
   $("#home").addEventListener("click", () => { if (birth) { pick(result().lifePath); toTop(); } else toForm(); });
@@ -153,5 +188,8 @@
   const kept = store.get("nntl_thanso"), tv = kept === null && store.get("nntl_birth");
   if (kept && T.valid(kept.y, kept.m, kept.d)) { birth = kept; cur = result().lifePath; fill(kept); }
   else if (tv && T.valid(tv.year, tv.month, tv.day)) fill({ d: tv.day, m: tv.month, y: tv.year });
-  wheel($("#wheel-0"), 0); draw(); load();
+  // Màn rộng mở sẵn mọi mục; điện thoại chỉ mở hai mục đầu. Bôi đen chữ trong tiêu đề thẻ thì không đóng/mở thẻ.
+  const wide = matchMedia("(min-width:821px)").matches;
+  $$("[data-s]").forEach(d => { d.open = wide || /strengths|challenges/.test(d.dataset.s); $("summary", d).addEventListener("click", e => { if (d.classList.contains("flat") || e.detail && String(getSelection())) e.preventDefault(); }); });
+  hint(0); draw(); load();
 })();
