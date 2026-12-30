@@ -2,7 +2,7 @@
 // POST /api/chat -> {a:"..."}   hỏi trợ lý về MỘT sao/cung đang xem. Chỉ nhận mã sao/cung + câu hỏi, KHÔNG nhận ngày giờ sinh.
 // Khoá GEMINI_API_KEY nằm ở biến bí mật của Pages, không bao giờ ra trình duyệt. Không lưu câu hỏi/câu trả lời.
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", "cache-control": "no-store" } });
-const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras"];
+const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras", "combos-a", "combos-b", "combos-c", "combos-minor"];
 let book;   // cache theo isolate
 
 async function sha(s) {
@@ -12,9 +12,9 @@ async function sha(s) {
 async function load(env, origin) {
   if (book) return book;
   const get = f => env.ASSETS.fetch(new Request(origin + "/data/tuvi/" + f + ".json")).then(r => r.json());
-  const [major, minor, more, thin, pal, extras] = await Promise.all(FILES.map(get));
+  const [major, minor, more, thin, pal, extras, ca, cb, cc, cm] = await Promise.all(FILES.map(f => get(f).catch(() => [])));
   const by = a => Object.fromEntries(a.map(x => [x.id, x]));
-  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras });
+  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras, combo: by([...ca, ...cb, ...cc, ...cm]) });
 }
 const pick = (o, l) => (o && o[l]) || "";
 function material(b, c, l) {
@@ -24,7 +24,8 @@ function material(b, c, l) {
   }
   const s = b.star[c.id]; if (!s) return null;
   const hoa = c.siHua && s.siHua && s.siHua[c.siHua] ? `\ntransformation ${c.siHua}: ${pick(s.siHua[c.siHua], l)}` : "";
-  return `STAR ${c.id} (palace ${c.palace || "?"}, brightness ${c.brightness || "n/a"})\nkeywords: ${(s.keywords && s.keywords[l] || []).join(", ")}\nessence: ${pick(s.essence, l)}\nwhen bright: ${pick(s.strong, l)}\nwhen weak: ${pick(s.weak, l)}\nlight: ${pick(s.light, l)}\nshadow: ${pick(s.shadow, l)}\nwatch: ${pick(s.watch, l)}${hoa}\nsource note: ${s.consensus}`;
+  const cb = b.combo[c.id + "@" + c.palace], cx = cb ? `\nTHIS STAR IN THIS PALACE (most relevant): ${pick(cb.text, l)} ${pick(cb.bright, l)} ${pick(cb.weak, l)}` : "";
+  return `STAR ${c.id} (palace ${c.palace || "?"}, brightness ${c.brightness || "n/a"})${cx}\nkeywords: ${(s.keywords && s.keywords[l] || []).join(", ")}\nessence: ${pick(s.essence, l)}\nwhen bright: ${pick(s.strong, l)}\nwhen weak: ${pick(s.weak, l)}\nlight: ${pick(s.light, l)}\nshadow: ${pick(s.shadow, l)}\nwatch: ${pick(s.watch, l)}${hoa}\nsource note: ${s.consensus}`;
 }
 const RULES = l => (l === "en" ? "Answer in English." : "Trả lời bằng tiếng Việt.") + ` You explain Tu Vi (Zi Wei Dou Shu) chart items to a curious reader.
 Rules: use ONLY the MATERIAL below; if the question goes beyond it, say it is outside what this page covers. Plain words, short (under 170 words), concrete everyday examples, no jargon without explaining it.
