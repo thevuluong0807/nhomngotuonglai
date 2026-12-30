@@ -2,7 +2,7 @@
 // POST /api/chat -> {a:"..."}   hỏi trợ lý. Nhận câu hỏi, mã mục đang xem (ctx) và đoạn chữ người dùng bôi đen (sel); KHÔNG nhận ngày giờ sinh hay tên.
 // Khoá GEMINI_API_KEY nằm ở biến bí mật của Pages, không bao giờ ra trình duyệt. Không lưu câu hỏi/câu trả lời.
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json", "cache-control": "no-store" } });
-const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras", "combos-a", "combos-b", "combos-c", "combos-minor", "pairs", "helpers", "conclusions"];
+const FILES = ["stars-major", "stars-minor", "stars-more", "stars-thin", "palaces", "extras", "combos-a", "combos-b", "combos-c", "combos-minor", "pairs", "helpers", "conclusions", "links-opposite", "links-trine", "links-flank"];
 // mã nhóm trong helpers.json -> mã sao. Phải khớp GROUP ở js/tuvi-combine.js (chat_fn_test.mjs kiểm)
 export const GROUP = { ta_huu: ["ta_phu", "huu_bat"], xuong_khuc: ["van_xuong", "van_khuc"], khoi_viet: ["thien_khoi", "thien_viet"], loc_ton: ["loc_ton"], kinh_da: ["kinh_duong", "da_la"], hoa_linh: ["hoa_tinh", "linh_tinh"], khong_kiep: ["dia_khong", "dia_kiep"], ma: ["thien_ma"], dao_hy: ["hong_loan", "thien_hy"] };
 let book;   // cache theo isolate
@@ -14,9 +14,9 @@ async function sha(s) {
 async function load(env, origin) {
   if (book) return book;
   const get = f => env.ASSETS.fetch(new Request(origin + "/data/tuvi/" + f + ".json")).then(r => r.json());
-  const [major, minor, more, thin, pal, extras, ca, cb, cc, cm, pairs, help, end] = await Promise.all(FILES.map(f => get(f).catch(() => [])));
+  const [major, minor, more, thin, pal, extras, ca, cb, cc, cm, pairs, help, end, lo, lt, lf] = await Promise.all(FILES.map(f => get(f).catch(() => [])));
   const by = a => Object.fromEntries(a.map(x => [norm(x.id), x]));      // dữ liệu ghi "phu-mau", lõi và trang ghi "phu_mau"
-  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras, combo: by([...ca, ...cb, ...cc, ...cm]), end: Object.fromEntries(((end && end.data) || []).map(x => [norm(x.palace), x.tones || {}])), pairs, helpers: Array.isArray(help) ? help : help.helpers || help.pairs || [] });
+  return (book = { star: by([...major, ...minor, ...more, ...thin]), palace: by(pal), extras, combo: by([...ca, ...cb, ...cc, ...cm]), links: Object.fromEntries([lo, lt, lf].flatMap(f => (f && f.data) || []).map(x => [norm(x.a) + "|" + norm(x.b), x])), end: Object.fromEntries(((end && end.data) || []).map(x => [norm(x.palace), x.tones || {}])), pairs, helpers: Array.isArray(help) ? help : help.helpers || help.pairs || [] });
 }
 const norm = x => String(x).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/-/g, "_");
 // các sao cùng cung: cặp chính tinh và chính tinh × nhóm phụ tinh/Hóa. Chỉ dùng mã có trong dữ liệu; có sao đang hỏi thì chỉ lấy tổ hợp chứa nó
@@ -52,6 +52,11 @@ const chartText = (b, ch, l, withReadings) => {
       for (const s of p.s) { const k = b.combo[norm(s.id) + "@" + id]; if (k) r.push(`${s.n || s.id} in this palace: ${pick(k.text, l)} ${pick(k.bright, l)} ${pick(k.weak, l)}`.trim()); else if (b.star[norm(s.id)]) r.push(`${s.n || s.id} (general): ${pick(b.star[norm(s.id)].essence, l).slice(0, 220)}`); }
       const tg = together(b, { kind: "palace", id, others: p.s.map(s => ({ id: norm(s.id), hoa: s.h })) }, l); if (tg) r.push(tg.split("\n").filter(x => x && !/^STARS SHARING|^[a-z_]+ here:/.test(x)).join("\n"));
     }
+    // Luận giải theo cặp cung: đối cung đầy đủ, tam hợp lấy ý chính, giáp cung chỉ câu đầu
+    const lk = []; for (const x of Object.values(b.links)) { const A = ch.find(q => norm(q.p) === norm(x.a)), B = ch.find(q => norm(q.p) === norm(x.b)); if (!A || !B) continue;
+      const head = `${x.rel.toUpperCase()} ${A.n} - ${B.n}: `;
+      lk.push(x.rel === "opposite" ? head + `${pick(x.text, l)} When the other palace is well supported: ${pick(x.support, l)} When strained: ${pick(x.strain, l)} Tip: ${pick(x.tip, l)}` : x.rel === "trine" ? head + `${pick(x.text, l)} Tip: ${pick(x.tip, l)}` : head + pick(x.text, l).split(/(?<=[.!?])\s/)[0]); }
+    if (lk.length) out += "\nPALACE PAIR READINGS (how two palaces affect each other; use for questions about links, e.g. spouse palace with career palace):\n" + lk.sort().join("\n").slice(0, 12000);
     out += "\nREADINGS (use only these for interpretation; cover the palace conclusion, the main stars, the minor stars and how the stars combine):\n" + r.filter(Boolean).join("\n").slice(0, 15000);
   }
   return out;
