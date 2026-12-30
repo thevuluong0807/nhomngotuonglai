@@ -54,14 +54,15 @@ export async function onRequestPost({ request, env }) {
     await env.DB.prepare("INSERT INTO chat_rate(created_at,ip_hash) VALUES(?,?)").bind(now, ip).run();
     if (Math.random() < 0.02) await env.DB.prepare("DELETE FROM chat_rate WHERE created_at<?").bind(now - 86400 * 2).run();
   } catch { return J({ error: "off" }, 503); }                                                           // thiếu bảng → từ chối, không đoán
-  const model = (env.GEMINI_MODEL || "gemini-2.5-flash").replace(/[^\w.\-]/g, "");
+  const models = [env.GEMINI_MODEL, "gemini-flash-latest", "gemini-3.7-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"].filter(Boolean).map(m => m.replace(/[^\w.\-]/g, ""));
+  const body = JSON.stringify({ systemInstruction: { parts: [{ text: RULES(l) + "\n\nMATERIAL:\n" + mat }] }, contents: [{ role: "user", parts: [{ text: q }] }], generationConfig: { maxOutputTokens: 1024, temperature: 0.4 } });
   let r;
-  try {
-    r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
-      body: JSON.stringify({ systemInstruction: { parts: [{ text: RULES(l) + "\n\nMATERIAL:\n" + mat }] }, contents: [{ role: "user", parts: [{ text: q }] }], generationConfig: { maxOutputTokens: 1024, temperature: 0.4 } }),
-      signal: AbortSignal.timeout(20000) });
-  } catch { return J({ error: "upstream" }, 502); }
+  for (const model of models) {                                                                          // tên mô hình đổi theo thời gian: thử lần lượt khi gặp 404
+    try {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY }, body, signal: AbortSignal.timeout(20000) });
+    } catch { return J({ error: "upstream" }, 502); }
+    if (r.status !== 404) break;
+  }
   if (!r.ok) {
     const e = await r.json().catch(() => null), st = e && e.error && e.error.status;     // chỉ trả mã trạng thái (vd API_KEY_INVALID), không trả nội dung thô
     return J({ error: r.status === 429 ? "busy" : "upstream", http: r.status, why: typeof st === "string" ? st.slice(0, 40) : undefined }, r.status === 429 ? 429 : 502);
