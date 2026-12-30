@@ -301,8 +301,11 @@
   // mã các sao khác trong cung cho trợ lý ("van_xuong" hoặc "van_xuong:ky"), chính tinh trước, tối đa 12
   const codes = (p, s) => ["major", "minor", "aux"].flatMap(k => p.stars.filter(x => x.kind === k && !(s && x.id === s.id))).slice(0, 12).map(x => x.id + (x.siHua ? ":" + x.siHua : ""));
   // Báo cho trợ lý (assistant.js) đang xem gì; chưa chọn cung hay sao thì null
+  // Lá số rút gọn cho trợ lý: chỉ mã/tên sao, độ sáng, Hóa theo 12 cung. KHÔNG có ngày giờ sinh, tên hay giới tính. Người dùng tắt được trong ngăn trợ lý.
+  const share = () => chart && step === "chart" ? chart.palaces.map(q => ({ p: q.id, n: nm(q), m: q.isMenh ? 1 : 0, s: q.stars.filter(x => x.kind === "major" || x.kind === "minor").slice(0, 16).map(x => [x.id, nm(x), x.brightness ? T.BRIGHTNESS[x.brightness].en : "", x.siHua || ""]) })) : null;
   function tell(p, s) {
     const on = step === "chart" && chart && (s || focus !== null), ctx = on && { page: "tuvi", kind: s ? "star" : "palace", id: s ? s.id : p.id, palace: p.id, ...(s ? { brightness: s.brightness ? T.BRIGHTNESS[s.brightness].en : "", siHua: s.siHua || "" } : {}), others: codes(p, s) };
+    window.__nntlChart = share(); document.dispatchEvent(new CustomEvent("nntl:chart", { detail: window.__nntlChart }));
     document.dispatchEvent(new CustomEvent("nntl:ctx", { detail: on ? { label: s ? F("tv.ctx.star", { s: nm(s), p: nm(p) }) : F("tv.p.palace", { p: nm(p) }), ctx } : null }));
   }
   function panel() {
