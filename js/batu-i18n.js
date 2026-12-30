@@ -1,7 +1,7 @@
 // Từ điển trang Bát tự, gộp vào I18N (nạp sau i18n.js, trước shell.js). Lời đọc nằm ở data/batu/.
 Object.assign(I18N.vi, {
   "page.title": "Bát tự — Nhòm Ngó Tương Lai",
-  "bt.back": "Cổng Đông", "bt.up": "Nhập lại", "bt.h1": "Bát tự", "bt.lede": "Năm, tháng, ngày, giờ bạn sinh ra dựng thành bốn cây cột.",
+  "bt.back": "Cổng Đông", "bt.up": "Nhập lại", "bt.h1": "Bát tự", "bt.lede": "Năm, tháng, ngày, giờ bạn sinh ra, viết thành bốn trụ tám chữ.", "bt.skip": "Bỏ qua hiệu ứng", "bt.pan.hour": "Giờ {b}, {a}h đến {z}h",
   "bt.date": "Ngày sinh dương lịch", "bt.d": "Ngày", "bt.m": "Tháng", "bt.y": "Năm",
   "bt.time": "Giờ sinh", "bt.h": "Giờ, từ 0 đến 23", "bt.mi": "Phút", "bt.nt": "Không rõ giờ", "bt.time.p": "Trụ tháng đổi theo tiết khí, tính đến từng phút.",
   "bt.place": "Nơi sinh", "bt.place.ph": "Việt Nam", "bt.place.p": "Để lấy đúng múi giờ lúc đó. Bỏ trống là Việt Nam.", "bt.place.none": "Chưa có nơi này. Bạn chọn thành phố lớn gần nhất nhé.",
@@ -47,7 +47,7 @@ Object.assign(I18N.vi, {
 });
 Object.assign(I18N.en, {
   "page.title": "Ba Zi — Peek Into the Future",
-  "bt.back": "Eastern gate", "bt.up": "Edit birth details", "bt.h1": "Ba Zi", "bt.lede": "The year, month, day and hour of your birth, raised as four pillars.",
+  "bt.back": "Eastern gate", "bt.up": "Edit birth details", "bt.h1": "Ba Zi", "bt.lede": "The year, month, day and hour of your birth, written as four pillars and eight characters.", "bt.skip": "Skip the animation", "bt.pan.hour": "{b} hour, {a}:00 to {z}:00",
   "bt.date": "Birth date (Gregorian)", "bt.d": "Day", "bt.m": "Month", "bt.y": "Year",
   "bt.time": "Birth time", "bt.h": "Hour, 0 to 23", "bt.mi": "Minutes", "bt.nt": "Time unknown", "bt.time.p": "The month pillar turns with the solar terms, worked out to the minute.",
   "bt.place": "Birthplace", "bt.place.ph": "Vietnam", "bt.place.p": "Used for the time zone in force then. Leave blank for Vietnam.", "bt.place.none": "Not in the list. Pick the nearest large city.",

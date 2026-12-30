@@ -8,7 +8,7 @@
   const store = { get(k) { try { return JSON.parse(sessionStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* bị chặn: chỉ mất phần nhớ trong phiên */ } } };
   const btn = (cls, txt, fn) => { const b = el("button", cls, txt); b.type = "button"; if (fn) b.addEventListener("click", fn); return b; };
   const NS = "http://www.w3.org/2000/svg", mk = (tag, at, ...kids) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); e.append(...kids); return e; };
-  const glyph = (id, file) => mk("svg", { class: "ic", "aria-hidden": "true" }, mk("use", { href: `/assets/${file || "batu"}/icons.svg#${id}` }));
+  const glyph = id => mk("svg", { class: "ic", "aria-hidden": "true" }, mk("use", { href: `/assets/hoangdao/icons.svg#${id}` })), calm = () => matchMedia("(prefers-reduced-motion:reduce)").matches;
 
   // ===== Tên gọi =====
   const N = {
@@ -19,8 +19,13 @@
     god: { vi: "Tỉ Kiên,Kiếp Tài,Thực Thần,Thương Quan,Thiên Tài,Chính Tài,Thất Sát,Chính Quan,Thiên Ấn,Chính Ấn", en: "Friend,Rob Wealth,Eating God,Hurting Officer,Indirect Wealth,Direct Wealth,Seven Killings,Direct Officer,Indirect Resource,Direct Resource" },
     stage: { vi: "Trường Sinh,Mộc Dục,Quan Đới,Lâm Quan,Đế Vượng,Suy,Bệnh,Tử,Mộ,Tuyệt,Thai,Dưỡng", en: "Birth,Bathing,Crowning,Office,Peak,Decline,Sickness,Death,Tomb,Severance,Embryo,Nurture" },
     sha: { vi: "Thiên Ất Quý Nhân,Đào Hoa,Dịch Mã,Hoa Cái,Lộc Thần,Dương Nhẫn,Không Vong", en: "Heavenly Noble,Peach Blossom,Travelling Horse,Canopy,Prosperity Star,Goat Blade,Void" },
-    jie: { vi: "Lập Xuân,Kinh Trập,Thanh Minh,Lập Hạ,Mang Chủng,Tiểu Thử,Lập Thu,Bạch Lộ,Hàn Lộ,Lập Đông,Đại Tuyết,Tiểu Hàn", en: "Start of Spring,Awakening of Insects,Clear and Bright,Start of Summer,Grain in Ear,Minor Heat,Start of Autumn,White Dew,Cold Dew,Start of Winter,Major Snow,Minor Cold" }
-  }, IDS = { stem: B.STEMS, branch: B.BRANCHES, animal: B.BRANCHES, el: EL, god: B.TEN_GODS, stage: B.STAGES, sha: ["thien_at", "dao_hoa", "dich_ma", "hoa_cai", "loc_than", "duong_nhan", "khong_vong"], jie: "lichun jingzhe qingming lixia mangzhong xiaoshu liqiu bailu hanlu lidong daxue xiaohan".split(" ") };
+    jie: { vi: "Lập Xuân,Kinh Trập,Thanh Minh,Lập Hạ,Mang Chủng,Tiểu Thử,Lập Thu,Bạch Lộ,Hàn Lộ,Lập Đông,Đại Tuyết,Tiểu Hàn", en: "Start of Spring,Awakening of Insects,Clear and Bright,Start of Summer,Grain in Ear,Minor Heat,Start of Autumn,White Dew,Cold Dew,Start of Winter,Major Snow,Minor Cold" },
+    qi: { vi: "Vũ Thủy,Xuân Phân,Cốc Vũ,Tiểu Mãn,Hạ Chí,Đại Thử,Xử Thử,Thu Phân,Sương Giáng,Tiểu Tuyết,Đông Chí,Đại Hàn", en: "Rain Water,Spring Equinox,Grain Rain,Grain Buds,Summer Solstice,Major Heat,End of Heat,Autumn Equinox,Frost Descent,Minor Snow,Winter Solstice,Major Cold" }
+  }, IDS = { stem: B.STEMS, branch: B.BRANCHES, animal: B.BRANCHES, el: EL, god: B.TEN_GODS, stage: B.STAGES, sha: ["thien_at", "dao_hoa", "dich_ma", "hoa_cai", "loc_than", "duong_nhan", "khong_vong"], jie: "lichun jingzhe qingming lixia mangzhong xiaoshu liqiu bailu hanlu lidong daxue xiaohan".split(" "), qi: B.QI.map(q => q.id) };
+  // Chữ khắc trên ấn. Chỉ dùng chữ có trong assets/batu/kai.woff2 (thêm chữ thì dựng lại font bằng dev/team/artifacts/batu2/build_assets.py).
+  const HAN = { el: "木 火 土 金 水", god: "比肩 劫財 食神 傷官 偏財 正財 七殺 正官 偏印 正印", stage: "長生 沐浴 冠帶 臨官 帝旺 衰 病 死 墓 絕 胎 養", sha: "天乙 桃花 驛馬 華蓋 祿神 羊刃 空亡", rel: { combine6: "六合", clash6: "六沖", trine: "三合", season: "三會", punish: "相刑", harm6: "六害", break6: "相破" } };
+  const hz = (kind, id) => HAN[kind].split(" ")[IDS[kind].indexOf(id)] || "";
+  const seal = (s, cls) => { const x = el("span", "seal" + (cls ? " " + cls : "") + (s.length > 1 ? " duo" : ""), s); x.setAttribute("aria-hidden", "true"); return x; }, elSeal = e => { const s = seal(hz("el", e), "ofel"); s.dataset.el = e; return s; };
   const nm = (kind, id) => N[kind][lang()].split(N[kind].vi.includes(",") ? "," : " ")[IDS[kind].indexOf(id)] || "";
   const elOf = s => B.STEM_EL[B.STEMS.indexOf(s)], elB = b => B.BRANCH_EL[B.BRANCHES.indexOf(b)], hanS = s => B.STEM_HAN[B.STEMS.indexOf(s)], hanB = b => B.BRANCH_HAN[B.BRANCHES.indexOf(b)];
   const stemEl = s => nm("stem", s) + " " + nm("el", elOf(s)), short = p => t("bt.short." + p), pairOf = (s, b) => nm("stem", s) + " " + nm("branch", b);
@@ -65,20 +70,69 @@
   }
   const pc = x => Math.round(x * 100), level = (c, e, pct) => c.elements.counts[e] ? pct >= .32 ? "many" : pct <= .1 ? "few" : "mid" : c.elements.weighted[e] ? "hid" : "none";
 
-  // ===== Hình bốn cột =====
-  function shaft(k, p, live, dm) {
-    const c = el("div", "shaft" + (p ? "" : " bare") + (k === "day" ? " own" : "")), part = (tag, key, cls) => { if (!live || !p) return el("span", cls); const b = btn(cls, "", () => show(key)); b.dataset.key = key; return b; };
-    c.dataset.p = k; c.append(el("span", "cap", t("bt." + k)));
-    const god = part("b", "s:" + k, "stem"), low = part("b", "b:" + k, "branch");
-    const orb = el("span", "orb"), sq = el("span", "sq");
-    if (p) {
-      orb.dataset.el = p.stemEl; sq.dataset.el = p.branchEl; orb.append(el("b", "han", hanS(p.stem))); sq.append(el("b", "han", hanB(p.branch)));
-      god.append(el("span", "god", k === "day" ? t("bt.dm") : dm ? nm("god", p.tenGod) : ""), orb, el("span", "nm", nm("stem", p.stem)), el("span", "sub", nm("el", p.stemEl) + " " + t("bt." + p.yinyang)));
-      low.append(sq, el("span", "nm", nm("branch", p.branch)), el("span", "sub", nm("animal", p.branch) + ", " + nm("el", p.branchEl)));
-    } else { god.append(el("span", "god", ""), orb, el("span", "nm", ""), el("span", "sub", "")); low.append(sq, el("span", "nm", live ? t("bt.nohour") : ""), el("span", "sub", "")); }
-    c.append(god, low, el("span", "foot-l")); return c;
+  // ===== Chữ cọ =====
+  // brush.json: mỗi chữ là danh sách [viền nét, đường đi của bút]. wet: từng nét hiện theo đường bút (nét to chạy trong khuôn viền nét).
+  let INK = null, inkId = 0; const dry = [];
+  function han(c, wet) { const s = el("b", "han", c); if (INK) ink(s, c, wet); else dry.push([s, c]); return s; }
+  function ink(s, c, wet) {
+    const S = INK[c]; if (!S) return; const g = mk("g", { transform: "matrix(1 0 0 -1 0 900)" });
+    S.forEach(([edge, path], i) => { if (!wet) { g.append(mk("path", { d: edge })); return; } const id = "ink" + ++inkId, p = mk("path", { d: path, pathLength: 1, class: "pen", "clip-path": `url(#${id})` }); p.style.setProperty("--n", i); p.style.setProperty("--of", S.length); g.append(mk("clipPath", { id }, mk("path", { d: edge })), p); });
+    s.classList.add("inked"); s.replaceChildren(el("span", "sr", c), mk("svg", { viewBox: "0 0 1024 1024", "aria-hidden": "true" }, g));
   }
-  function hall(host, P, live, dm) { const row = el("div", "shafts"); row.append(...P4.map(k => shaft(k, P[k], live, dm))); host.replaceChildren(el("span", "beam"), row); }
+  fetch("/assets/batu/brush.json").then(r => r.ok ? r.json() : Promise.reject(new Error("brush " + r.status))).then(j => { INK = j; dry.splice(0).forEach(x => ink(...x)); $("#title-ink").replaceChildren(han("八", !calm()), han("字", !calm())); }).catch(e => console.warn("batu:", e.message)); // hỏng thì giữ chữ in
+
+  // ===== Bốn trụ: bốn cuộn trục treo =====
+  // mode: live = bấm được, "pv" = xem trước khi nhập (có thể mới biết mỗi chi), "rite" = trong nghi thức
+  function shaft(k, p, mode, wet) {
+    const live = mode === "live", c = el("div", "shaft" + (p ? "" : " bare") + (k === "day" ? " own" : "")), part = (key, cls) => { if (!live || !p) return el("span", cls); const b = btn(cls, "", () => show(key)); b.dataset.key = key; return b; };
+    const sign = (ch, e) => { const g = el("span", "sign"); if (e) g.dataset.el = e; if (ch) g.append(el("i", "bloom"), han(ch, wet)); return g; };
+    c.dataset.p = k; c.append(el("span", "cap", mode === "pv" ? short(k) : t("bt." + k))); const god = part("s:" + k, "stem"), low = part("b:" + k, "branch"), S = p && p.stem, dm = k === "day";
+    if (mode !== "pv") { const g = el("span", "god"); if (p) g.append(seal(dm ? "日主" : hz("god", p.tenGod)), el("span", "", dm ? t("bt.dm") : nm("god", p.tenGod))); god.append(g); }
+    god.append(sign(S && hanS(S), S && p.stemEl), el("span", "nm", S ? nm("stem", S) : "")); low.append(sign(p && hanB(p.branch), p && elB(p.branch)), el("span", "nm", p ? nm("branch", p.branch) : live ? t("bt.nohour") : ""));
+    if (mode !== "pv") { god.append(el("span", "sub", S ? nm("el", p.stemEl) + " " + t("bt." + p.yinyang) : "")); low.append(el("span", "sub", p ? nm("animal", p.branch) + ", " + nm("el", p.branchEl) : "")); }
+    c.append(god, low); return c;
+  }
+  // Chỉ hồng nối bốn trục cuộn, nút thắt ở trụ ngày.
+  const thread = () => { const x = el("span", "thread"), cord = mk("svg", { viewBox: "0 0 400 44", preserveAspectRatio: "none" }, ...[50, 150, 250, 350].map(c => mk("path", { class: "cord", d: `M${c - 26} 44L${c} 20L${c + 26} 44` })), mk("path", { d: "M50 20Q100 46 150 20Q200 46 250 20Q300 46 350 20" })); x.setAttribute("aria-hidden", "true"); x.append(cord, mk("svg", { class: "knot", viewBox: "-12 -14 24 44" }, mk("path", { d: "M0-11L11 0L0 11L-11 0ZM-5.500-5.500L5.500 5.500M5.500-5.500L-5.500 5.500M0-11C-9-15-15-9-11 0M0-11C9-15 15-9 11 0M0 11V16M-2.500 28L-1.500 16H1.500L2.500 28M0 16V29" }))); return x; };
+  function hall(host, P, mode, wet) { const row = el("div", "shafts"); row.append(...P4.map(k => shaft(k, P[k], mode, wet))); host.replaceChildren(thread(), row); }
+
+  // ===== Lạc Bàn =====
+  // Mặt đế đứng yên (24 sơn, Hậu Thiên Bát Quái, Nam ở trên); ba vòng quay (24 tiết, 12 chi, 10 can) đưa ô cần đọc lên vạch chuẩn ở đỉnh; kim chỉ sơn của chi giờ.
+  const TERMS = [...B.JIE, ...B.QI].sort((a, b) => (a.lon + 45) % 360 - (b.lon + 45) % 360), termAt = ms => Math.floor((B.sunLon(B.jdOfMs(ms)) + 45) % 360 / 15) % 24, termName = q => nm("jie", q.id) || nm("qi", q.id);
+  function luopan() {
+    const box = el("div", "pan"), layer = (cls, ...k) => { const s = mk("svg", { class: cls, viewBox: "-500 -500 1000 1000" }, ...k); box.append(s); return s; }, ring = (a, b, cls) => mk("circle", { r: (a + b) / 2, "stroke-width": a - b, class: "band " + (cls || "") });
+    const put = (deg, ...k) => mk("g", { transform: `rotate(${deg})` }, ...k), ch = (c, r, size) => mk("text", { y: -r, dy: ".35em", "font-size": size }, c), cuts = (n, a, b, off) => mk("path", { class: "cut", d: Array.from({ length: n }, (_, i) => { const q = (i + (off || 0)) * 2 * Math.PI / n, x = Math.sin(q), y = -Math.cos(q); return `M${(x * a).toFixed(1)} ${(y * a).toFixed(1)}L${(x * b).toFixed(1)} ${(y * b).toFixed(1)}`; }).join("") });
+    layer("base", ring(500, 476, "rim"), cuts(120, 494, 484), cuts(24, 497, 479), ring(396, 344, "mid"), cuts(24, 396, 344, .5), ...[..."子癸丑艮寅甲卯乙辰巽巳丙午丁未坤申庚酉辛戌乾亥壬"].map((c, i) => put(180 + i * 15, ch(c, 370, 30))),
+      ring(230, 180, "mid"), ...["010", "001", "100", "011", "101", "000", "110", "111"].map((q, i) => put(180 + i * 45, mk("path", { class: "gua", d: [...q].map((l, n) => { const y = -191 - n * 13; return l === "1" ? `M-24 ${y}H24` : `M-24 ${y}H-5M5 ${y}H24`; }).join("") }))));
+    const rings = { term: layer("spin", ring(476, 396), cuts(24, 476, 396, .5), ...TERMS.map((q, i) => put(i * 15, ch(q.han[0], 455, 32), ch(q.han[1], 418, 32)))), branch: layer("spin", ring(344, 286), cuts(12, 344, 286, .5), ...[...B.BRANCH_HAN].map((c, i) => put(i * 30, ch(c, 314, 44)))), stem: layer("spin", ring(286, 230, "deep"), cuts(10, 286, 230, .5), ...[...B.STEM_HAN].map((c, i) => put(i * 36, ch(c, 257, 40))), mk("circle", { r: 168, class: "yang" }), mk("path", { class: "yin", d: "M0-168A168 168 0 0 1 0 168A84 84 0 0 1 0 0A84 84 0 0 0 0-168Z" }), mk("circle", { cy: -84, r: 24, class: "yin" }), mk("circle", { cy: 84, r: 24, class: "yang" })) };
+    const needle = layer("spin needle", mk("path", { d: "M0-348L13-300L0-314L-13-300Z" })); layer("fix", mk("path", { class: "red", d: "M0-500V-180M0 180V500M-500 0H-180M180 0H500" }), mk("path", { class: "gate", d: "M-46-396L-61-472A476 476 0 0 1 61-472L46-396" }), mk("path", { class: "gate tipp", d: "M-13-500H13L0-478Z" }));
+    const turn = new Map(), spin = (s, deg, extra) => { const was = turn.get(s) || 0, to = deg + 360 * Math.round((was - deg) / 360) + (extra || 0) * 360; turn.set(s, to); s.style.transform = `rotate(${to}deg)`; };
+    // v: {term, stem, branch, hour} là chỉ số ô, thiếu thì vòng đó đứng yên
+    const dial = (v, extra) => { for (const [k, n] of [["term", 24], ["branch", 12], ["stem", 10]]) if (v[k] != null) { spin(rings[k], -v[k] * 360 / n, (k === "branch" ? -1 : 1) * (extra || 0)); $$("g", rings[k]).forEach((g, i) => g.classList.toggle("on", i === v[k])); } if (v.hour != null) { spin(needle, 180 + v.hour * 30); needle.classList.add("on"); } };
+    return { box, dial, rest: () => { $$(".on", box).forEach(g => g.classList.remove("on")); } };
+  }
+  const slot = p => p ? { stem: p.stem ? B.STEMS.indexOf(p.stem) : null, branch: B.BRANCHES.indexOf(p.branch) } : {};
+  // Dòng chữ dưới Lạc Bàn: tiết khí đang ứng và giờ chi.
+  function tellPan(host, term, hour) { const out = []; if (term != null) out.push(el("b", "", termName(TERMS[term]))); if (hour != null) out.push(el("span", "", F("bt.pan.hour", { b: nm("branch", B.BRANCHES[hour]), a: (hour * 2 + 23) % 24, z: hour * 2 + 1 }))); host.replaceChildren(...out); }
+
+  // ===== Nghi thức dựng trụ =====
+  // Lớp phủ khoảng 4 giây: Lạc Bàn khóa tiết khí, rồi quay tới can chi của từng trụ, cuộn mở, chữ viết từng nét, ấn đóng xuống; xong thì bốn cuộn bay về chỗ thật. Giảm chuyển động thì bỏ hẳn.
+  const T0 = 850, GAP = 520; let stopRite = null;
+  function rite() {
+    if (calm()) return $("#h-four").focus({ preventScroll: true });
+    const box = el("div", "rite"), pan = luopan(), h = el("div", "hall"), cap = el("div", "tell"), T = [], at = (ms, f) => T.push(setTimeout(f, ms)), P = C.pillars, main = $("#main"), term = termAt(C.utcMs), out = $("#out"); hall(h, P, "rite", true); [pan.box, h, cap].forEach(x => x.setAttribute("aria-hidden", "true"));
+    $$(".shaft", h).forEach((s, i) => s.style.setProperty("--at", T0 + i * GAP + "ms")); box.style.setProperty("--end", T0 + 4 * GAP + "ms"); out.classList.add("fresh"); $$(".seen", out).forEach(x => x.classList.remove("seen")); document.body.classList.add("riting");
+    const end = (fly, quiet) => {
+      if (!stopRite) return; stopRite = null; T.forEach(clearTimeout); const off = () => { box.remove(); document.body.classList.remove("riting"); }; main.inert = false; if (!quiet) $("#h-four").focus({ preventScroll: true }); if (C && !quiet) watch(); if (!fly) return off();
+      const a = h.getBoundingClientRect(), b = $("#hall").getBoundingClientRect(); box.classList.add("leave"); h.animate([{ transform: "none" }, { transform: `translate(${b.left - a.left}px,${b.top - a.top}px) scale(${b.width / a.width},${b.height / a.height})` }], { duration: 620, easing: "cubic-bezier(.5,0,.15,1)", fill: "forwards" }).finished.then(off, off);
+    };
+    const skip = btn("btn ghost", t("bt.skip"), () => end(false)); box.append(pan.box, h, cap, skip); box.addEventListener("keydown", e => { if (e.key === "Escape") end(false); }); document.body.append(box); main.inert = true; skip.focus({ preventScroll: true }); stopRite = () => end(false, true);
+    at(30, () => { pan.dial({ term, stem: 0, branch: 0 }, 1); tellPan(cap, term); });
+    P4.forEach((k, i) => { if (P[k]) at(T0 + i * GAP - 260, () => { pan.dial({ ...slot(P[k]), hour: k === "hour" ? slot(P[k]).branch : null }); box.classList.add("fast"); if (k === "hour") tellPan(cap, term, slot(P[k]).branch); }); });
+    at(T0 + 4 * GAP + 1050, () => end(true));
+  }
+  // Sau nghi thức: ngũ hành chảy vào vòng và Đại Vận mở như cuộn giấy khi cuộn tới.
+  const eye = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("seen"); eye.unobserve(e.target); } }), { rootMargin: "0px 0px -22%" }), watch = () => [$("#out .wuxing"), $("#slips")].forEach(x => eye.observe(x));
 
   let nayEn = null;                                                                                     // tên Nạp Âm tiếng Anh nằm trong nayin.json
   function steps() {
@@ -116,13 +170,13 @@
   function five() {
     const b = balance(C), pct = b.pct, dm = C.dayMaster.el, at = i => { const a = i * 2 * Math.PI / 5; return [150 + 104 * Math.sin(a), 150 - 104 * Math.cos(a)]; }, R = e => 17 + Math.sqrt(pct[e]) * 38;
     const s = mk("svg", { viewBox: "0 0 300 300" }), f = n => n.toFixed(1), seg = (i, j, cls, trim) => { const [x1, y1] = at(i), [x2, y2] = at(j), L = Math.hypot(x2 - x1, y2 - y1), u = (x2 - x1) / L, v = (y2 - y1) / L, a = R(EL[i]) + trim, z = L - R(EL[j]) - trim; if (z - a < 6) return ""; const px = x1 + u * z, py = y1 + v * z; return mk("g", { class: cls }, mk("path", { d: `M${f(x1 + u * a)} ${f(y1 + v * a)}L${f(px)} ${f(py)}` }), mk("path", { class: "tipp", d: `M${f(px - u * 6 - v * 4)} ${f(py - v * 6 + u * 4)}L${f(px)} ${f(py)}L${f(px - u * 6 + v * 4)} ${f(py - v * 6 - u * 4)}` })); };
-    s.append(mk("circle", { class: "orbit", cx: 150, cy: 150, r: 104 })); EL.forEach((e, i) => s.append(seg(i, (i + 2) % 5, "khac", 5)));
+    s.append(mk("circle", { class: "orbit", cx: 150, cy: 150, r: 104 }), mk("circle", { class: "orbit flow", cx: 150, cy: 150, r: 104 })); EL.forEach((e, i) => s.append(seg(i, (i + 2) % 5, "khac", 5)));
     EL.forEach((e, i) => { const mid = (i + .5) * 2 * Math.PI / 5, x = 150 + 104 * Math.sin(mid), y = 150 - 104 * Math.cos(mid), d = mid * 180 / Math.PI; s.append(mk("path", { class: "sinh", d: "M-4-5L4 0L-4 5", transform: `translate(${f(x)} ${f(y)}) rotate(${f(d)})` })); });
-    EL.forEach((e, i) => { const [x, y] = at(i), r = R(e), n = level(C, e, pct[e]), g = mk("g", { class: "node" + (n === "none" ? " off" : "") + (e === dm ? " dm" : ""), "data-el": e }, mk("circle", { cx: f(x), cy: f(y), r: f(r) })); if (e === dm) g.append(mk("circle", { class: "halo", cx: f(x), cy: f(y), r: f(r + 4) })); g.append(mk("use", { href: "/assets/batu/icons.svg#" + e, x: f(x - r * .6), y: f(y - r * .6), width: f(r * 1.2), height: f(r * 1.2) })); g.addEventListener("click", () => show("e:" + e)); s.append(g); });
+    EL.forEach((e, i) => { const [x, y] = at(i), r = R(e), n = level(C, e, pct[e]), g = mk("g", { class: "node" + (n === "none" ? " off" : "") + (e === dm ? " dm" : ""), "data-el": e }, mk("circle", { cx: f(x), cy: f(y), r: f(r) })); if (e === dm) g.append(mk("circle", { class: "halo", cx: f(x), cy: f(y), r: f(r + 4) })); g.append(mk("text", { class: "eh", x: f(x), y: f(y), dy: ".35em", "font-size": f(r * 1.15) }, hz("el", e))); g.style.setProperty("--i", i); g.addEventListener("click", () => show("e:" + e)); s.append(g); });
     $("#ring").replaceChildren(s);
     const max = Math.max(...Object.values(pct));
     $("#els").replaceChildren(...EL.map(e => { const k = btn("elrow", "", () => show("e:" + e)), n = C.elements.counts[e], bar = el("i", "bar"), fill = el("i"); k.dataset.key = "e:" + e; k.dataset.el = e; fill.style.width = pct[e] / max * 100 + "%"; bar.append(fill);
-      const a = el("span", "en"); a.append(el("b", "", nm("el", e)), el("small", "", e === dm ? t("bt.dm") : t("bt.g." + GROUP[relEl(dm, e)]))); const z = el("span", "ev"); z.append(el("b", "", t("bt.lv." + level(C, e, pct[e]))), el("small", "", F("bt.five.n", { n, t: C.elements.total }) + ", " + t("bt.st." + STATE[(EL.indexOf(e) - EL.indexOf(C.pillars.month.branchEl) + 5) % 5]))); k.append(glyph(e), a, bar, z); return k; }));
+      const a = el("span", "en"); a.append(el("b", "", nm("el", e)), el("small", "", e === dm ? t("bt.dm") : t("bt.g." + GROUP[relEl(dm, e)]))); const z = el("span", "ev"); z.append(el("b", "", t("bt.lv." + level(C, e, pct[e]))), el("small", "", F("bt.five.n", { n, t: C.elements.total }) + ", " + t("bt.st." + STATE[(EL.indexOf(e) - EL.indexOf(C.pillars.month.branchEl) + 5) % 5]))); k.append(elSeal(e), a, bar, z); return k; }));
     yong(b);
   }
   function yong(b) {
@@ -130,7 +184,7 @@
       ["ph", b.ph, F("bt.ph." + (b.ph ? b.strong ? "strong" : "weak" : "even"), { s, r, n: pc(b.side), x: b.ph && E(b.ph) })],
       ["dh", elOf(b.dh[0]), F(["at", "dinh"].includes(dm.stem) && C.pillars.month.branch === "suu" ? "bt.dh.t0" : "bt.dh.t", { s: stemEl(dm.stem), b: nm("branch", C.pillars.month.branch), a: stemEl(b.dh[0]), c: b.dh[1] ? F("bt.dh.then", { x: b.dh.slice(1).map(stemEl).join(", ") }) : "" })],
       ["tq", b.tq && b.tq.x, b.tq ? F("bt.tq.t", { a: E(b.tq.a), b: E(b.tq.b), x: E(b.tq.x), n: pc(b.pct[b.tq.a]), o: pc(b.pct[b.tq.b]) }) : t("bt.tq.no")]];
-    $("#yong").replaceChildren(...rows.map(([k, e, txt]) => { const d = el("div", e ? "" : "off"), dt = el("dt"), pick = e ? btn("pick", "", () => show("e:" + e)) : el("span", "pick", t("bt.pick.none")); dt.append(el("b", "", t("bt." + k)), el("small", "", t("bt." + k + ".q"))); if (e) { pick.dataset.el = e; pick.append(glyph(e), el("b", "", E(e))); } const dd = el("dd"); dd.append(el("p", "", txt)); d.append(dt, pick, dd); return d; }));
+    $("#yong").replaceChildren(...rows.map(([k, e, txt]) => { const d = el("div", e ? "" : "off"), dt = el("dt"), pick = e ? btn("pick", "", () => show("e:" + e)) : el("span", "pick", t("bt.pick.none")); dt.append(el("b", "", t("bt." + k)), el("small", "", t("bt." + k + ".q"))); if (e) { pick.dataset.el = e; pick.append(elSeal(e), el("b", "", E(e))); } const dd = el("dd"); dd.append(el("p", "", txt)); d.append(dt, pick, dd); return d; }));
     const got = rows.filter(x => x[1]), set = [...new Set(got.map(x => x[1]))]; $("#yong-sum").textContent = got.length < 2 ? F("bt.one", { x: E(set[0]) }) : F(set.length === 1 ? "bt.agree" : "bt.differ", { x: set.length === 1 ? E(set[0]) : got.map(x => t("bt." + x[0]) + " " + E(x[1])).join(", ") });
   }
 
@@ -142,8 +196,8 @@
     if (!L.dir) { $("#luck-p").textContent = t("bt.luck.ask"); ask.replaceChildren(...["m", "f"].map(s => btn("", t("bt.sex." + s), () => { sex = birth.sex = s; store.set(KEY, birth); cast(); draw(); $("#h-luck").scrollIntoView({ block: "nearest" }); const b = $("#slips .now") || $("#slips button"); if (b) b.focus({ preventScroll: true }); }))); box.replaceChildren(); return; }
     const cur = nowCycle(L), done = cur && cur.n === 8 && today() >= cur.yearFrom + 10 + L.startDate.slice(4) ? null : cur;
     $("#luck-p").textContent = F("bt.luck.p", { a: F(L.start.years + L.start.months ? "bt.ymd" : "bt.days", { y: L.start.years, m: L.start.months, n: L.start.days }), d: t(L.dir === "fwd" ? "bt.fwd" : "bt.back2") }) + (cur ? "" : " " + t("bt.luck.before"));
-    box.replaceChildren(...L.cycles.map(c => { const b = btn("slip" + (c === done ? " now" : ""), "", () => show("k:" + c.n)); b.dataset.key = "k:" + c.n; const h = el("span", "vh"); h.setAttribute("aria-hidden", "true"); [[hanS(c.stem), elOf(c.stem)], [hanB(c.branch), elB(c.branch)]].forEach(([x, e]) => { const q = el("b", "han", x); q.dataset.el = e; h.append(q); });
-      b.append(el("span", "ag", F("bt.age", { a: c.ageFrom, b: c.ageFrom + 9 })), el("span", "yr", c.yearFrom + "–" + (c.yearFrom + 10)), h, el("b", "nm", pairOf(c.stem, c.branch)), el("span", "gd", nm("god", c.tenGod)), el("span", "ls", nm("stage", c.lifeStage))); if (c === done) b.append(el("em", "", t("bt.now"))); return b; }));
+    box.replaceChildren(...L.cycles.map(c => { const b = btn("slip" + (c === done ? " now" : ""), "", () => show("k:" + c.n)); b.dataset.key = "k:" + c.n; const h = el("span", "vh"); h.setAttribute("aria-hidden", "true"); [[hanS(c.stem), elOf(c.stem)], [hanB(c.branch), elB(c.branch)]].forEach(([x, e]) => { const q = han(x); q.dataset.el = e; h.append(q); });
+      b.append(el("span", "ag", F("bt.age", { a: c.ageFrom, b: c.ageFrom + 9 })), el("span", "yr", c.yearFrom + "–" + (c.yearFrom + 10)), h, el("b", "nm", pairOf(c.stem, c.branch)), el("span", "gd", nm("god", c.tenGod)), el("span", "ls", nm("stage", c.lifeStage))); if (c === done) b.append(el("em", "", t("bt.now"))); b.style.setProperty("--i", c.n - 1); return b; }));
     const n = $(".now", box); requestAnimationFrame(() => { box.scrollLeft = n ? n.offsetLeft - (box.clientWidth - n.offsetWidth) / 2 : 0; });
   }
 
@@ -168,7 +222,7 @@
     const R = rows.filter(r => tx(r[2])); if (R.length < 2) return R.flatMap(r => block(r[1], r[2]));
     const id = "f" + ++uid, bar = el("div", "fbar"), box = el("div", "fbox"), ICON = { social: "friends", work: "career" };
     const set = (n, go) => { bs.forEach((b, i) => { b.setAttribute("aria-selected", i === n); b.tabIndex = i === n ? 0 : -1; }); box.replaceChildren(...paras(tx(R[n][2]))); box.setAttribute("aria-labelledby", bs[n].id); if (go) { face = R[n][0]; bs[n].focus({ preventScroll: true }); } };
-    const bs = R.map(([k, h], i) => { const b = btn("", "", () => set(i, true)); b.append(glyph(ICON[k] || k, "hoangdao"), el("span", "", t(h))); b.id = id + k; b.setAttribute("role", "tab"); b.setAttribute("aria-controls", id); return b; });
+    const bs = R.map(([k, h], i) => { const b = btn("", "", () => set(i, true)); b.append(glyph(ICON[k] || k), el("span", "", t(h))); b.id = id + k; b.setAttribute("role", "tab"); b.setAttribute("aria-controls", id); return b; });
     bar.setAttribute("role", "tablist"); box.id = id; box.setAttribute("role", "tabpanel"); box.tabIndex = 0; bar.append(...bs); bar.dataset.n = R.length;
     bar.addEventListener("keydown", e => { const i = bs.indexOf(e.target), n = bs.length, to = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key]; if (to !== undefined) { e.preventDefault(); set(to, true); } });
     set(Math.max(0, R.findIndex(r => r[0] === face)), false); const w = el("div", "faces"); w.append(bar, box); return [w];
@@ -218,19 +272,20 @@
 
   const SLOT = k => "hbnlvspm".includes(k[0]) ? "board" : k[0] === "e" ? "five" : k[0] === "k" ? "luck" : "ties", valid = k => { const [a, b, c] = k.split(":"); return a === "e" ? EL.includes(b) : a === "k" ? !!C.luck.cycles[b - 1] : a === "r" ? !!C.rel[b] : a === "x" ? stars().some(s => s.id === b && s.at.length) : !!C.pillars[b] && (a !== "h" || !!C.pillars[b].hidden[c]) && (a !== "v" || voids().includes(b)); };
   const runs = {};
+  function sealOf(key) { const [a, x, i] = key.split(":"), p = C.pillars[x]; return { s: () => x === "day" ? hanS(p.stem) : hz("god", p.tenGod), h: () => hz("god", p.hidden[i].tenGod), p: () => p.han, m: () => hanB(C.pillars.month.branch) + "月", b: () => hanB(p.branch), n: () => hz("el", p.nayin.el), l: () => hz("stage", p.lifeStage), v: () => "空亡", x: () => hz("sha", x), e: () => hz("el", x), k: () => C.luck.cycles[x - 1].han, r: () => HAN.rel[C.rel[x].type] }[a](); }
   async function read(slot, go) {
     const key = open[slot], box = $("#r-" + slot), run = runs[slot] = (runs[slot] || 0) + 1; mark(); box.hidden = !key; if (!key) { box.replaceChildren(); return; }
     if (!box.firstChild) box.append(el("p", "dim", t("bt.wait")));
     let v, bad = false; try { const [a, ...z] = key.split(":"); v = await VIEW[a](...z); } catch (e) { console.warn("batu:", e.message); bad = true; }
     if (run !== runs[slot] || !C) return;
     const head = el("header", "rh2"), h = el("h3", "", v ? v.h : ""); h.tabIndex = -1; h.id = "h-" + slot; box.setAttribute("aria-labelledby", h.id);
-    if (v) { box.dataset.el = v.el; head.append(glyph(v.el)); } head.append(h); if (slot !== "board") { const x = btn("x", "×", () => { open[slot] = ""; last = open.board; read(slot); sync(); tell(); const b = $(`[data-key="${key}"]`); if (b) b.focus({ preventScroll: true }); }); x.setAttribute("aria-label", t("bt.close")); head.append(x); }
+    if (v) { box.dataset.el = v.el; head.append(seal(sealOf(key), "big")); } head.append(h); if (slot !== "board") { const x = btn("x", "×", () => { open[slot] = ""; last = open.board; read(slot); sync(); tell(); const b = $(`[data-key="${key}"]`); if (b) b.focus({ preventScroll: true }); }); x.setAttribute("aria-label", t("bt.close")); head.append(x); }
     const body = el("div", "body"); if (bad) body.append(el("p", "", t("bt.err")), btn("btn ghost", t("bt.retry"), () => read(slot))); else body.append(...(v.body && v.body.length ? v.body : [el("p", "dim", t("bt.none"))]));
     box.replaceChildren(head, body); box.dataset.key = key; if (v && key === last) { ctx = { label: v.h, ctx: { page: "batu", ...v.ctx } }; tell(); }
     if (go) reach(box, h);
   }
   // Đưa khung đọc vào tầm nhìn nếu tiêu đề của nó đang nằm ngoài màn hình.
-  function reach(box, h) { const y = h.getBoundingClientRect().top, soft = !matchMedia("(prefers-reduced-motion:reduce)").matches; if (y < 130 || y > innerHeight * .62) scrollTo({ top: scrollY + box.getBoundingClientRect().top - 132, behavior: soft ? "smooth" : "instant" }); h.focus({ preventScroll: true }); }
+  function reach(box, h) { const y = h.getBoundingClientRect().top, soft = !calm(); if (y < 130 || y > innerHeight * .62) scrollTo({ top: scrollY + box.getBoundingClientRect().top - 132, behavior: soft ? "smooth" : "instant" }); h.focus({ preventScroll: true }); }
   function mark() { $$("#out [data-key]:not(.reader)").forEach(b => b.setAttribute("aria-pressed", Object.values(open).includes(b.dataset.key))); $$("#quick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.key === open.board)); }
   function show(key) { const s = SLOT(key); open[s] = last = key; read(s, true); sync(); }
 
@@ -246,10 +301,11 @@
   const inputOf = b => { const p = b.p, i = { y: b.y, m: b.m, d: b.d, h: b.h, mi: b.mi || 0, sex: b.sex || null, zi: b.zi, tst: !!b.tst }; if (p) Object.assign(i, { lat: p.lat, lon: p.lon, tzId: p.tz }); else i.tzId = "vn"; if (b.off) i.offsetMin = b.off; return i; };
   function cast() { const c = birth && B.chart(inputOf(birth)); C = c && c.ok ? c : null; if (C) C.rel = relations(C.pillars); return C; }
   function draw() {
+    if (stopRite) stopRite(); $("#out").classList.remove("fresh");
     const on = !!C; document.body.dataset.view = on ? "read" : "form"; $("#intro").hidden = on; $("#out").hidden = $("#up").hidden = $("#mine").hidden = !on; if (!on) { ctx = null; tell(); return; }
     $("#mine-date").textContent = lang() === "en" ? new Date(Date.UTC(birth.y, birth.m - 1, birth.d)).toLocaleDateString("en-GB", { timeZone: "UTC", day: "numeric", month: "long", year: "numeric" }) : [birth.d, birth.m, birth.y].join("/");
     $("#mine-at").textContent = [birth.h == null ? t("bt.noh") : birth.h + ":" + String(birth.mi).padStart(2, "0"), birth.p ? birth.p.name[lang()] : t("bt.place.ph")].join(", ");
-    hall($("#hall"), C.pillars, true, true); steps(); flags(); five(); luck(); ties();
+    hall($("#hall"), C.pillars, "live"); steps(); flags(); five(); luck(); ties();
     $("#quick").replaceChildren(...["s", "p", "m"].map(k => { const b = btn("", t("bt.q." + k), () => show(k + ":day")); b.dataset.key = k + ":day"; return b; }));
     for (const s in open) { if (open[s] && !valid(open[s])) open[s] = s === "board" ? "s:day" : ""; read(s); }
   }
@@ -282,21 +338,28 @@
   function say(e) { errKey = e; $("#err").textContent = e ? F(e.k, e.v || {}) : ""; ["d", "m", "y", "h", "mi", "place"].forEach(k => e && e.at === k ? inp(k).setAttribute("aria-invalid", "true") : inp(k).removeAttribute("aria-invalid")); }
   form.addEventListener("submit", async e => {
     e.preventDefault(); if (place.value.trim() && !cities) await loadCities(); const b = check(); if (b.k) { say(b); inp(b.at).focus(); return; }
-    birth = b; if (!cast()) { birth = null; say({ k: "bt.e.calc" }); return; } say(null); store.set(KEY, birth); open = { board: "s:day", five: "", luck: "", ties: "" }; last = "s:day"; rise(); draw(); sync();
-    $("#live").textContent = F("bt.live", { s: stemEl(C.dayMaster.stem) }); scrollTo({ top: 0, behavior: "instant" }); $("#h-four").focus({ preventScroll: true });
+    birth = b; if (!cast()) { birth = null; say({ k: "bt.e.calc" }); return; } say(null); store.set(KEY, birth); open = { board: "s:day", five: "", luck: "", ties: "" }; last = "s:day"; draw(); sync();
+    $("#live").textContent = F("bt.live", { s: stemEl(C.dayMaster.stem) }); scrollTo({ top: 0, behavior: "instant" }); rite();
   });
-  function rise() { const h = $("#hall"); h.classList.add("rise"); setTimeout(() => h.classList.remove("rise"), 2200); }
-  // Cột ở màn nhập hiện dần theo từng ô đang gõ.
-  function hint() {
-    const y = +inp("y").value, b = dateOf(), P = {}; $("#vn").hidden = !(inp("y").value.length === 4 && isVN(y));
-    if (!b.k) { const h = inp("h").value, ok = !inp("nt").checked && h && +h < 24 && +inp("mi").value < 60, c = B.chart(inputOf({ ...b, h: ok ? +h : null, mi: +inp("mi").value || 0, zi: form.elements.zi.value, p: city, tst: inp("tst").checked && city, off: isVN(y) && +form.elements.off.value })); if (c.ok) Object.assign(P, c.pillars); }
-    else if (inp("y").value.length === 4 && y >= 1900) P.year = B.chart({ y, m: 7, d: 1, h: null, tzId: "vn" }).pillars.year;
-    const k = P4.map(p => P[p] ? P[p].han : "").join() + lang(); if ($("#preview").dataset.k !== k) { $("#preview").dataset.k = k; hall($("#preview"), P, false, false); }
+  // Lạc Bàn và bốn cuộn xem trước trả lời từng ô đang gõ. at: ô vừa đổi, để vòng can chi quay tới đúng trụ của ô đó.
+  const disc = luopan(); $("#stage").prepend(disc.box);
+  function hint(at) {
+    const y = +inp("y").value, m = +inp("m").value, d = +inp("d").value, yes = inp("y").value.length === 4 && y >= 1900, b = dateOf(), h = inp("h").value, hOk = !inp("nt").checked && h && +h < 24 && +inp("mi").value < 60; let P = {}, term = null;
+    $("#vn").hidden = !(inp("y").value.length === 4 && isVN(y));
+    if (!b.k) { const c = B.chart(inputOf({ ...b, h: hOk ? +h : null, mi: +inp("mi").value || 0, zi: form.elements.zi.value, p: city, tst: inp("tst").checked && city, off: isVN(y) && +form.elements.off.value })); if (c.ok) { P = { ...c.pillars }; term = termAt(c.utcMs); } }
+    else {
+      if (yes) P.year = B.chart({ y, m: 7, d: 1, h: null, tzId: "vn" }).pillars.year;
+      if (m >= 1 && m <= 12) { const dOk = d >= 1 && d <= new Date(Date.UTC(yes ? y : 2000, m, 0)).getUTCDate(); term = termAt(Date.UTC(yes ? y : 2000, m - 1, dOk ? d : 15, 5)); if (dOk) P.month = { branch: B.BRANCHES[(2 + (term >> 1)) % 12] }; }  // chưa đủ ngày tháng năm: tiết theo năm 2000, lệch tối đa một ngày
+    }
+    if (!P.hour && hOk) P.hour = { branch: B.BRANCHES[Math.floor((+h + 1) % 24 / 2)] };
+    const host = $("#preview"); if (!host.firstChild) hall(host, {}, "pv"); $$(".shaft", host).forEach((old, i) => { const p = P[P4[i]], id = p ? (p.stem || "") + p.branch : "", k = id + lang(); if (old.dataset.k === k) return; const n = shaft(P4[i], p, "pv", !!id && old.dataset.id !== id && !calm()); n.dataset.k = k; n.dataset.id = id; old.replaceWith(n); });
+    const near = P[{ y: "year", m: "month", d: "day", h: "hour", mi: "hour" }[at]] || P.hour || P.day || P.month || P.year, hour = P.hour ? B.BRANCHES.indexOf(P.hour.branch) : null; disc.rest(); disc.dial({ term, ...slot(near), hour }); tellPan($("#tell"), term, hour);
   }
   form.addEventListener("input", e => {
     const i = e.target; if (errKey) say(null); if (i.name === "nt") inp("h").disabled = inp("mi").disabled = i.checked;
-    if (["d", "m", "y", "h", "mi"].includes(i.name)) { const v = i.value = i.value.replace(/\D/g, ""), typed = e.inputType && e.inputType.startsWith("insert"), next = { d: v.length === 2 || +v > 3 ? "m" : "", m: v.length === 2 || +v > 1 ? "y" : "", y: v.length === 4 && !inp("h").disabled ? "h" : "", h: v.length === 2 || +v > 2 ? "mi" : "" }[i.name]; if (typed && next) inp(next).focus(); }
-    hint();
+    if (["d", "m", "y", "h", "mi"].includes(i.name)) { const v = i.value = i.value.replace(/\D/g, ""), typed = e.inputType && e.inputType.startsWith("insert"), next = { d: v.length === 2 || +v > 3 ? "m" : "", m: v.length === 2 || +v > 1 ? "y" : "", y: v.length === 4 && !inp("h").disabled ? "h" : "", h: v.length === 2 || +v > 2 ? "mi" : "" }[i.name]; if (typed && next) inp(next).focus();
+      if (v && !calm()) i.parentNode.animate([{ opacity: .85, scale: .1 }, { opacity: 0, scale: 1 }], { duration: 900, easing: "ease-out", pseudoElement: "::after" }); }        // giọt mực loang trong ô vừa điền
+    hint(i.name);
   });
   form.addEventListener("focusin", e => { if (e.target.type === "text") e.target.select(); });
   const sexes = () => $$("#sex button").forEach(b => b.setAttribute("aria-pressed", b.dataset.sex === sex));

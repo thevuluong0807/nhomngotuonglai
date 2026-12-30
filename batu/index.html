@@ -35,7 +35,7 @@
     <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
   </div>
 </header>
-<div class="roof" aria-hidden="true"></div>
+<div class="wash" aria-hidden="true"></div>
 
 <main id="main" tabindex="-1">
 <div class="ways"><a class="back" href="/#dong" data-i18n="bt.back">Cổng Đông</a><button type="button" class="back up" id="up" data-i18n="bt.up" hidden>Nhập lại</button>
@@ -44,10 +44,10 @@
 
 <section class="intro" id="intro" aria-labelledby="h-intro">
   <header>
-    <h1 id="h-intro" tabindex="-1" data-i18n="bt.h1">Bát tự</h1>
-    <p class="lede" data-i18n="bt.lede">Năm, tháng, ngày, giờ bạn sinh ra dựng thành bốn cây cột.</p>
+    <h1 id="h-intro" tabindex="-1" data-i18n="bt.h1">Bát tự</h1><span class="title-ink" id="title-ink" aria-hidden="true"></span>
+    <p class="lede" data-i18n="bt.lede">Năm, tháng, ngày, giờ bạn sinh ra, viết thành bốn trụ tám chữ.</p>
   </header>
-  <div class="hall preview" id="preview" aria-hidden="true" data-private></div>
+  <div class="stage" id="stage" aria-hidden="true" data-private><div class="tell" id="tell"></div><div class="hall preview" id="preview"></div></div>
   <form id="form" novalidate data-private autocomplete="off">
     <fieldset class="f-date"><legend data-i18n="bt.date">Ngày sinh dương lịch</legend>
       <div class="dmy">
@@ -66,7 +66,7 @@
       <p class="fine" id="p-place" data-i18n="bt.place.p">Để lấy đúng múi giờ lúc đó. Bỏ trống là Việt Nam.</p>
     </div>
     <fieldset class="f-sex" aria-describedby="p-sex"><legend data-i18n="bt.sex">Giới tính</legend>
-      <div class="pair" id="sex"><button type="button" data-sex="m" aria-pressed="false" data-i18n="bt.sex.m">Nam</button><button type="button" data-sex="f" aria-pressed="false" data-i18n="bt.sex.f">Nữ</button></div>
+      <div class="pair" id="sex"><button type="button" data-sex="m" data-han="乾" aria-pressed="false" data-i18n="bt.sex.m">Nam</button><button type="button" data-sex="f" data-han="坤" aria-pressed="false" data-i18n="bt.sex.f">Nữ</button></div>
       <p class="fine" id="p-sex" data-i18n="bt.sex.p">Quyết định chiều Đại Vận. Bỏ trống vẫn ra bốn trụ.</p>
     </fieldset>
     <div class="f-go"><p class="err" id="err" role="alert"></p><button type="submit" class="btn" data-i18n="bt.go">Dựng bốn trụ</button><p class="fine" data-i18n="bt.priv">Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.</p></div>
@@ -81,18 +81,18 @@
 <p class="sr" id="live" role="status"></p>
 <div id="out" data-private hidden>
   <section class="board" aria-labelledby="h-four">
-    <div class="left"><h2 id="h-four" tabindex="-1" data-i18n="bt.four">Bốn trụ của bạn</h2><aside class="flags" id="flags" hidden></aside><div class="hall" id="hall"></div><div class="steps" id="steps"></div></div>
+    <div class="left"><h2 id="h-four" data-han="四柱" tabindex="-1" data-i18n="bt.four">Bốn trụ của bạn</h2><aside class="flags" id="flags" hidden></aside><div class="hall" id="hall"></div><div class="steps" id="steps"></div></div>
     <div class="right"><nav class="quick" id="quick" data-i18n-attr="aria-label:bt.quick"></nav><article class="reader" id="r-board" aria-live="off"></article></div>
   </section>
   <section class="five" aria-labelledby="h-five">
-    <div><h2 id="h-five" data-i18n="bt.five">Năm hành trong lá số</h2><p class="dim" data-i18n="bt.five.p"></p><div class="wuxing"><div class="ring" id="ring" aria-hidden="true"></div><div class="els" id="els"></div></div></div>
-    <div class="yong"><h2><span data-i18n="bt.yong">Cách đọc Dụng Thần</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><p class="dim" data-i18n="bt.yong.p"></p><dl id="yong"></dl><p class="sumup" id="yong-sum"></p><p class="fine" data-i18n="bt.yong.fine"></p></div>
+    <div><h2 id="h-five" data-han="五行" data-i18n="bt.five">Năm hành trong lá số</h2><p class="dim" data-i18n="bt.five.p"></p><div class="wuxing"><div class="ring" id="ring" aria-hidden="true"></div><div class="els" id="els"></div></div></div>
+    <div class="yong"><h2 data-han="用神"><span data-i18n="bt.yong">Cách đọc Dụng Thần</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><p class="dim" data-i18n="bt.yong.p"></p><dl id="yong"></dl><p class="sumup" id="yong-sum"></p><p class="fine" data-i18n="bt.yong.fine"></p></div>
     <article class="reader wide" id="r-five" hidden></article>
   </section>
-  <section class="luck" aria-labelledby="h-luck"><h2 id="h-luck" data-i18n="bt.luck">Đại Vận</h2><p class="dim" id="luck-p"></p><div class="pair" id="luck-ask" hidden></div><div class="slips" id="slips" tabindex="-1"></div><article class="reader wide" id="r-luck" hidden></article></section>
+  <section class="luck" aria-labelledby="h-luck"><h2 id="h-luck" data-han="大運" data-i18n="bt.luck">Đại Vận</h2><p class="dim" id="luck-p"></p><div class="pair" id="luck-ask" hidden></div><div class="slips" id="slips" tabindex="-1"></div><article class="reader wide" id="r-luck" hidden></article></section>
   <section class="ties" aria-labelledby="h-ties">
-    <div><h2 id="h-ties" data-i18n="bt.ties">Các chi gặp nhau</h2><div class="list" id="ties"></div></div>
-    <div><h2><span data-i18n="bt.sha">Thần sát</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><div class="list" id="sha"></div><p class="fine" id="sha-no"></p></div>
+    <div><h2 id="h-ties" data-han="合沖" data-i18n="bt.ties">Các chi gặp nhau</h2><div class="list" id="ties"></div></div>
+    <div><h2 data-han="神煞"><span data-i18n="bt.sha">Thần sát</span> <small class="many" data-i18n="bt.many">nhiều phái</small></h2><div class="list" id="sha"></div><p class="fine" id="sha-no"></p></div>
     <article class="reader wide" id="r-ties" hidden></article>
   </section>
 </div>
