@@ -53,6 +53,28 @@
           <label class="yy"><span data-i18n="hd.y">Năm</span><input name="y" type="text" inputmode="numeric" maxlength="4" autocomplete="bday-year"></label>
         </div>
       </fieldset>
+      <details class="extra" id="extra">
+        <summary data-i18n="hd.x">Thêm giờ và nơi sinh để xem Cung Mặt Trăng và Cung Mọc</summary>
+        <div class="xin">
+          <fieldset class="time"><legend data-i18n="hd.time">Giờ sinh</legend>
+            <div class="hm"><input name="h" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="00" data-i18n-attr="aria-label:hd.h"><b aria-hidden="true">:</b><input name="mi" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="00" data-i18n-attr="aria-label:hd.mi"></div>
+            <label class="tick"><input name="nt" type="checkbox"><span data-i18n="hd.nt">Không rõ giờ</span></label>
+          </fieldset>
+          <div class="place" id="by-city">
+            <label for="place" data-i18n="hd.place">Nơi sinh</label>
+            <div class="combo"><input id="place" name="place" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="places" data-i18n-attr="placeholder:hd.place.ph"><ul id="places" role="listbox" data-i18n-attr="aria-label:hd.place" hidden></ul></div>
+          </div>
+          <div class="coords" id="by-hand" hidden>
+            <label><span data-i18n="hd.lat">Vĩ độ</span><input name="lat" type="text" autocomplete="off" placeholder="21.03"></label>
+            <label><span data-i18n="hd.lon">Kinh độ</span><input name="lon" type="text" autocomplete="off" placeholder="105.85"></label>
+            <label class="tz"><span data-i18n="hd.tz">Múi giờ</span><select name="tz"></select></label>
+            <p class="fine" data-i18n="hd.hand.p">Phía nam xích đạo và phía tây Greenwich thì ghi dấu trừ.</p>
+          </div>
+          <button type="button" class="link" id="swap"></button>
+          <fieldset class="vn" id="vn" hidden><legend data-i18n="hd.vn">Miền Bắc khi đó dùng giờ UTC+7, miền Nam có thời kỳ UTC+8; chọn giờ đúng nếu bạn biết.</legend><div class="offs" id="offs"></div></fieldset>
+          <p class="fine" id="clock" role="status"></p>
+        </div>
+      </details>
       <p class="err" id="err" role="alert"></p>
       <button type="submit" class="btn" data-i18n="hd.go">Xem cung của tôi</button>
       <p class="fine" data-i18n="hd.priv">Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.</p>
@@ -62,7 +84,7 @@
 </section>
 
 <div class="mine" id="mine" data-private hidden>
-  <b id="mine-date"></b>
+  <b id="mine-date"></b><span id="mine-at"></span>
   <button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button>
   <button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button>
 </div>
@@ -78,6 +100,7 @@
     <div class="stage">
       <div class="arc" id="arc" aria-hidden="true"></div>
       <div class="sum">
+        <div class="trio" id="trio" role="group" data-i18n-attr="aria-label:hd.trio" data-private hidden></div>
         <p class="kind" id="kind"></p>
         <h2 id="h-sign" tabindex="-1"></h2>
         <p class="tag" id="tag"></p>
@@ -85,13 +108,19 @@
         <dl class="facts"><div><svg class="ic" aria-hidden="true"><use id="i-el" href="/assets/hoangdao/icons.svg#fire"/></svg><dt data-i18n="hd.f.el">Nguyên tố</dt><dd id="f-el"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-mode" href="/assets/hoangdao/icons.svg#cardinal"/></svg><dt data-i18n="hd.f.mode">Tính chất</dt><dd id="f-mode"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-ruler" href="/assets/hoangdao/icons.svg#sun"/></svg><dt data-i18n="hd.f.ruler">Hành tinh cai quản</dt><dd id="f-ruler"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-dates" href="/assets/hoangdao/icons.svg#date"/></svg><dt data-i18n="hd.f.dates">Khoảng ngày</dt><dd id="f-dates"></dd></div></dl>
         <p class="core" id="core"></p>
         <p class="rest" id="rest"></p>
+        <div class="notes" id="notes" data-private hidden></div>
         <button type="button" class="btn ghost" id="home"></button>
       </div>
     </div>
-    <aside class="cusp" id="cusp" aria-labelledby="h-cusp" data-private hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#cusp"/></svg><div><h3 id="h-cusp" data-i18n="hd.cusp">Sinh sát ngày giao cung</h3><p id="cusp-p"></p></div><button type="button" class="btn ghost" id="cusp-go"></button></aside>
+    <aside class="cusp" id="cusp" aria-labelledby="h-cusp" data-private hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#cusp"/></svg><div><h3 id="h-cusp"></h3><p id="cusp-p"></p></div><button type="button" class="btn ghost" id="cusp-go"></button></aside>
+    <aside class="invite" id="invite" hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#moon"/></svg><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#rising"/></svg><p data-i18n="hd.invite">Mặt Trăng và Cung Mọc của bạn còn để trống.</p><button type="button" class="btn ghost" id="invite-go" data-i18n="hd.invite.go">Thêm giờ và nơi sinh</button></aside>
+    <section class="decan" id="decan" aria-labelledby="h-decan">
+      <div class="third"><h3 id="h-decan"></h3><div class="fan" id="fan" aria-hidden="true"></div><div class="dtabs" id="dtabs" role="tablist" aria-labelledby="h-decan"></div></div>
+      <div class="dread" id="dread" role="tabpanel" tabindex="0"><p class="dtag" id="d-tag"></p><p id="d-essence"></p><dl><div><dt data-i18n="hd.d.shows">Dễ thấy ở đâu</dt><dd id="d-shows"></dd></div><div><dt data-i18n="hd.d.watch">Cần để ý</dt><dd id="d-watch"></dd></div></dl><p class="drule" id="d-rule"></p></div>
+    </section>
     <div class="poles"><article class="strengths"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#strengths"/></svg><h3 data-i18n="hd.s.strengths">Điểm mạnh</h3><p data-s="strengths"></p></article><article class="shadow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#shadow"/></svg><h3 data-i18n="hd.s.shadow">Mặt cần để ý</h3><p data-s="shadow"></p></article></div>
-    <div class="quad"><article class="love"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#love"/></svg><h3 data-i18n="hd.s.love">Tình cảm</h3><p data-s="love"></p></article><article class="career"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#career"/></svg><h3 data-i18n="hd.s.career">Công việc</h3><p data-s="career"></p></article><article class="friends"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#friends"/></svg><h3 data-i18n="hd.s.friends">Bạn bè</h3><p data-s="friends"></p></article><article class="money"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#money"/></svg><h3 data-i18n="hd.s.money">Tiền bạc</h3><p data-s="money"></p></article></div>
-    <section class="grow" aria-labelledby="h-grow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#growth"/></svg><div><h3 id="h-grow" data-i18n="hd.s.growth">Nên làm</h3><p data-s="growth"></p></div></section>
+    <div class="quad" id="quad"></div>
+    <section class="grow" id="grow" aria-labelledby="h-grow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#growth"/></svg><div><h3 id="h-grow" data-i18n="hd.s.growth">Nên làm</h3><p data-s="growth"></p></div></section>
   </section>
 
   <section class="match" id="match" aria-labelledby="h-match">
@@ -116,11 +145,13 @@
 <footer class="foot">
   <span class="emblem" aria-hidden="true"></span>
   <p data-i18n="hd.disc">Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.</p>
+  <p data-i18n="hd.geo">Dữ liệu thành phố: GeoNames (CC BY 4.0)</p>
 </footer>
 <script src="/js/i18n.js"></script>
 <script src="/js/hoangdao-i18n.js"></script>
 <script src="/js/shell.js"></script>
 <script src="/js/hoangdao-core.js"></script>
+<script src="/js/hoangdao-astro.js"></script>
 <script src="/js/hoangdao.js"></script>
 <script src="/js/feedback.js"></script>
 <script src="/js/assistant.js" defer></script>

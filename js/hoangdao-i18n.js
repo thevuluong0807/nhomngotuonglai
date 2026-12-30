@@ -18,6 +18,18 @@ Object.assign(I18N.vi, {
   "hd.k.13a": "Xà Phu (Ophiuchus) là một chòm sao có thật và Mặt Trời có đi qua đó, khoảng 29/11 đến 18/12. Nhưng cung hoàng đạo chia đường đi của Mặt Trời thành mười hai phần bằng nhau, tính từ ngày xuân phân, chứ không chia theo chòm sao. Vì vậy vẫn là mười hai cung.",
   "hd.k.13b": "Chiêm tinh Ấn Độ lại neo vào các vì sao (sidereal, tức hoàng đạo theo sao), lệch khoảng 23 đến 24 độ so với cách chia theo mùa của phương Tây. Bởi thế nhiều người tính theo lối đó sẽ lùi lại một cung. Trang này dùng cách của phương Tây.",
   "hd.disc": "Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.",
+  "hd.x": "Thêm giờ và nơi sinh để xem Cung Mặt Trăng và Cung Mọc", "hd.time": "Giờ sinh", "hd.h": "Giờ", "hd.mi": "Phút", "hd.nt": "Không rõ giờ", "hd.place": "Nơi sinh", "hd.place.ph": "Gõ tên tỉnh, thành phố", "hd.place.none": "Không thấy nơi này. Bạn thử thành phố lớn gần đó, hoặc nhập tọa độ.",
+  "hd.lat": "Vĩ độ", "hd.lon": "Kinh độ", "hd.tz": "Múi giờ", "hd.hand": "Nhập tọa độ", "hd.hand.back": "Tìm theo tên thành phố", "hd.hand.p": "Phía nam xích đạo và phía tây Greenwich thì ghi dấu trừ.",
+  "hd.vn": "Miền Bắc khi đó dùng giờ UTC+7, miền Nam có thời kỳ UTC+8; chọn giờ đúng nếu bạn biết.", "hd.clock": "Giờ ở đó khi ấy: {u}.",
+  "hd.e.time": "Giờ từ 0 đến 23, phút từ 0 đến 59. Không nhớ thì chọn “Không rõ giờ”.", "hd.e.place": "Bạn chọn nơi sinh trong danh sách gợi ý nhé.", "hd.e.lat": "Vĩ độ là một số từ -90 đến 90.", "hd.e.lon": "Kinh độ là một số từ -180 đến 180.", "hd.e.cities": "Chưa tải được danh sách thành phố. Bạn nhập tọa độ giúp nhé.",
+  "hd.trio": "Mặt Trời, Mặt Trăng và Cung Mọc của bạn", "hd.r.sun": "Mặt Trời", "hd.r.moon": "Mặt Trăng", "hd.r.rising": "Cung Mọc", "hd.or": "{s} hoặc {o}",
+  "hd.kind.moon": "Mặt Trăng của bạn", "hd.kind.rising": "Cung Mọc của bạn", "hd.tag.moon": "Cảm xúc và điều khiến bạn thấy yên lòng", "hd.tag.rising": "Ấn tượng đầu và cách bạn bước vào chỗ lạ",
+  "hd.n.gap": "Hôm đó đồng hồ được vặn nhanh lên nên giờ này không có thật; đang tính theo giờ trước khi vặn.", "hd.n.overlap": "Hôm đó đồng hồ được vặn lùi nên giờ này đến hai lần; đang tính lần đầu.",
+  "hd.n.edge": "Cung Mọc đổi mỗi khoảng 2 giờ; giờ sinh lệch 15 phút là có thể sang {o}.", "hd.n.polar": "Ở vĩ độ trên 66°, Cung Mọc không ổn định: có cung vụt qua, có cung không mọc.",
+  "hd.mcusp": "Có thể là {s} hoặc {o}", "hd.mcusp.p": "Mặt Trăng đổi từ {a} sang {b} trong ngày bạn sinh. Có giờ sinh thì mới biết là bên nào.",
+  "hd.invite": "Mặt Trăng và Cung Mọc của bạn còn để trống.", "hd.invite.go": "Thêm giờ và nơi sinh",
+  "hd.d.me": "Bạn sinh ở phần nào của cung", "hd.d.look": "Ba phần của {s}", "hd.d.1": "Đầu cung", "hd.d.2": "Giữa cung", "hd.d.3": "Cuối cung", "hd.d.you": "phần của bạn", "hd.d.shows": "Dễ thấy ở đâu", "hd.d.watch": "Cần để ý", "hd.d.ruler": "Chủ tinh: {p}", "hd.d.sub": "Cung phụ: {s}", "hd.ctxd": "{s}, {n}",
+  "hd.s.home": "Nhà và cảm giác an toàn", "hd.s.firstImpression": "Ấn tượng đầu", "hd.s.style": "Phong cách", "hd.geo": "Dữ liệu thành phố: GeoNames (CC BY 4.0)",
   "hd.err": "Chưa tải được lời đọc.", "hd.retry": "Thử lại"
 });
 Object.assign(I18N.en, {
@@ -39,5 +51,17 @@ Object.assign(I18N.en, {
   "hd.k.13a": "Ophiuchus is a real constellation and the Sun does pass through it, roughly 29 November to 18 December. But zodiac signs split the Sun's path into twelve equal parts counted from the March equinox; they don't follow the constellations. So there are still twelve.",
   "hd.k.13b": "Indian astrology anchors its zodiac to the stars instead (the sidereal zodiac), about 23 to 24 degrees away from the Western, season-based one. Counted that way, many people land one sign earlier. This page uses the Western method.",
   "hd.disc": "For fun and self-reflection. Not a substitute for medical, legal or financial advice.",
+  "hd.x": "Add time and place of birth to see your Moon and Rising signs", "hd.time": "Time of birth", "hd.h": "Hour", "hd.mi": "Minute", "hd.nt": "I don't know the time", "hd.place": "Place of birth", "hd.place.ph": "Type a city or province", "hd.place.none": "That place isn't listed. Try the nearest big city, or enter coordinates.",
+  "hd.lat": "Latitude", "hd.lon": "Longitude", "hd.tz": "Time zone", "hd.hand": "Enter coordinates", "hd.hand.back": "Search by city name", "hd.hand.p": "Use a minus sign for south of the equator and west of Greenwich.",
+  "hd.vn": "Northern Vietnam kept UTC+7 then, while the South spent years on UTC+8. Pick the right one if you know it.", "hd.clock": "Clocks there ran on {u} at the time.",
+  "hd.e.time": "Hours run from 0 to 23, minutes from 0 to 59. If you're not sure, tick “I don't know the time”.", "hd.e.place": "Please choose your birthplace from the list.", "hd.e.lat": "Latitude is a number from -90 to 90.", "hd.e.lon": "Longitude is a number from -180 to 180.", "hd.e.cities": "The city list didn't load. Please enter coordinates instead.",
+  "hd.trio": "Your Sun, Moon and Rising signs", "hd.r.sun": "Sun", "hd.r.moon": "Moon", "hd.r.rising": "Rising", "hd.or": "{s} or {o}",
+  "hd.kind.moon": "Your Moon sign", "hd.kind.rising": "Your Rising sign", "hd.tag.moon": "Your feelings, and what settles you", "hd.tag.rising": "First impressions, and how you enter a room",
+  "hd.n.gap": "Clocks jumped forward that day, so this time never happened; it is counted on the clock from before the change.", "hd.n.overlap": "Clocks went back that day, so this time came twice; the first one is used.",
+  "hd.n.edge": "The Rising sign changes about every 2 hours; 15 minutes either way could make it {o}.", "hd.n.polar": "Above 66° latitude the Rising sign is unstable: some signs flash past and others never rise.",
+  "hd.mcusp": "Either {s} or {o}", "hd.mcusp.p": "The Moon moved from {a} into {b} on the day you were born. A birth time would settle which one is yours.",
+  "hd.invite": "Your Moon and Rising signs are still blank.", "hd.invite.go": "Add time and place",
+  "hd.d.me": "Which part of the sign you were born in", "hd.d.look": "The three parts of {s}", "hd.d.1": "Early", "hd.d.2": "Middle", "hd.d.3": "Late", "hd.d.you": "yours", "hd.d.shows": "Where it shows", "hd.d.watch": "Watch for", "hd.d.ruler": "Ruler: {p}", "hd.d.sub": "Sub-sign: {s}", "hd.ctxd": "{s}, {n}",
+  "hd.s.home": "Home and safety", "hd.s.firstImpression": "First impression", "hd.s.style": "Style", "hd.geo": "City data: GeoNames (CC BY 4.0)",
   "hd.err": "The readings didn't load.", "hd.retry": "Try again"
 });

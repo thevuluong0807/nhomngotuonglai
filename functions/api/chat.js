@@ -107,12 +107,14 @@ function tarotMaterial(d, c, l) {
 let nums;
 async function loadNums(env, origin) {
   if (nums) return nums;
-  const [lp, py] = await Promise.all(["life-path", "personal-year"].map(f => env.ASSETS.fetch(new Request(origin + "/data/thanso/" + f + ".json")).then(r => r.json()).then(j => j.data || []).catch(() => [])));
-  return (nums = { lp: Object.fromEntries(lp.map(x => [x.id, x])), py: Object.fromEntries(py.map(x => [x.id, x])) });
+  const [lp, py, ex, so, pe] = await Promise.all(["life-path", "personal-year", "expression", "soul", "personality"].map(f => env.ASSETS.fetch(new Request(origin + "/data/thanso/" + f + ".json")).then(r => r.json()).then(j => j.data || []).catch(() => [])));
+  const by = a => Object.fromEntries(a.map(x => [x.id, x])); return (nums = { lp: by(lp), py: by(py), role: { expression: by(ex), soul: by(so), personality: by(pe), maturity: by(ex) } });
 }
 const NUMS = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "11", "22", "33"];
 function numMaterial(d, c, l) {
-  const g = (o, k) => pick(o && o[k], l), k = d.lp[c.id]; if (!k) return null;
+  const g = (o, k) => pick(o && o[k], l), RN = { expression: "EXPRESSION (destiny) NUMBER", soul: "SOUL URGE NUMBER", personality: "PERSONALITY NUMBER", maturity: "MATURITY NUMBER" }, RD = { expression: "talents and how they show in the world, from every letter of the birth name", soul: "what the person wants deep inside, from the vowels of the birth name", personality: "the first impression others get, from the consonants of the birth name", maturity: "life path + expression, the direction the two merge into later in life; read it with the expression text" };
+  if (c.role && RN[c.role]) { const r = d.role[c.role][c.id]; if (!r) return null; return `${RN[c.role]} ${c.id}${c.id.length > 1 ? " (a master number)" : ""} (${RD[c.role]}): ${g(r, "title")}\nkeywords: ${((r.keywords && r.keywords[l]) || []).join(", ")}\nessence: ${g(r, "essence")}\nstrengths: ${g(r, "strengths")}\nchallenges: ${g(r, "challenges")}\ngrowth: ${g(r, "growth")}` + (r.master ? `\nmaster number: ${g(r, "master")}` : "") + (r.note ? `\nsources differ: ${g(r, "note")}` : ""); }
+  const k = d.lp[c.id]; if (!k) return null;
   const kw = ((k.keywords && k.keywords[l]) || []).join(", "), py = c.py && d.py[c.py], base = c.id.length > 1 ? ` (a master number; reads as ${{ 11: 2, 22: 4, 33: 6 }[c.id]} when the master energy is not lived)` : "";
   return `LIFE PATH NUMBER ${c.id}${base}: ${g(k, "title")}\nkeywords: ${kw}\nessence: ${g(k, "essence")}\nstrengths: ${g(k, "strengths")}\nchallenges: ${g(k, "challenges")}\nlove: ${g(k, "love")}\ncareer: ${g(k, "career")}\nmoney habits: ${g(k, "money")}\ngrowth: ${g(k, "growth")}` + (k.master ? `\nmaster number: ${g(k, "master")}` : "") + (k.compatible ? `\nnumbers often said to get along (sources differ, only a hint): ${k.compatible.join(", ")}` : "") + (k.note ? `\nsources differ: ${g(k, "note")}` : "")
     + (py ? `\n\nTHE VISITOR'S PERSONAL YEAR NUMBER ${c.py}: theme: ${g(py, "theme")}; focus: ${g(py, "focus")}; watch: ${g(py, "watch")}; tip: ${g(py, "tip")}` : "") + (c.bd ? `\nThe visitor's birthday number is ${c.bd} and attitude number is ${c.att}; only mention them, no details are given here.` : "");
@@ -125,13 +127,15 @@ Do not interpret a specific number here: ask the visitor to open a number on the
 let zod;
 async function loadZod(env, origin) {
   if (zod) return zod;
-  const [sg, pr] = await Promise.all(["signs", "pairs"].map(f => env.ASSETS.fetch(new Request(origin + "/data/hoangdao/" + f + ".json")).then(r => r.json()).then(j => j.data || []).catch(() => [])));
-  return (zod = { sign: Object.fromEntries(sg.map(x => [x.id, x])), pair: Object.fromEntries(pr.map(x => [x.id, x])) });
+  const [sg, pr, mo, ri, dc] = await Promise.all(["signs", "pairs", "moon", "rising", "decans"].map(f => env.ASSETS.fetch(new Request(origin + "/data/hoangdao/" + f + ".json")).then(r => r.json()).then(j => j.data || []).catch(() => [])));
+  const by = a => Object.fromEntries(a.map(x => [x.id, x])); return (zod = { sign: by(sg), pair: by(pr), moon: by(mo), rising: by(ri), decan: by(dc) });
 }
 const SIGNS = ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces"];
 function zodMaterial(d, c, l) {
   const g = (o, k) => pick(o && o[k], l), k = d.sign[c.id]; if (!k) return null;
+  if (c.role === "moon" || c.role === "rising") { const r = d[c.role][c.id]; if (!r) return null; return `${c.role === "moon" ? "MOON SIGN (feelings, needs, how the person soothes themselves)" : "RISING SIGN (first impression, how the person enters new situations)"} ${g(k, "name")}\nessence: ${g(r, "essence")}\nstrengths: ${g(r, "strengths")}\nshadow: ${g(r, "shadow")}\n` + ["home", "love", "firstImpression", "style", "growth"].filter(f => r[f]).map(f => `${f}: ${g(r, f)}`).join("\n"); }
   let out = `SUN SIGN ${g(k, "name")} (${k.element}, ${k.mode}; ruler: ${g(k, "ruler")})\ntagline: ${g(k, "tagline")}\nkeywords: ${((k.keywords && k.keywords[l]) || []).join(", ")}\nessence: ${g(k, "essence")}\nstrengths: ${g(k, "strengths")}\nshadow: ${g(k, "shadow")}\nlove: ${g(k, "love")}\ncareer: ${g(k, "career")}\nfriends: ${g(k, "friends")}\nmoney habits: ${g(k, "money")}\ngrowth: ${g(k, "growth")}`;
+  const dk = c.decan && d.decan[c.id + "-" + c.decan]; if (dk) out += `\n\nDECAN ${c.decan} of this sign (about 10 days of the sign; ruler ${g(dk.chaldean, "name")}, sub-sign ${dk.sub && dk.sub.id}): ${g(dk, "tagline")}. ${g(dk, "essence")} Shows in: ${g(dk, "shows")} Watch: ${g(dk, "watch")}`;
   if (c.cusp) out += "\nThe visitor was born on a day when the Sun changes sign (a cusp): the birth time and place decide the sign, so do not say which one is certain.";
   const o = SIGNS.includes(c.with) ? c.with : "", p = o && d.pair[SIGNS.indexOf(c.id) <= SIGNS.indexOf(o) ? c.id + "|" + o : o + "|" + c.id];
   if (p) out += `\n\nPAIR ${g(k, "name")} with ${g(d.sign[o], "name")}: relation: ${g(p, "rel")}; ${g(p, "text")} spark: ${g(p, "spark")} friction: ${g(p, "friction")} tip: ${g(p, "tip")}`;
@@ -157,7 +161,7 @@ export async function onRequestPost({ request, env }) {
   const page = ["tuvi", "tarot", "thanso", "hoangdao"].includes(c.page) ? c.page : c.kind ? "tuvi" : "home";
   const ctx = { page, kind: page === "hoangdao" ? (c.kind === "sign" && SIGNS.includes(String(c.id)) ? "sign" : "") : page === "thanso" ? (c.kind === "number" && NUMS.includes(String(c.id)) ? "number" : "") : page === "tarot" ? (["card", "reading"].includes(c.kind) ? c.kind : "") : !c.kind ? "" : c.kind === "palace" ? "palace" : "star", rev: c.rev === true, pos: String(c.pos || "").replace(/[^\p{L}\p{N} ,.'’\-?]/gu, "").slice(0, 80), topic: norm(c.topic || "").slice(0, 20), cards: (Array.isArray(c.cards) ? c.cards : []).slice(0, 10).map(x => /^([mcpsw]\d{2})(r?)$/.exec(String(x))).filter(Boolean).map(m => ({ id: m[1], rev: !!m[2] })), id: norm(c.id || "").slice(0, 40), palace: norm(c.palace || "").slice(0, 20), brightness: String(c.brightness || "").slice(0, 12), siHua: String(c.siHua || "").slice(0, 8),
     others: (Array.isArray(c.others) ? c.others : []).slice(0, 12).map(x => /^([a-z_]{2,30})(?::(loc|quyen|khoa|ky))?$/.exec(x)).filter(Boolean).map(m => ({ id: m[1], hoa: m[2] || "" })) };      // mã sao cùng cung; thứ khác bị bỏ
-  ctx.id = page === "thanso" || page === "hoangdao" ? String(c.id || "") : ctx.id; ctx.cusp = c.cusp === true; ctx.with = String(c.with || ""); ctx.py = NUMS.includes(String(c.py)) && +c.py < 10 ? String(c.py) : ""; ctx.bd = NUMS.includes(String(c.birthday)) ? +c.birthday : 0; ctx.att = NUMS.includes(String(c.attitude)) ? +c.attitude : 0;
+  ctx.id = page === "thanso" || page === "hoangdao" ? String(c.id || "") : ctx.id; ctx.role = ["expression", "soul", "personality", "maturity", "moon", "rising"].includes(c.role) ? c.role : ""; ctx.decan = [1, 2, 3].includes(+c.decan) ? +c.decan : 0; ctx.cusp = c.cusp === true; ctx.with = String(c.with || ""); ctx.py = NUMS.includes(String(c.py)) && +c.py < 10 ? String(c.py) : ""; ctx.bd = NUMS.includes(String(c.birthday)) ? +c.birthday : 0; ctx.att = NUMS.includes(String(c.attitude)) ? +c.attitude : 0;
   ctx.chart = page === "tuvi" ? chartOf(d.chart) : [];      // lá số rút gọn do người dùng cho phép gửi: chỉ mã sao, tên sao, độ sáng, Hóa; không ngày giờ sinh
   let mat; try { mat = page === "hoangdao" ? (ctx.kind ? zodMaterial(await loadZod(env, self.origin), ctx, l) : ABOUT_ZOD) : page === "thanso" ? (ctx.kind ? numMaterial(await loadNums(env, self.origin), ctx, l) : ABOUT_NUM) : page === "tarot" ? tarotMaterial(await loadTarot(env, self.origin), ctx, l) : material(await load(env, self.origin), ctx, l); } catch { return J({ error: "off" }, 503); }
   if (!mat) return J({ error: "unknown" }, 400);

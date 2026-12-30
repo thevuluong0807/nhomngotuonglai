@@ -79,6 +79,7 @@
 /* ===== Nhập ngày sinh ===== */
 .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(24px,4vw,64px);align-items:center;padding:0 0 30px}
 .intro .wheel{max-width:min(560px,calc(100svh - 290px));min-width:380px}
+.intro .err{margin:6px 0}
 .intro h1{font-size:clamp(3.5rem,8.2vw,7.2rem);line-height:.95;letter-spacing:-.02em;margin-left:-.04em}
 .lede{max-width:24em;margin:16px 0 28px;font:400 italic clamp(1.25rem,2vw,1.56rem)/1.35 var(--f-disp);color:var(--mut)}
 fieldset{border:0;margin:0;padding:0;min-width:0}
@@ -91,11 +92,20 @@ legend{padding:0;margin-bottom:10px;font:600 1.3rem/1.2 var(--f-disp)}
 .thanso main input::placeholder{color:var(--mut);opacity:.45}
 .thanso main input:focus-visible{outline-offset:-5px;border-radius:14px}
 .thanso main input[aria-invalid]{box-shadow:inset 0 0 0 2px var(--warn);color:var(--warn)}
+.nm{display:block;max-width:470px;margin-top:20px;cursor:text}
+.nm>span{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;margin-bottom:8px}
+.nm b{font:600 1.3rem/1.2 var(--f-disp)}
+.nm i{font-style:normal;font-size:.88rem;color:var(--mut)}
+.thanso main .nm input{height:64px;padding:0 20px;text-align:left;font-size:1.7rem;border:1px solid var(--rule);background:var(--field);box-shadow:inset 0 0 0 4px var(--field),inset 0 0 0 5px var(--line)}
+.odd{margin:8px 0 0;color:var(--mut);font-size:.88rem}
+.odd:empty{margin:0}
 .err{min-height:1.65em;margin:8px 0 8px;color:var(--warn);font-size:.92rem}
 form .fine{margin-top:14px}
 
 /* ===== Dải số ===== */
 .mine{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px}
+#mine-name{overflow-wrap:anywhere}
+.mine b:empty{display:none}
 .mine b{font:600 1.5rem/1 var(--f-disp);font-variant-numeric:lining-nums;margin-right:10px;color:var(--gt)}
 .mine button,.link{min-height:44px;min-width:44px;padding:0 8px;border:0;background:none;color:var(--gt);font:400 .92rem var(--f-ui);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 .strip p{margin:0 0 12px;color:var(--mut);font-size:.95rem}
@@ -120,6 +130,29 @@ form .fine{margin-top:14px}
 [data-view=read] .tabs{grid-template-columns:repeat(12,44px);gap:7px;padding:6px 4px}
 [data-view=read] .tabs button{font-size:1.3rem}
 #read{width:100%}
+@media(min-width:821px){[data-view=read] .mine{flex:1 1 60%}}                 /* tên và ngày một hàng, dải số xuống hàng dưới */
+
+/* Hàng loại số. Chưa có tên: hàng chữ để tra. Có tên: chuỗi huy chương, mỗi cái mang số của bạn. */
+.roles{display:flex;flex-wrap:wrap;gap:0 6px}
+.roles button{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;border-radius:12px;background:none;color:var(--mut);font:400 .95rem/1.25 var(--f-ui);text-align:left;cursor:pointer}
+.roles button:hover{color:var(--gt)}
+.roles .rl{margin-bottom:3px;padding:4px 0 3px;border-bottom:1.5px solid transparent}
+.roles [aria-pressed=true]{color:var(--fg)}
+.roles [aria-pressed=true] .rl{border-color:var(--gt)}
+.named .roles{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:6px;margin:10px 0 14px;padding:14px 0;border:solid var(--rule);border-width:1px 0}
+.named .roles button{flex:1 1 0;min-width:0;gap:14px;padding:4px 6px}
+.roles .medal{flex:none;width:92px;height:92px;transition:box-shadow .3s}
+.roles .medal b{position:relative;margin-top:-.06em;font:600 2.7rem/1 var(--f-disp);font-variant-numeric:lining-nums;color:var(--gt)}
+.roles .medal b.two{font-size:1.9rem}
+.roles button:hover .medal{box-shadow:inset 0 0 0 1px var(--gt),0 0 26px -4px var(--nh)}
+.roles [aria-pressed=true] .medal{background:var(--act);box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--act),0 0 34px -4px var(--nh)}
+.roles [aria-pressed=true] .medal b{color:var(--act-fg)}
+.roles [aria-pressed=true] .medal path{stroke:var(--act-fg);opacity:.35}
+.rt{display:grid;justify-items:start;gap:2px;min-width:0}
+.rn{color:var(--fg);font:600 1.22rem/1.15 var(--f-disp)}
+.named.thanso .strip{display:flex;align-items:center;gap:16px;margin:0 auto 0 0}
+.named.thanso .strip p{margin:0}
+[data-view=read].named .strip p{position:static;clip-path:none}
 
 /* ===== Bài đọc: màn mở ===== */
 .top{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center;padding:30px 0 40px}
@@ -128,6 +161,7 @@ form .fine{margin-top:14px}
 .sum h2{font-size:clamp(2.9rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.01em;margin:6px 0 20px;text-wrap:balance}
 .keys{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0}
 .keys li{padding:5px 14px;border-radius:99px;background:color-mix(in srgb,var(--nh) 15%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--nh) 45%,transparent);font-size:.92rem}
+.about{margin:-8px 0 18px;color:var(--mut);font-size:.95rem}
 .core{margin:0 0 14px;font:500 clamp(1.4rem,2vw,1.62rem)/1.4 var(--f-disp);font-variant-numeric:lining-nums}
 .rest{margin:0 0 20px;color:color-mix(in srgb,var(--fg) 86%,var(--mut))}
 
@@ -147,6 +181,35 @@ form .fine{margin-top:14px}
 .how .tot .coin{background:var(--act);border-color:var(--act);color:var(--act-fg);box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--act),0 0 34px -4px var(--nh)}
 .how p{margin:18px 0 0;font-size:.94rem;color:var(--mut)}
 .how p+p{margin-top:4px}
+.how .three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px}
+/* Họ tên: mỗi từ một cụm chữ; nguyên âm nằm trong hình tròn, phụ âm trong hình vuông, chữ không tính thì mờ */
+.how .names{display:flex;justify-content:center;max-width:none}
+.how .names div{flex:0 1 auto;padding:0 clamp(14px,2.4vw,34px);grid-template-rows:auto 1fr auto}
+.how .names .tot{grid-template-rows:auto auto 1fr auto}
+.lts{display:flex;justify-content:center;gap:5px}
+.lt{display:grid;justify-items:center;gap:3px;color:var(--mut)}
+.lt b{display:grid;place-items:center;width:36px;height:36px;border-radius:7px;font:600 1.35rem/1 var(--f-disp)}
+.lt i{min-height:1.4em;font:500 .92rem/1.4 var(--f-ui);font-variant-numeric:tabular-nums}
+.lt.v b{border-radius:50%}
+.lt:not(.on){opacity:.42}
+.lt.on{color:var(--fg);animation:ts-lit .5s var(--ease) backwards}
+.lt.on b{box-shadow:inset 0 0 0 1px var(--rule)}
+.lt.v.on b{background:color-mix(in srgb,var(--nh) 26%,var(--plate));box-shadow:inset 0 0 0 1px var(--nh)}
+.lt.v.on i{color:var(--nh)}
+@keyframes ts-lit{from{opacity:.25;transform:translateY(6px)}}
+.how .key{display:flex;justify-content:center;gap:22px;margin:-10px 0 20px;font-size:.86rem}
+.key span{display:flex;align-items:center;gap:8px}
+.key span::before{content:"";width:14px;height:14px;border-radius:3px;box-shadow:inset 0 0 0 1px var(--gt)}
+.key .v::before{border-radius:50%;background:color-mix(in srgb,var(--nh) 40%,var(--plate));box-shadow:inset 0 0 0 1px var(--nh)}
+/* Tên dài: mỗi từ một hàng như phép cộng viết dọc */
+.how .names.many{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;max-width:560px}
+.how .names.many div{grid-template:auto auto/minmax(0,1fr) auto;gap:2px 16px;align-items:center;justify-items:start;padding:0}
+.names.many dt{grid-area:1/1;max-width:100%}.names.many .work{grid-area:2/1;padding:0;min-height:0;text-align:left}.names.many .coin{grid-area:1/2/3/3}
+.how .names.many div::before{content:none}
+.names.many .lts{flex-wrap:wrap;justify-content:flex-start}
+.how .names.many .tot{padding-top:16px;border-top:1px solid var(--rule)}
+.names.many .tot .raw{grid-area:1/1;justify-self:end}.names.many .tot dt{align-self:center;font-size:1rem}.names.many .tot .work{justify-self:end}
+
 @keyframes ts-step{from{opacity:0;transform:translateY(14px)}}
 
 /* ===== Các mặt của số ===== */
@@ -193,6 +256,14 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
 .kin-b:hover path{opacity:.95}
 .note{margin:26px 0 0;padding:0 var(--px);color:var(--mut);font-size:.92rem}
 
+/* ===== Thêm họ tên ===== */
+.add{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:end;max-width:760px;margin:56px auto 0;padding:34px 0 0;border-top:1px solid var(--rule)}
+.add .nm{max-width:none;margin:0}
+.add .nm>span{display:block;margin-bottom:16px}
+.add .nm b{display:block;font-size:clamp(1.7rem,3.2vw,2.2rem);font-weight:500;margin-bottom:6px}
+.thanso .add .btn{min-height:64px;border-radius:16px}
+.add .odd{grid-column:1/-1}
+
 /* ===== Ba số khác ===== */
 .others{padding-top:72px}
 .others h2{font-size:clamp(2.2rem,4.4vw,3.2rem);margin-bottom:26px;text-align:center}
@@ -228,11 +299,13 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
 .thanso .step input{height:46px;width:74px;padding:0;font-size:1.5rem}
 
 /* Đoạn luận giải canh đều hai bên (như Tarot); cột quá hẹp thì canh trái vì canh đều gây hở chữ. Tiêu đề, nhãn: canh trái. */
-.core,.rest,.lead,details>p,.master p,.grow p,.kin p,.note,.say,.dim,.py dd,.py .fine{max-width:none;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
+.about,.core,.rest,.lead,details>p,.master p,.grow p,.kin p,.note,.say,.dim,.py dd,.py .fine{max-width:none;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
 
 @media(max-width:1080px){
   .top{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px}
   .top .wheel{min-width:0}
+  .named .roles button{flex-direction:column;gap:8px;text-align:center}
+  .rt{justify-items:center}
   .cards{grid-template-columns:1fr 1fr}
   .cards .py{grid-area:2/1/3/3}
   .trio :is(.lead,p),.cards article:not(.py) p{text-align:left;hyphens:manual}
@@ -241,6 +314,8 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
 @media(min-width:900px) and (max-width:1480px){
   html.as-open .top{grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px}
   html.as-open .top .wheel{min-width:0}
+  html.as-open .named .roles button{flex-direction:column;gap:8px;text-align:center}
+  html.as-open .rt{justify-items:center}
   html.as-open .cards{grid-template-columns:1fr 1fr}
   html.as-open .cards .py{grid-area:2/1/3/3}
   html.as-open .trio :is(.lead,p),html.as-open .cards article:not(.py) p{text-align:left;hyphens:manual}
@@ -259,17 +334,36 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
   .thanso main input{height:84px;padding-top:26px;font-size:2.5rem}
   .dmy span{top:11px}
   .err{margin:0;font-size:.86rem}
+  .nm{max-width:none;margin-top:8px}
+  .nm b{font-size:1.15rem}.nm>span{margin-bottom:6px}
+  .thanso main .nm input{height:54px;padding:0 16px;font-size:1.45rem}
+  .intro .err{margin:0}
+  .intro .err:empty{min-height:8px}
+  .add{grid-template-columns:1fr;gap:12px;margin-top:40px}
+  .thanso .add .btn{min-height:54px}
+  .roles{justify-content:space-between;width:100%;gap:0}
+  .roles button{padding:0 6px}
+  .named .roles{margin:4px 0 2px;padding:10px 0;gap:2px}
+  .named .roles button{padding:2px 0;gap:6px;font-size:.78rem}
+  .rn{display:none}
+  .mine b{font-size:1.25rem;margin-right:8px}
+  .diff .link{display:block;margin:0 auto}
+  .named .roles .rl{border:0;padding:0}
+  .named .roles [aria-pressed=true] .rl{text-decoration:underline;text-decoration-color:var(--gt);text-underline-offset:4px}
+  .roles .medal{width:min(100%,58px);height:auto;aspect-ratio:1}
+  .roles .medal b{font-size:1.7rem}.roles .medal b.two{font-size:1.2rem}
+  .named.thanso .strip{display:block;margin:0 -16px}
+  .named.thanso .strip p{margin:8px 16px 0}
   .thanso form .btn{width:100%;min-height:50px}
   form .fine{margin-top:8px;font-size:.8rem;line-height:1.45}
-  [data-view=form] .strip{margin-top:12px}
+  [data-view=form] .strip{margin-top:4px}
   .strip p{margin-bottom:6px;font-size:.88rem}
-  .tabs{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px 8px}
-  [data-view=form] .tabs button{max-width:64px;justify-self:center}
-  /* Màn đọc: một hàng huy hiệu cuộn ngang */
+  /* Một hàng huy hiệu cuộn ngang */
   .back{width:100%}
-  [data-view=read] .strip{width:calc(100% + 32px);margin:0 -16px}
-  [data-view=read] .tabs{display:flex;gap:8px;position:relative;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
-  [data-view=read] .tabs button{flex:none;width:48px}
+  .strip,[data-view=read] .strip{width:calc(100% + 32px);margin:0 -16px}
+  .strip p{margin-inline:16px}
+  .tabs,[data-view=read] .tabs{display:flex;gap:8px;position:relative;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+  .tabs button,[data-view=read] .tabs button{flex:none;width:48px;font-size:1.3rem}
   .top{grid-template-columns:1fr;gap:26px;padding:22px 0 30px}
   .top .wheel{max-width:440px;min-width:0}
   .sum{text-align:center}
@@ -295,6 +389,7 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
   .cards .py{grid-area:auto;grid-template-columns:1fr}
 }
 @media(max-width:560px){
+  .named .roles button{font-size:clamp(.68rem,3.2vw,.78rem)}
   .cards article{grid-template-columns:92px minmax(0,1fr)}
   .cards .medal{width:92px}.cards .n{font-size:2.7rem}.cards .n.two{font-size:2rem}
   .cards .py{grid-template-columns:1fr}.cards .cyc{width:250px;margin:0 auto}
@@ -305,4 +400,4 @@ details>p{margin:0;padding:0 var(--px) 26px;color:color-mix(in srgb,var(--fg) 86
   .how .tot dt{grid-area:1/1}.how .tot .raw{grid-area:1/2;font-size:2.1rem}.how .tot .work{grid-area:2/1/3/3;padding:0;font-size:.84rem}.how .tot .coin{grid-area:1/3/3/4;width:72px;height:72px;font-size:2.3rem}
   .how dl .tot::before{left:50%;bottom:auto;top:-18px;translate:-50% -50%}
 }
-@media(max-width:560px){.core,.rest,.lead,details>p,.master p,.grow p,.kin p,.note,.say,.dim,.py dd,.py .fine{text-align:left;hyphens:manual}}
+@media(max-width:560px){.about,.core,.rest,.lead,details>p,.master p,.grow p,.kin p,.note,.say,.dim,.py dd,.py .fine{text-align:left;hyphens:manual}}
