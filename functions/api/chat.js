@@ -143,14 +143,14 @@ const SIGNS = ["aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "
 function planetMaterial(d, c, l) {
   const g = (o, k) => pick(o && o[k], l), p = d.pl[c.planet], out = [];
   if (!p) return null;
-  out.push(`PLANET ${g(p, "name")}: ${g(p, "essence")}`);
+  out.push(`PLANET ${g(p, "name")}: ${g(p, "essence")}` + (p.love ? ` love: ${g(p, "love")}` : "") + (p.work ? ` work: ${g(p, "work")}` : ""));
   const ps = d.ps[c.planet + "-" + c.sign], ph = d.ph[c.planet + "-" + c.house];
-  const blk = (t, r) => r ? `${t}: ${g(r, "essence")} strengths: ${g(r, "strengths")} shadow: ${g(r, "shadow")} tip: ${g(r, "tip")}` : "";
+  const blk = (t, r) => r ? `${t}: ${g(r, "essence")} strengths: ${g(r, "strengths")} shadow: ${g(r, "shadow")} tip: ${g(r, "tip")}` + (r.love ? ` in love and relationships: ${g(r, "love")}` : "") + (r.work ? ` at work and money: ${g(r, "work")}` : "") : "";
   if (ps) out.push(blk(`IN THE SIGN ${g(ps, "name")}`, ps));
   if (ph) out.push(blk(`IN HOUSE ${c.house} (${g(d.hs[c.house], "name")})`, ph));
   if (c.retro) out.push(`It is retrograde in this chart: ${g(p, "retro")}`);
   const o = PLANETS.includes(c.aspWith) && c.aspWith !== c.planet ? c.aspWith : "", pr = o && (d.asp[c.planet + "-" + o] || d.asp[o + "-" + c.planet]), at = ASPECTS.includes(c.asp) ? c.asp : "";
-  if (pr && at) { const tone = at === "conjunction" ? "conj" : ["sextile", "trine"].includes(at) ? "easy" : "hard"; out.push(`ASPECT ${at} with ${g(d.pl[o], "name")}: theme: ${g(pr, "theme")} reading: ${g(pr, tone)}${d.aspType[at] ? " nature of the aspect: " + g(d.aspType[at], "essence") : ""}`); }
+  if (pr && at) { const tone = at === "conjunction" ? "conj" : ["sextile", "trine"].includes(at) ? "easy" : "hard"; out.push(`ASPECT ${at} with ${g(d.pl[o], "name")}: theme: ${g(pr, "theme")} reading: ${g(pr, tone)}${pr.love ? " in love: " + g(pr, "love") : ""}${pr.work ? " at work: " + g(pr, "work") : ""}${d.aspType[at] ? " nature of the aspect: " + g(d.aspType[at], "essence") : ""}`); }
   return out.filter(Boolean).join("\n");
 }
 function chartMaterialZ(d, ch, l) {

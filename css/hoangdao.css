@@ -448,9 +448,31 @@ legend{padding:0;margin-bottom:10px;font:600 1.3rem/1.2 var(--f-disp)}
 .part2{padding:18px 0 20px;border-top:1px solid var(--rule)}
 .nread .part2 h4{margin:0 0 8px;font:600 1.45rem/1.2 var(--f-disp)}
 .part2 p{margin:0}
-.part2 dl{display:grid;gap:10px;margin:12px 0 0}
-.part2 dt{color:var(--el);font-size:.88rem;font-weight:500}
-.part2 dd{margin:0}
+.part2 p+p,.about p+p{margin-top:10px}
+.nread .say:has(+.say){margin-bottom:10px}
+/* Ô ngắn: hai cột khi đủ rộng, ô lẻ cuối trải hết hàng */
+.cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,196px),1fr));gap:14px 26px;margin:16px 0 0}
+.cells>div{padding-top:9px;border-top:2px solid color-mix(in srgb,var(--el) 55%,transparent)}
+.cells>:last-child:nth-child(odd){grid-column:1/-1}
+.cells>.c-watch{border-color:color-mix(in srgb,var(--warn) 60%,transparent)}
+.cells dt{margin-bottom:3px;color:var(--el);font-size:.88rem;font-weight:500}.cells .c-watch dt{color:var(--warn)}
+.cells dd{margin:0;font-size:.95rem;line-height:1.55}
+.nread>.cells{margin:0 0 24px}
+.faces{margin-top:18px;border-radius:14px;background:var(--pane);box-shadow:inset 0 0 0 1px var(--line)}
+.fbar{display:flex;gap:2px;padding:0 6px;border-bottom:1px solid var(--line)}
+.fbar button{flex:1 1 auto;min-height:46px;margin-bottom:-1px;padding:6px 8px;border:0;border-bottom:2px solid transparent;background:none;color:var(--mut);font:400 .92rem/1.2 var(--f-ui);white-space:nowrap;cursor:pointer}
+.fbar button:hover{color:var(--fg)}
+.fbar [aria-selected=true]{border-color:var(--gt);color:var(--fg);font-weight:500}
+.cells>.c-tip{padding:0 0 0 14px;border:0;border-left:2px solid var(--gt)}.cells .c-tip dt{color:var(--gt)}
+.fbox{padding:14px 16px 16px}
+.fbox p{animation:hd-in0 .25s both}
+.fbox.scene p{font:500 1.18rem/1.45 var(--f-disp)}
+.about{margin:0 0 16px;border-top:1px solid var(--line)}
+.about summary{position:relative;display:flex;align-items:center;min-height:46px;padding-right:32px;list-style:none;color:var(--gt);cursor:pointer}
+.about summary::-webkit-details-marker{display:none}
+.about summary::after{content:"";position:absolute;right:8px;top:50%;width:8px;height:8px;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg;translate:0 -75%;transition:rotate .25s,translate .25s}
+.about[open]>summary::after{rotate:225deg;translate:0 -25%}
+.about>div{padding:4px 0 10px}.about p{margin:0}
 .nread .link{padding:0 8px;color:var(--gt);text-decoration:underline;text-underline-offset:4px}
 .part2>.link{margin:8px 0 -8px -8px}
 .part2 p .link{min-height:0;padding:0;font-size:inherit}
@@ -486,7 +508,7 @@ legend{padding:0;margin-bottom:10px;font:600 1.3rem/1.2 var(--f-disp)}
 .kn dd{margin:0 0 8px}
 
 /* Đoạn luận giải canh đều hai bên (như Tarot); cột hẹp thì canh trái. Tiêu đề, nhãn: canh trái. */
-.core,.rest,.cusp p,#d-essence,.dread dd,:is(.poles,.quad,.grow,.kn) p,#pair-text,.sf p,.nread :is(p,dd):not(.nh p,.gen){max-width:none;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
+.core,.rest,.cusp p,#d-essence,.dread dd,:is(.poles,.quad,.grow,.kn) p,#pair-text,.sf p,.nread p:not(.nh p,.gen,.lead2){max-width:none;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
 .modes p,.els p{text-align:left;hyphens:manual}
 
 @media(max-width:1080px){
@@ -558,11 +580,12 @@ legend{padding:0;margin-bottom:10px;font:600 1.3rem/1.2 var(--f-disp)}
   .hn{fill:var(--mut)}.zt{stroke-width:2}.cu{stroke-width:2.4}.ax .ray{stroke-width:6}.pn .lead{stroke-width:2.4}.grab{stroke-width:30}
   .wcap{font-size:1.16rem;min-height:2.6em;text-wrap:balance}
   .wkey{gap:2px 14px}
+  .fbar{padding:0 3px;gap:0}.fbar button{padding:6px 4px;font-size:.86rem}.fbox{padding:12px 13px 14px}
   .nright{margin:0 -8px;padding:14px 12px 10px;border-radius:18px}
   .hoangdao .ptab :is(td,th){padding-inline:2px}.ptab{font-size:.84rem}.ptab .gl{display:none}.ptab .jump{gap:5px;font-size:1.06rem}.ptab .ic{width:20px;height:20px}
   .ways{gap:4px;justify-content:space-between}.ways .back:not(.up){padding-right:0}.up{padding:0 15px 0 11px;font-size:.92rem}
   .mates{gap:8px}
   .mates button{flex-direction:column;justify-content:center;gap:5px;min-height:70px;padding:8px 2px;text-align:center;font-size:.84rem}
-  .core,.rest,.cusp p,#d-essence,.dread dd,:is(.poles,.quad,.grow,.kn) p,#pair-text,.sf p,.nread :is(p,dd):not(.nh p,.gen){text-align:left;hyphens:manual}
+  .core,.rest,.cusp p,#d-essence,.dread dd,:is(.poles,.quad,.grow,.kn) p,#pair-text,.sf p,.nread p:not(.nh p,.gen,.lead2){text-align:left;hyphens:manual}
   .more summary{font-size:1.25rem}
 }

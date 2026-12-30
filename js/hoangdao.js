@@ -274,9 +274,24 @@
   }
   // ----- Cột đọc -----
   const pic = id => isPt(id) ? el("b", "tg", id.toUpperCase()) : icon("icons", id), jump = (k, ...kids) => { const b = feel(btn("jump", "", () => look(k)), k); b.append(...kids); return b; };
+  let face = "love", about = null, uid = 0;                                                         // face: tab đang đọc, giữ nguyên khi sang hành tinh khác; about: khối gập mở hay đóng (null = theo mặc định)
+  const cut = s => s.split(/(?<=[.!?])\s+/), says = (cls, s) => { const a = cut(s), k = s.length > 520 ? a.findIndex((_, i) => a.slice(0, i + 1).join(" ").length > s.length * .45) + 1 : 0; return (k && k < a.length ? [a.slice(0, k), a.slice(k)] : [a]).map(x => el("p", cls, x.join(" "))); };      // lời dài thì ngắt làm hai đoạn
+  const cells = (...ks) => { const dl = el("dl", "cells"); ks.forEach(([k, v]) => { if (v) { const d = el("div", "c-" + k.split(".").pop()); d.append(el("dt", "", t(k)), el("dd", "", v[lang()])); dl.append(d); } }); return dl.firstChild ? [dl] : []; };
+  function faces(x) {                                                                                 // Tình cảm | Công việc | Một cảnh đời thường
+    const all = [["love", "hd.s.love", x.love], ["work", "hd.s.career", x.work || x.career], ["scene", "hd.c.scene", x.example]].filter(a => a[2]); if (all.length < 2) return cells(...all.map(a => [a[1], a[2]]));
+    const id = "fc" + ++uid + "-", bar = el("div", "fbar"), box = el("div", "fbox"), bs = all.map(([k, h]) => { const b = btn("", t(h), () => set(k)); b.id = id + k; b.setAttribute("role", "tab"); b.setAttribute("aria-controls", id + "p"); return b; });
+    const set = (k, go) => { if (go !== false) face = k; all.forEach((a, i) => { const on = a[0] === k; bs[i].setAttribute("aria-selected", on); bs[i].tabIndex = on ? 0 : -1; if (on) { box.className = "fbox " + k; box.replaceChildren(el("p", "", a[2][lang()])); box.setAttribute("aria-labelledby", bs[i].id); if (go) bs[i].focus({ preventScroll: true }); } }); };
+    bar.setAttribute("role", "tablist"); box.id = id + "p"; box.setAttribute("role", "tabpanel"); box.tabIndex = 0; bar.append(...bs);
+    bar.addEventListener("keydown", e => { const i = bs.indexOf(e.target), n = bs.length, to = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key]; if (to !== undefined) { e.preventDefault(); set(all[to][0], true); } });
+    set((all.find(a => a[0] === face) || all[0])[0], false); const w = el("div", "faces"); w.append(bar, box); return [w];
+  }
   function part(title, x, more) {
-    const l = lang(), a = el("section", "part2"), dl = el("dl"); a.append(el("h4", "", title), el("p", "", x.essence[l]));
-    [["strengths", x.strengths], ["shadow", x.shadow], ["growth", x.tip || x.growth]].forEach(([k, v]) => { if (v) { const d = el("div"); d.append(el("dt", "", t("hd.s." + k)), el("dd", "", v[l])); dl.append(d); } }); if (dl.firstChild) a.append(dl); if (more) a.append(more); return a;
+    const a = el("section", "part2"); a.append(el("h4", "", title), ...says("", x.essence[lang()]), ...cells(["hd.c.good", x.strengths], ["hd.d.watch", x.shadow]), ...faces(x), ...cells(["hd.c.tip", x.tip || x.growth])); if (more) a.append(more); return a;
+  }
+  // Lời về chính hành tinh hay điểm: câu đầu để ngoài, phần còn lại gập
+  function meaning(x, title, open) {
+    const a = cut(x.essence[lang()]), rest = [...(a[1] ? says("", a.slice(1).join(" ")) : []), ...cells(["hd.s.love", x.love], ["hd.s.career", x.work], ["hd.d.watch", x.shadow])], d = el("details", "about"), w = el("div"), s = el("summary", "", title);
+    d.open = about === null || open ? !!open : about; s.addEventListener("click", () => { if (!open) about = !d.open; }); w.append(...rest); d.append(s, w); return [el("p", "lead2", a[0]), ...(rest.length ? [d] : [])];
   }
   const titled = (h, ...kids) => { const a = el("section", "part2"); a.append(el("h4", "", h), ...kids); return a; };
   function aspList(id) {
@@ -293,15 +308,15 @@
   }
   function lines() {
     const l = lang(), c = nat(), p = c.get[sel], a = c.asp.find(x => x.k === sel); if (!sel) return placeTable();
-    if (a) { const x = N.pair[a.k], ty = N.type[a.type], q = isPt(a.b) ? N.pt[a.b].essence : null; return [...top3(mark(a.type), aspName(a), F(ty.angle ? "hd.c.off" : "hd.c.apart", { o: gapTxt(a.orb), a: ty.angle })), el("p", "lead2", (x ? x.theme : q)[l]), ...(x ? [el("p", "say", x[tone(a.type)][l])] : []), titled(F("hd.c.type", { t: ty.name[l].toLowerCase() }), el("p", "", ty.essence[l])), (() => { const g = el("div", "two2"); g.append(...[a.a, a.b].map(k => jump(k, pic(k), el("span", "", F("hd.c.at", { p: pn(k), s: sn(c.get[k].sign) }))))); return g; })()]; }
+    if (a) { const x = N.pair[a.k], ty = N.type[a.type], q = isPt(a.b) && N.pt[a.b]; return [...top3(mark(a.type), aspName(a), F(ty.angle ? "hd.c.off" : "hd.c.apart", { o: gapTxt(a.orb), a: ty.angle })), ...(x ? [el("p", "lead2", x.theme[l]), ...says("say", x[tone(a.type)][l]), ...cells(["hd.s.love", x.love], ["hd.s.career", x.work])] : meaning(q, F("hd.c.about", { p: pn(a.b) }), true)), titled(F("hd.c.type", { t: ty.name[l].toLowerCase() }), ...says("", ty.essence[l]), ...(ty.howToRead ? cells(["hd.c.how", ty.howToRead]) : [])), (() => { const g = el("div", "two2"); g.append(...[a.a, a.b].map(k => jump(k, pic(k), el("span", "", F("hd.c.at", { p: pn(k), s: sn(c.get[k].sign) }))))); return g; })()]; }
     if (!p) {
       const n = +sel.slice(1), x = c.cusps[n - 1], z = ID[Math.floor(x / 30)], h = N.hs[n], ul = el("ul", "alist"), keys = el("ul", "keys"), rule = RULER[S[z].ruler.en.split(" ")[0]] || "sun"; keys.append(...h.keywords[l].map(k => el("li", "", k)));
       c.planets.filter(q => q.house === n).forEach(q => { const li = el("li"); li.append(jump(q.id, pic(q.id), el("span", "", F("hd.c.at", { p: pn(q.id), s: sn(q.sign) })), el("small", "", deg(q.lon)))); ul.append(li); }); const none = el("p"), [u, v] = t("hd.c.empty").split("{p}"); none.append(u, btn("link", pn(rule), () => look(rule)), v);
-      return [...top3(el("b", "tg", String(n)), house(n).join(": "), F("hd.c.cusp", { d: deg(x), s: nm(z) }), S[z].element), keys, el("p", "say", h.essence[l]), titled(t("hd.c.here"), ul.firstChild ? ul : none)];
+      return [...top3(el("b", "tg", String(n)), house(n).join(": "), F("hd.c.cusp", { d: deg(x), s: nm(z) }), S[z].element), keys, ...says("say", h.essence[l]), ...cells(["hd.s.love", h.love], ["hd.s.career", h.work], ["hd.d.watch", h.shadow]), titled(t("hd.c.here"), ul.firstChild ? ul : none, ...cells(["hd.c.how", h.wherePlanetsGo]))];
     }
     const z = ID[p.sign], role2 = { sun: "", moon: "moon", asc: "rising" }[sel], src = N.ps[sel + "-" + z] || (sel === "sun" ? S[z] : role2 && R[role2][z]), more = role2 !== undefined && src ? btn("link", F("hd.c.more." + (role2 || "sun"), { s: nm(z) }), () => pick(z, "top", role2)) : null;
     const inH = N.ph[sel + "-" + p.house];
-    return [...top3(pic(sel), pn(sel), posOf(p), S[z].element), el("p", "lead2", (N.pl[sel] || N.pt[sel]).essence[l]), ...(SLOW.includes(sel) ? [el("p", "gen", t("hd.c.gen"))] : []), ...(src ? [part(sel === "asc" ? pn(sel) + " " + nm(z) : F("hd.c.at", { p: pn(sel), s: nm(z) }), src, more)] : []),
+    return [...top3(pic(sel), pn(sel), posOf(p), S[z].element), ...meaning(N.pl[sel] || N.pt[sel], F("hd.c.about", { p: pn(sel) }), !src), ...(SLOW.includes(sel) ? [el("p", "gen", t("hd.c.gen"))] : []), ...(src ? [part(sel === "asc" ? pn(sel) + " " + nm(z) : F("hd.c.at", { p: pn(sel), s: nm(z) }), src, more)] : []),
       ...(inH ? [part(F("hd.c.in", { p: pn(sel), n: p.house }) + ": " + house(p.house)[1].toLowerCase(), inH)] : []), ...(p.retro ? [titled(t("hd.c.retro"), el("p", "", N.pl[sel].retro[l]))] : []), aspList(sel)];
   }
   const warn = o => [sky.status !== "ok" && t("hd.n." + sky.status), o.polar && t("hd.n.polar"), o.edge && F("hd.n.edge", { o: nm(o.edge) })].filter(Boolean);
