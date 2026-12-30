@@ -4,9 +4,9 @@
 (function () {
   var TX = {
     vi: { fab: "Hỏi trợ lý", h: "Trợ lý", close: "Đóng", ph: "Hỏi điều bạn chưa hiểu…", ask: "Hỏi", wait: "Đang nghĩ…", busy: "Trợ lý đang bận, bạn thử lại sau ít phút nhé.", err: "Trợ lý chưa trả lời được lúc này. Bạn thử lại sau nhé.", watching: "Đang xem", none: "Hỏi chung", clear: "Bỏ ngữ cảnh", note: "Đừng gõ ngày sinh hay thông tin cá nhân. Câu trả lời do máy soạn, chỉ để tham khảo.", quote: "Hỏi trợ lý về đoạn này", share: "Cho trợ lý xem lá số của tôi (chỉ các sao trong 12 cung; không gửi ngày sinh hay tên)", empty: "Chọn một sao, một cung hay một lá bài, hoặc bôi đen một đoạn chữ trên trang rồi hỏi.", reset: "Xoá cuộc trò chuyện",
-      chips: { star: ["Giải thích dễ hiểu hơn", "Cho ví dụ đời thường", "Cần để ý điều gì?"], palace: ["Tóm tắt cung này cho tôi", "Cho ví dụ đời thường", "Nên làm gì với cung này?"], card: ["Giải thích lá này dễ hiểu hơn", "Lá này nói gì về tình huống của tôi?", "Cho ví dụ đời thường"], none: ["Trang này dùng thế nào?", "Tử vi khác Tarot ra sao?"], mine: ["Tóm tắt lá số của tôi", "Cung Mệnh của tôi nói gì?", "Phân tích đầy đủ, gồm cả liên kết giữa các cung"] } },
+      chips: { star: ["Giải thích dễ hiểu hơn", "Cho ví dụ đời thường", "Cần để ý điều gì?"], palace: ["Tóm tắt cung này cho tôi", "Cho ví dụ đời thường", "Nên làm gì với cung này?"], number: ["Số này nói gì về tôi?", "Cho ví dụ đời thường", "Nên để ý điều gì?"], card: ["Giải thích lá này dễ hiểu hơn", "Lá này nói gì về tình huống của tôi?", "Cho ví dụ đời thường"], none: ["Trang này dùng thế nào?", "Tử vi khác Tarot ra sao?"], mine: ["Tóm tắt lá số của tôi", "Cung Mệnh của tôi nói gì?", "Phân tích đầy đủ, gồm cả liên kết giữa các cung"] } },
     en: { fab: "Ask the guide", h: "Guide", close: "Close", ph: "Ask what you don't get yet…", ask: "Ask", wait: "Thinking…", busy: "The guide is busy, please try again in a few minutes.", err: "The guide can't answer right now. Please try again later.", watching: "Looking at", none: "General question", clear: "Clear context", note: "Please don't type birth dates or personal details. Answers are machine-written, for reference only.", quote: "Ask the guide about this", share: "Let the guide see my chart (only the stars in the 12 palaces; no birth date or name)", empty: "Pick a star, a palace or a card, or select some text on the page, then ask.", reset: "Clear chat",
-      chips: { star: ["Explain more simply", "Give an everyday example", "What should I watch for?"], palace: ["Sum up this palace for me", "Give an everyday example", "What can I do about this palace?"], card: ["Explain this card more simply", "What does this card say about my situation?", "Give an everyday example"], none: ["How do I use this page?", "How does Tu Vi differ from Tarot?"], mine: ["Sum up my chart", "What does my life palace say?", "Full analysis, including links between palaces"] } }
+      chips: { star: ["Explain more simply", "Give an everyday example", "What should I watch for?"], palace: ["Sum up this palace for me", "Give an everyday example", "What can I do about this palace?"], number: ["What does this number say about me?", "Give an everyday example", "What should I watch for?"], card: ["Explain this card more simply", "What does this card say about my situation?", "Give an everyday example"], none: ["How do I use this page?", "How does Tu Vi differ from Tarot?"], mine: ["Sum up my chart", "What does my life palace say?", "Full analysis, including links between palaces"] } }
   };
   var chart = null, en = document.documentElement.lang === "en", T = TX[en ? "en" : "vi"], on = null, cur = null, busy = false, hist = [];
   try { hist = JSON.parse(sessionStorage.getItem("nntl.chat") || "[]").slice(-12); } catch (x) {}
@@ -26,7 +26,7 @@
     resetB.textContent = T.reset; ctxX.textContent = "×"; ctxX.setAttribute("aria-label", T.clear); q.placeholder = T.ph; q.setAttribute("aria-label", T.ph); go.textContent = T.ask; note.textContent = T.note; pop.textContent = T.quote; shareTxt.textContent = T.share;
     drawCtx(); drawChips(); if (!hist.length) drawEmpty();
   }
-  function kind() { if (!cur && chart && shareBox.checked) return "mine"; return cur && cur.ctx ? (cur.ctx.page === "tarot" ? "card" : cur.ctx.kind === "palace" ? "palace" : "star") : "none"; }
+  function kind() { if (!cur && chart && shareBox.checked) return "mine"; return cur && cur.ctx ? (cur.ctx.page === "tarot" ? "card" : cur.ctx.page === "thanso" ? "number" : cur.ctx.kind === "palace" ? "palace" : "star") : "none"; }
   function drawCtx() { ctxRow.hidden = !cur; if (cur) ctxTxt.textContent = T.watching + ": " + cur.label; }
   function drawChips() {
     chips.replaceChildren();
@@ -53,7 +53,7 @@
       .catch(function () { w.remove(); add("ai", T.err, "err"); })
       .then(function () { busy = false; go.disabled = false; q.focus(); });
   }
-  function pageKind() { var p = location.pathname; return p.indexOf("/tuvi") === 0 ? "tuvi" : p.indexOf("/tarot") === 0 ? "tarot" : "home"; }
+  function pageKind() { var p = location.pathname; return p.indexOf("/tuvi") === 0 ? "tuvi" : p.indexOf("/tarot") === 0 ? "tarot" : p.indexOf("/thanso") === 0 ? "thanso" : "home"; }
   function openP() { panel.hidden = false; document.documentElement.classList.add("as-open"); fab.setAttribute("aria-expanded", "true"); q.focus({ preventScroll: true }); }
   function closeP() { panel.hidden = true; document.documentElement.classList.remove("as-open"); fab.setAttribute("aria-expanded", "false"); fab.focus({ preventScroll: true }); }
   fab.onclick = function () { panel.hidden ? openP() : closeP(); }; closeB.onclick = closeP;

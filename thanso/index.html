@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thần số học — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Số chủ đạo, số ngày sinh, số thái độ và năm cá nhân, tính từ ngày sinh ngay trong trình duyệt của bạn.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/thanso.css">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/assistant.css">
+</head>
+<body class="thanso" data-view="form">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="sky" aria-hidden="true"></div>
+
+<main id="main" tabindex="-1">
+<a class="back" href="/#tay" data-i18n="ts.back">Cổng Tây</a>
+<p class="notice" id="load" role="status" hidden></p>
+
+<section class="intro" id="intro" aria-labelledby="h-intro">
+  <div class="copy">
+    <h1 id="h-intro" tabindex="-1" data-i18n="ts.h1">Thần số học</h1>
+    <p class="lede" data-i18n="ts.lede">Cộng ngày sinh lại, bạn có một con số để soi mình.</p>
+    <form id="form" novalidate data-private>
+      <fieldset aria-describedby="err">
+        <legend data-i18n="ts.date">Ngày sinh dương lịch</legend>
+        <div class="dmy">
+          <label><span data-i18n="ts.d">Ngày</span><input name="d" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-day" placeholder="–"></label>
+          <label><span data-i18n="ts.m">Tháng</span><input name="m" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-month" placeholder="–"></label>
+          <label class="yy"><span data-i18n="ts.y">Năm</span><input name="y" type="text" inputmode="numeric" maxlength="4" autocomplete="bday-year" placeholder="––––"></label>
+        </div>
+      </fieldset>
+      <p class="err" id="err" role="alert"></p>
+      <button type="submit" class="btn" data-i18n="ts.go">Xem số của tôi</button>
+      <p class="fine" data-i18n="ts.priv">Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.</p>
+    </form>
+  </div>
+  <div class="wheel" id="wheel-0" aria-hidden="true"></div>
+</section>
+
+<div class="mine" id="mine" data-private hidden>
+  <b id="mine-date"></b>
+  <button type="button" id="edit" data-i18n="ts.edit">Đổi ngày</button>
+  <button type="button" id="wipe" data-i18n="ts.wipe">Xóa</button>
+</div>
+
+<div class="strip">
+  <p id="strip-h" data-i18n="ts.strip">Hoặc mở thẳng một số để đọc</p>
+  <div class="tabs" id="tabs" role="tablist" aria-labelledby="strip-h"></div>
+</div>
+
+<p class="sr" id="live" role="status"></p>
+<div id="read" hidden>
+  <section id="panel" role="tabpanel" aria-labelledby="h-num">
+    <div class="top">
+      <div class="wheel" id="wheel"><p class="big" id="big" aria-hidden="true"></p></div>
+      <div class="sum">
+        <p class="kind" id="kind"></p>
+        <h2 id="h-num" tabindex="-1"><span class="sr" id="h-sr"></span><span id="h-title"></span></h2>
+        <ul class="keys" id="keys"></ul>
+        <p class="core" id="core"></p>
+        <p class="rest" id="rest"></p>
+        <button type="button" class="btn ghost" id="home"></button>
+        <div class="how" id="how" data-private></div>
+      </div>
+    </div>
+    <div class="secs">
+      <details open><summary><span data-i18n="ts.s.strengths">Điểm mạnh</span></summary><p data-f="strengths"></p></details>
+      <details open><summary><span data-i18n="ts.s.challenges">Thử thách</span></summary><p data-f="challenges"></p></details>
+      <details><summary><span data-i18n="ts.s.love">Tình cảm</span></summary><p data-f="love"></p></details>
+      <details><summary><span data-i18n="ts.s.career">Công việc</span></summary><p data-f="career"></p></details>
+      <details><summary><span data-i18n="ts.s.money">Thói quen tiền bạc</span></summary><p data-f="money"></p></details>
+      <details><summary><span data-i18n="ts.s.growth">Nên làm</span></summary><p data-f="growth"></p></details>
+      <details id="s-master"><summary><span data-i18n="ts.s.master">Số bậc thầy</span></summary><p data-f="master"></p></details>
+      <details><summary><span data-i18n="ts.s.compatible">Số hay hợp</span></summary><div><p data-i18n="ts.comp">Vài số thường được cho là dễ hiểu nhau. Gợi ý nhẹ thôi, hợp hay không còn ở hai người.</p><div class="comp" id="comp"></div></div></details>
+      <p class="note" id="note" hidden></p>
+    </div>
+  </section>
+  <section class="others" id="others" aria-labelledby="h-others" hidden>
+    <h2 id="h-others" data-i18n="ts.others">Ba con số khác của bạn</h2>
+    <div class="cards">
+      <article data-private><h3 data-i18n="ts.bd">Số ngày sinh</h3><p class="n" id="bd-n"></p><p id="bd-t"></p></article>
+      <article><h3 data-i18n="ts.at">Số thái độ</h3><p class="n" id="at-n"></p><p class="kw" id="at-k"></p><p data-i18n="ts.at.p">Thường được đọc là ấn tượng đầu tiên bạn để lại, tính từ ngày cộng tháng.</p></article>
+      <article class="py"><div><h3 id="h-py" data-i18n="ts.py">Số năm cá nhân</h3><p class="n" id="py-n"></p>
+        <div class="step" role="group" aria-labelledby="py-l"><label for="py-y" id="py-l" data-i18n="ts.py.y">Xem cho năm</label><span><button type="button" id="py-a" data-i18n-attr="aria-label:ts.py.prev">−</button><input id="py-y" type="text" inputmode="numeric" maxlength="4" autocomplete="off"><button type="button" id="py-b" data-i18n-attr="aria-label:ts.py.next">+</button></span></div></div>
+        <div aria-live="polite"><p class="theme" id="py-theme"></p><dl><dt data-i18n="ts.py.focus">Nên dồn sức</dt><dd id="py-focus"></dd><dt data-i18n="ts.py.watch">Để ý</dt><dd id="py-watch"></dd><dt data-i18n="ts.py.tip">Thử làm</dt><dd id="py-tip"></dd></dl></div>
+        <p class="fine" data-i18n="ts.py.note">Ở đây đổi năm vào 1/1; một số người tính từ sinh nhật.</p></article>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="ts.disc">Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/thanso-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/thanso-core.js"></script>
+<script src="/js/thanso.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/assistant.js" defer></script>
+</body>
+</html>

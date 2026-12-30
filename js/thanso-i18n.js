@@ -1,0 +1,41 @@
+// Từ điển trang Thần số học, gộp vào I18N (nạp sau i18n.js, trước shell.js). Lời đọc từng số nằm ở data/thanso/.
+Object.assign(I18N.vi, {
+  "page.title": "Thần số học — Nhòm Ngó Tương Lai",
+  "ts.back": "Cổng Tây", "ts.h1": "Thần số học", "ts.lede": "Cộng ngày sinh lại, bạn có một con số để soi mình.",
+  "ts.date": "Ngày sinh dương lịch", "ts.d": "Ngày", "ts.m": "Tháng", "ts.y": "Năm", "ts.go": "Xem số của tôi",
+  "ts.priv": "Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.",
+  "ts.e.empty": "Bạn điền giúp đủ ngày, tháng, năm nhé.", "ts.e.year": "Năm ghi đủ bốn chữ số, ví dụ 1991.", "ts.e.month": "Tháng chỉ từ 1 đến 12.", "ts.e.day": "Tháng {m} năm {y} không có ngày {d}.", "ts.e.future": "Ngày này chưa tới. Bạn xem lại năm sinh nhé.",
+  "ts.edit": "Đổi ngày", "ts.wipe": "Xóa",
+  "ts.strip": "Hoặc mở thẳng một số để đọc", "ts.strip.on": "Đọc các số khác", "ts.tab": "Số {n}, {t}", "ts.tab.me": "số của bạn",
+  "ts.kind.me": "Số chủ đạo của bạn", "ts.kind.alt": "Số của bạn theo cách cộng cả chuỗi", "ts.kind.look": "Đọc về một số chủ đạo", "ts.num": "Số {n}:",
+  "ts.home": "Về số {n} của bạn", "ts.calc": "Tính số của tôi", "ts.ctx": "Số chủ đạo {n}", "ts.live": "Số chủ đạo của bạn là {n}, {t}.",
+  "ts.how": "Cách tính", "ts.how.sum": "Cộng lại", "ts.via": "Phép cộng có đi qua {a}/{b}.",
+  "ts.diff": "Cộng cả chuỗi chữ số ra {n}; trang này tách ngày/tháng/năm.", "ts.diff.go": "Xem số {n}",
+  "ts.s.strengths": "Điểm mạnh", "ts.s.challenges": "Thử thách", "ts.s.love": "Tình cảm", "ts.s.career": "Công việc", "ts.s.money": "Thói quen tiền bạc", "ts.s.growth": "Nên làm", "ts.s.master": "Số bậc thầy", "ts.s.compatible": "Số hay hợp",
+  "ts.comp": "Vài số thường được cho là dễ hiểu nhau. Gợi ý nhẹ thôi, hợp hay không còn ở hai người.", "ts.note": "Các trường phái khác nhau: ",
+  "ts.others": "Ba con số khác của bạn", "ts.bd": "Số ngày sinh", "ts.at": "Số thái độ", "ts.at.p": "Thường được đọc là ấn tượng đầu tiên bạn để lại, tính từ ngày cộng tháng.",
+  "ts.py": "Số năm cá nhân", "ts.py.y": "Xem cho năm", "ts.py.prev": "Năm trước", "ts.py.next": "Năm sau", "ts.py.focus": "Nên dồn sức", "ts.py.watch": "Để ý", "ts.py.tip": "Thử làm",
+  "ts.py.note": "Ở đây đổi năm vào 1/1; một số người tính từ sinh nhật.",
+  "ts.disc": "Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.",
+  "ts.err": "Chưa tải được lời đọc.", "ts.retry": "Thử lại"
+});
+Object.assign(I18N.en, {
+  "page.title": "Numerology — Peek Into the Future",
+  "ts.back": "The Western Gate", "ts.h1": "Numerology", "ts.lede": "Add up your birth date and you get one number to look at yourself through.",
+  "ts.date": "Date of birth", "ts.d": "Day", "ts.m": "Month", "ts.y": "Year", "ts.go": "Show my number",
+  "ts.priv": "Worked out on your device and sent nowhere. Close the tab and it's gone.",
+  "ts.e.empty": "Please fill in the day, month and year.", "ts.e.year": "Write the year in four digits, like 1991.", "ts.e.month": "Months run from 1 to 12.", "ts.e.day": "Month {m} of {y} has no day {d}.", "ts.e.future": "That date hasn't come yet. Check the year?",
+  "ts.edit": "Change date", "ts.wipe": "Clear",
+  "ts.strip": "Or open any number and read", "ts.strip.on": "Read the other numbers", "ts.tab": "Number {n}, {t}", "ts.tab.me": "yours",
+  "ts.kind.me": "Your Life Path number", "ts.kind.alt": "Your number when all digits are added", "ts.kind.look": "Reading a Life Path number", "ts.num": "Number {n}:",
+  "ts.home": "Back to your number {n}", "ts.calc": "Work out my number", "ts.ctx": "Life Path {n}", "ts.live": "Your Life Path number is {n}, {t}.",
+  "ts.how": "How it adds up", "ts.how.sum": "Total", "ts.via": "The sum passes through {a}/{b}.",
+  "ts.diff": "Adding every digit in one row gives {n}; this page keeps day, month and year apart.", "ts.diff.go": "See number {n}",
+  "ts.s.strengths": "Strengths", "ts.s.challenges": "Challenges", "ts.s.love": "Love", "ts.s.career": "Work", "ts.s.money": "Money habits", "ts.s.growth": "Worth doing", "ts.s.master": "Master number", "ts.s.compatible": "Numbers that get along",
+  "ts.comp": "Numbers often said to understand each other. Take it lightly; the two people decide the rest.", "ts.note": "Schools differ: ",
+  "ts.others": "Your three other numbers", "ts.bd": "Birthday number", "ts.at": "Attitude number", "ts.at.p": "Usually read as the first impression you leave, from day plus month.",
+  "ts.py": "Personal Year number", "ts.py.y": "For the year", "ts.py.prev": "Previous year", "ts.py.next": "Next year", "ts.py.focus": "Put effort into", "ts.py.watch": "Watch for", "ts.py.tip": "Try this",
+  "ts.py.note": "Here the year changes on 1 January; some people count from their birthday.",
+  "ts.disc": "For fun and self-reflection. Not a substitute for medical, legal or financial advice.",
+  "ts.err": "The readings didn't load.", "ts.retry": "Try again"
+});
