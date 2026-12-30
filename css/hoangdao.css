@@ -174,7 +174,7 @@ legend{padding:0;margin-bottom:10px;font:600 1.3rem/1.2 var(--f-disp)}
 
 /* ===== Màn đọc: vành sao khổng lồ quay tới cung đang xem, tên cung nằm trong lòng vành ===== */
 .stage{--r:clamp(430px,62vw,800px);position:relative;padding:calc(var(--r)*.4 + 48px) 0 56px;text-align:center}
-.arc{position:absolute;left:50%;top:18px;width:calc(var(--r)*2);height:calc(var(--r)*2);margin-left:calc(var(--r)*-1);-webkit-mask:linear-gradient(#000 18%,transparent 44%);mask:linear-gradient(#000 18%,transparent 44%)}
+.arc{clip-path:inset(0 0 54% 0);position:absolute;left:50%;top:18px;width:calc(var(--r)*2);height:calc(var(--r)*2);margin-left:calc(var(--r)*-1);-webkit-mask:linear-gradient(#000 18%,transparent 44%);mask:linear-gradient(#000 18%,transparent 44%)}
 .arc::before{content:"";position:absolute;inset:19.6%;border-radius:50%;background:radial-gradient(circle at 50% 12%,color-mix(in srgb,var(--el) 26%,transparent),transparent 46%)}
 .arc .turn{transition:transform 1.5s cubic-bezier(.3,.85,.25,1)}
 .arc .sec.on .gl{filter:drop-shadow(0 0 12px color-mix(in srgb,var(--gt) 65%,transparent))}
