@@ -66,6 +66,7 @@ export async function onRequestPost({ request, env }) {
   }
   if (!r.ok) {
     const e = await r.json().catch(() => null), st = e && e.error && e.error.status;     // chỉ trả mã trạng thái (vd API_KEY_INVALID), không trả nội dung thô
+    await env.DB.prepare("DELETE FROM chat_rate WHERE rowid=(SELECT MAX(rowid) FROM chat_rate WHERE ip_hash=?)").bind(ip).run().catch(() => {});   // lượt lỗi phía nhà cung cấp không tính vào hạn mức của người dùng
     return J({ error: r.status === 429 ? "busy" : "upstream", http: r.status, why: typeof st === "string" ? st.slice(0, 40) : undefined, msg: e && e.error && typeof e.error.message === "string" ? e.error.message.slice(0, 160) : undefined }, r.status === 429 ? 429 : 502);
   }
   const j = await r.json().catch(() => null), a = j && j.candidates && j.candidates[0] && j.candidates[0].content && j.candidates[0].content.parts;
