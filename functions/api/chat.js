@@ -33,7 +33,7 @@ const BR = ["Exalted", "Prosperous", "Favourable", "Beneficial", "Neutral", "Unf
 function chartOf(c) {
   if (!Array.isArray(c)) return [];
   return c.slice(0, 12).map(p => p && typeof p === "object" && /^[a-z]+([_-][a-z]+)?$/.test(p.p) ? ({ p: norm(p.p), n: String(p.n || "").replace(/[^\p{L} ]/gu, "").slice(0, 20), m: p.m === 1,
-    t: ["ho-tro", "sang-co-bien", "can-bang", "thu-thach", "trong"].includes(p.t) ? p.t : "", s: (Array.isArray(p.s) ? p.s : []).slice(0, 16).filter(x => Array.isArray(x) && /^[a-z]+(_[a-z]+)*$/.test(x[0])).map(x => ({ id: x[0].slice(0, 30), n: String(x[1] || "").replace(/[^\p{L} ]/gu, "").slice(0, 24), b: BR.includes(x[2]) ? x[2] : "", h: ["loc", "quyen", "khoa", "ky"].includes(x[3]) ? x[3] : "" })) }) : null).filter(Boolean);
+    t: ["ho-tro", "sang-co-bien", "can-bang", "thu-thach", "trong"].includes(p.t) ? p.t : "", s: (Array.isArray(p.s) ? p.s : []).slice(0, 24).filter(x => Array.isArray(x) && /^[a-z]+(_[a-z]+)*$/.test(x[0])).map(x => ({ id: x[0].slice(0, 30), n: String(x[1] || "").replace(/[^\p{L} ]/gu, "").slice(0, 24), b: BR.includes(x[2]) ? x[2] : "", h: ["loc", "quyen", "khoa", "ky"].includes(x[3]) ? x[3] : "" })) }) : null).filter(Boolean);
 }
 const chartText = (b, ch, l, withReadings) => {
   const lines = ch.map(p => `${p.p} (${p.n})${p.m ? " [life palace]" : ""}: ${p.s.map(s => `${s.n || s.id}${s.b || s.h ? ` (${[s.b, s.h && "transformation " + s.h].filter(Boolean).join(", ")})` : ""}`).join(", ") || "no stars listed"}`);
@@ -49,7 +49,7 @@ const chartText = (b, ch, l, withReadings) => {
       const id = norm(p.p), pa = b.palace[id], tone = b.end[id] && b.end[id][p.t];
       r.push(`== PALACE ${p.p} (${p.n}) covers: ${pick(pa && pa.covers, l)}${pa && pa.readWith ? ` Read with: ${pick(pa.readWith, l)}` : ""}`);
       if (tone) r.push(`CONCLUSION for this palace: ${pick(tone.lead, l)} ${pick(tone.body, l)} ${pick(tone.tip, l)}`);
-      for (const s of p.s) { const k = b.combo[norm(s.id) + "@" + id]; if (k) r.push(`${s.n || s.id} in this palace: ${pick(k.text, l)} ${pick(k.bright, l)} ${pick(k.weak, l)}`.trim()); else if (b.star[norm(s.id)]) r.push(`${s.n || s.id} (general): ${pick(b.star[norm(s.id)].essence, l).slice(0, 220)}`); }
+      for (const s of p.s) { const k = b.combo[norm(s.id) + "@" + id]; if (k) r.push(`${s.n || s.id} in this palace: ${pick(k.text, l)} ${pick(k.bright, l)} ${pick(k.weak, l)}`.trim()); else if (b.star[norm(s.id)]) { const g = b.star[norm(s.id)]; r.push(`${s.n || s.id} (general meaning only, no reading for this palace yet; combine it with what the palace covers and say it is a general reading): ${pick(g.essence, l).slice(0, 260)} Good side: ${pick(g.light || g.strong, l).slice(0, 160)} Watch: ${pick(g.shadow || g.weak, l).slice(0, 160)}`); } }
       const tg = together(b, { kind: "palace", id, others: p.s.map(s => ({ id: norm(s.id), hoa: s.h })) }, l); if (tg) r.push(tg.split("\n").filter(x => x && !/^STARS SHARING|^[a-z_]+ here:/.test(x)).join("\n"));
     }
     // Luận giải theo cặp cung: đối cung đầy đủ, tam hợp lấy ý chính, giáp cung chỉ câu đầu
@@ -112,7 +112,7 @@ export async function onRequestPost({ request, env }) {
   const origin = request.headers.get("origin"), self = new URL(request.url);
   if (!origin || new URL(origin).host !== self.host) return J({ error: "forbidden" }, 403);
   if (!(request.headers.get("content-type") || "").startsWith("application/json")) return J({ error: "bad" }, 415);
-  const raw = await request.text(); if (raw.length > (raw.includes('"chart"') ? 7000 : 2000)) return J({ error: "too_long" }, 413);
+  const raw = await request.text(); if (raw.length > (raw.includes('"chart"') ? 14000 : 2000)) return J({ error: "too_long" }, 413);
   let d; try { d = JSON.parse(raw); } catch { return J({ error: "bad" }, 400); }
   const q = String(d.q || "").replace(/\s+/g, " ").trim(), l = d.lang === "en" ? "en" : "vi", c = d.ctx || {};
   if (q.length < 3 || q.length > 300) return J({ error: "length" }, 400);
