@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cung Hoàng Đạo — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Tìm cung mặt trời từ ngày sinh, đọc về mười hai cung và xem hai cung hợp nhau ở chỗ nào.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/hoangdao.css">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/assistant.css">
+</head>
+<body class="hoangdao" data-view="form">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="sky" aria-hidden="true"><i class="stars"></i><i class="stars far"></i><i class="land"></i><b></b><b></b><b></b><b></b><b></b></div>
+
+<main id="main" tabindex="-1">
+<a class="back" href="/#tay" data-i18n="hd.back">Cổng Tây</a>
+<p class="notice" id="load" role="status" hidden></p>
+
+<section class="intro" id="intro" aria-labelledby="h-intro">
+  <div class="copy">
+    <h1 id="h-intro" tabindex="-1" data-i18n="hd.h1">Cung Hoàng Đạo</h1>
+    <p class="lede" data-i18n="hd.lede">Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?</p>
+    <form id="form" novalidate data-private>
+      <fieldset aria-describedby="err">
+        <legend data-i18n="hd.date">Ngày sinh dương lịch</legend>
+        <div class="dmy">
+          <label><span data-i18n="hd.d">Ngày</span><input name="d" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-day"></label>
+          <label><span data-i18n="hd.m">Tháng</span><input name="m" type="text" inputmode="numeric" maxlength="2" autocomplete="bday-month"></label>
+          <label class="yy"><span data-i18n="hd.y">Năm</span><input name="y" type="text" inputmode="numeric" maxlength="4" autocomplete="bday-year"></label>
+        </div>
+      </fieldset>
+      <p class="err" id="err" role="alert"></p>
+      <button type="submit" class="btn" data-i18n="hd.go">Xem cung của tôi</button>
+      <p class="fine" data-i18n="hd.priv">Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.</p>
+    </form>
+  </div>
+  <div class="wheel full" id="wheel-0" aria-hidden="true"></div>
+</section>
+
+<div class="mine" id="mine" data-private hidden>
+  <b id="mine-date"></b>
+  <button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button>
+  <button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button>
+</div>
+
+<div class="strip">
+  <h2 id="strip-h" data-i18n="hd.strip">Hoặc mở thẳng một cung để đọc</h2>
+  <div class="tabs" id="tabs" role="tablist" aria-labelledby="strip-h"></div>
+</div>
+
+<p class="sr" id="live" role="status"></p>
+<div id="read" hidden>
+  <section id="panel" role="tabpanel" aria-labelledby="h-sign">
+    <div class="stage">
+      <div class="arc" id="arc" aria-hidden="true"></div>
+      <div class="sum">
+        <p class="kind" id="kind"></p>
+        <h2 id="h-sign" tabindex="-1"></h2>
+        <p class="tag" id="tag"></p>
+        <ul class="keys" id="keys"></ul>
+        <dl class="facts"><div><svg class="ic" aria-hidden="true"><use id="i-el" href="/assets/hoangdao/icons.svg#fire"/></svg><dt data-i18n="hd.f.el">Nguyên tố</dt><dd id="f-el"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-mode" href="/assets/hoangdao/icons.svg#cardinal"/></svg><dt data-i18n="hd.f.mode">Tính chất</dt><dd id="f-mode"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-ruler" href="/assets/hoangdao/icons.svg#sun"/></svg><dt data-i18n="hd.f.ruler">Hành tinh cai quản</dt><dd id="f-ruler"></dd></div><div><svg class="ic" aria-hidden="true"><use id="i-dates" href="/assets/hoangdao/icons.svg#date"/></svg><dt data-i18n="hd.f.dates">Khoảng ngày</dt><dd id="f-dates"></dd></div></dl>
+        <p class="core" id="core"></p>
+        <p class="rest" id="rest"></p>
+        <button type="button" class="btn ghost" id="home"></button>
+      </div>
+    </div>
+    <aside class="cusp" id="cusp" aria-labelledby="h-cusp" data-private hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#cusp"/></svg><div><h3 id="h-cusp" data-i18n="hd.cusp">Sinh sát ngày giao cung</h3><p id="cusp-p"></p></div><button type="button" class="btn ghost" id="cusp-go"></button></aside>
+    <div class="poles"><article class="strengths"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#strengths"/></svg><h3 data-i18n="hd.s.strengths">Điểm mạnh</h3><p data-s="strengths"></p></article><article class="shadow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#shadow"/></svg><h3 data-i18n="hd.s.shadow">Mặt cần để ý</h3><p data-s="shadow"></p></article></div>
+    <div class="quad"><article class="love"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#love"/></svg><h3 data-i18n="hd.s.love">Tình cảm</h3><p data-s="love"></p></article><article class="career"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#career"/></svg><h3 data-i18n="hd.s.career">Công việc</h3><p data-s="career"></p></article><article class="friends"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#friends"/></svg><h3 data-i18n="hd.s.friends">Bạn bè</h3><p data-s="friends"></p></article><article class="money"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#money"/></svg><h3 data-i18n="hd.s.money">Tiền bạc</h3><p data-s="money"></p></article></div>
+    <section class="grow" aria-labelledby="h-grow"><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#growth"/></svg><div><h3 id="h-grow" data-i18n="hd.s.growth">Nên làm</h3><p data-s="growth"></p></div></section>
+  </section>
+
+  <section class="match" id="match" aria-labelledby="h-match">
+    <div class="wheel duo" id="wheel-2" aria-hidden="true"></div>
+    <div class="pick"><h2 id="h-match" data-i18n="hd.match">Hợp với cung nào?</h2><p class="dim" id="match-p"></p><div class="mates" id="mates" role="group" aria-labelledby="match-p"></div></div>
+    <article class="pair" id="pair" hidden>
+      <h3 id="pair-h" tabindex="-1"></h3><p class="rel" id="pair-rel"></p><p id="pair-text"></p>
+      <div class="sf"><div><h4 data-i18n="hd.p.spark">Dễ hợp ở đâu</h4><p id="pair-spark"></p></div><div><h4 data-i18n="hd.p.friction">Dễ lệch ở đâu</h4><p id="pair-friction"></p></div></div>
+      <p class="tip" id="pair-tip"></p><p class="dim" id="pair-note" data-i18n="hd.p.differ" hidden>Các nguồn nói khác nhau về cặp này.</p>
+      <button type="button" class="link" id="pair-go"></button>
+    </article>
+  </section>
+</div>
+
+<section class="more" id="more" aria-labelledby="h-more">
+  <h2 id="h-more" data-i18n="hd.more">Hiểu thêm một chút</h2>
+  <details><summary><span role="heading" aria-level="3" data-i18n="hd.k.el">Bốn nguyên tố, ba tính chất</span></summary><div class="kn"><div class="els" id="els"></div><div class="modes" id="modes"></div></div></details>
+  <details><summary><span role="heading" aria-level="3" data-i18n="hd.k.13">Vì sao có người nói cung thứ 13, hay bảo bạn thuộc cung khác?</span></summary><div class="kn"><p data-i18n="hd.k.13a"></p><p data-i18n="hd.k.13b"></p></div></details>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="hd.disc">Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/hoangdao-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/hoangdao-core.js"></script>
+<script src="/js/hoangdao.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/assistant.js" defer></script>
+</body>
+</html>

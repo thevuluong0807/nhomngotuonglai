@@ -4,7 +4,7 @@
   // [id, nhãn, đường dẫn nếu đã mở]
   var MODS = {
     east: [["tuvi","birth","/tuvi/"],["batu","birth"],["kinhdich","ask"],["phongthuy","birth"],["nhantuong","look"]],
-    west: [["tarot","ask","/tarot/"],["baibai","ask"],["thanso","birth","/thanso/"],["hoangdao","birth"]]
+    west: [["tarot","ask","/tarot/"],["baibai","ask"],["thanso","birth","/thanso/"],["hoangdao","birth","/hoangdao/"]]
   };
   ["east", "west"].forEach(function (g) {
     var box = $("#grid-" + g); box.textContent = "";

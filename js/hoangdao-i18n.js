@@ -1,0 +1,43 @@
+// Từ điển trang Cung Hoàng Đạo, gộp vào I18N (nạp sau i18n.js, trước shell.js). Lời đọc từng cung, từng cặp nằm ở data/hoangdao/.
+Object.assign(I18N.vi, {
+  "page.title": "Cung Hoàng Đạo — Nhòm Ngó Tương Lai",
+  "hd.back": "Cổng Tây", "hd.h1": "Cung Hoàng Đạo", "hd.lede": "Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?",
+  "hd.date": "Ngày sinh dương lịch", "hd.d": "Ngày", "hd.m": "Tháng", "hd.y": "Năm", "hd.go": "Xem cung của tôi",
+  "hd.priv": "Tính ngay trên máy bạn, không gửi đi đâu. Đóng tab là mất.",
+  "hd.e.empty": "Bạn điền giúp đủ ngày, tháng, năm nhé.", "hd.e.year": "Năm ghi đủ bốn chữ số, ví dụ 1991.", "hd.e.month": "Tháng chỉ từ 1 đến 12.", "hd.e.day": "Tháng {m} năm {y} không có ngày {d}.", "hd.e.future": "Ngày này chưa tới. Bạn xem lại năm sinh nhé.",
+  "hd.edit": "Đổi ngày", "hd.wipe": "Xóa", "hd.strip": "Hoặc mở thẳng một cung để đọc", "hd.strip.on": "Đọc các cung khác", "hd.tab.me": "cung của bạn",
+  "hd.kind.me": "Cung của bạn", "hd.kind.alt": "Cung ngay bên kia ranh giới", "hd.kind.look": "Đọc về một cung",
+  "hd.f.el": "Nguyên tố", "hd.f.mode": "Tính chất", "hd.f.ruler": "Hành tinh cai quản", "hd.f.dates": "Khoảng ngày",
+  "hd.home": "Về cung {s} của bạn", "hd.calc": "Tìm cung của tôi", "hd.ctx": "Cung {s}", "hd.ctx2": "{s} và {o}", "hd.live": "Cung của bạn là {s}.",
+  "hd.cusp": "Sinh sát ngày giao cung", "hd.cusp.p": "Hôm đó Mặt Trời ở sát ranh giới giữa {s} và {o}. Phải có giờ và nơi sinh mới biết chắc bạn thuộc cung nào; tính theo giữa ngày thì ra {s}.", "hd.cusp.go": "Xem cung {o}", "hd.cusp.back": "Xem cung {s}",
+  "hd.s.strengths": "Điểm mạnh", "hd.s.shadow": "Mặt cần để ý", "hd.s.love": "Tình cảm", "hd.s.career": "Công việc", "hd.s.friends": "Bạn bè", "hd.s.money": "Tiền bạc", "hd.s.growth": "Nên làm",
+  "hd.match": "Hợp với cung nào?", "hd.match.p": "Chọn cung của người kia để xem {s} đi cùng họ thế nào.", "hd.pair.h": "{s} và {o}", "hd.pair.go": "Đọc về cung {o}",
+  "hd.p.spark": "Dễ hợp ở đâu", "hd.p.friction": "Dễ lệch ở đâu", "hd.p.differ": "Các nguồn nói khác nhau về cặp này.",
+  "hd.more": "Hiểu thêm một chút", "hd.k.el": "Bốn nguyên tố, ba tính chất", "hd.k.light": "Mặt sáng", "hd.k.shadow": "Mặt khuất",
+  "hd.k.13": "Vì sao có người nói cung thứ 13, hay bảo bạn thuộc cung khác?",
+  "hd.k.13a": "Xà Phu (Ophiuchus) là một chòm sao có thật và Mặt Trời có đi qua đó, khoảng 29/11 đến 18/12. Nhưng cung hoàng đạo chia đường đi của Mặt Trời thành mười hai phần bằng nhau, tính từ ngày xuân phân, chứ không chia theo chòm sao. Vì vậy vẫn là mười hai cung.",
+  "hd.k.13b": "Chiêm tinh Ấn Độ lại neo vào các vì sao (sidereal, tức hoàng đạo theo sao), lệch khoảng 23 đến 24 độ so với cách chia theo mùa của phương Tây. Bởi thế nhiều người tính theo lối đó sẽ lùi lại một cung. Trang này dùng cách của phương Tây.",
+  "hd.disc": "Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.",
+  "hd.err": "Chưa tải được lời đọc.", "hd.retry": "Thử lại"
+});
+Object.assign(I18N.en, {
+  "page.title": "Zodiac Signs — Peek Into the Future",
+  "hd.back": "The Western Gate", "hd.h1": "Zodiac Signs", "hd.lede": "Which sign was the Sun crossing on the day you were born?",
+  "hd.date": "Date of birth", "hd.d": "Day", "hd.m": "Month", "hd.y": "Year", "hd.go": "Show my sign",
+  "hd.priv": "Worked out on your device and sent nowhere. Close the tab and it's gone.",
+  "hd.e.empty": "Please fill in the day, month and year.", "hd.e.year": "Write the year in four digits, like 1991.", "hd.e.month": "Months run from 1 to 12.", "hd.e.day": "Month {m} of {y} has no day {d}.", "hd.e.future": "That date hasn't come yet. Check the year?",
+  "hd.edit": "Change date", "hd.wipe": "Clear", "hd.strip": "Or open any sign and read", "hd.strip.on": "Read the other signs", "hd.tab.me": "yours",
+  "hd.kind.me": "Your sign", "hd.kind.alt": "The sign just across the line", "hd.kind.look": "Reading a sign",
+  "hd.f.el": "Element", "hd.f.mode": "Quality", "hd.f.ruler": "Ruling planet", "hd.f.dates": "Approximate dates",
+  "hd.home": "Back to your sign, {s}", "hd.calc": "Find my sign", "hd.ctx": "{s}", "hd.ctx2": "{s} and {o}", "hd.live": "Your sign is {s}.",
+  "hd.cusp": "Born close to a sign change", "hd.cusp.p": "The Sun was right by the line between {s} and {o} that day. Only the time and place of birth can settle which side you fall on; counted from the middle of the day, it is {s}.", "hd.cusp.go": "See {o}", "hd.cusp.back": "See {s}",
+  "hd.s.strengths": "Strengths", "hd.s.shadow": "Watch for", "hd.s.love": "Love", "hd.s.career": "Work", "hd.s.friends": "Friends", "hd.s.money": "Money", "hd.s.growth": "Worth doing",
+  "hd.match": "Who do you get along with?", "hd.match.p": "Pick the other person's sign to see how {s} goes with them.", "hd.pair.h": "{s} and {o}", "hd.pair.go": "Read about {o}",
+  "hd.p.spark": "Where it clicks", "hd.p.friction": "Where it slips", "hd.p.differ": "Sources disagree about this pair.",
+  "hd.more": "A little more", "hd.k.el": "Four elements, three qualities", "hd.k.light": "Bright side", "hd.k.shadow": "Shadow side",
+  "hd.k.13": "Why do some people mention a 13th sign, or say yours is a different one?",
+  "hd.k.13a": "Ophiuchus is a real constellation and the Sun does pass through it, roughly 29 November to 18 December. But zodiac signs split the Sun's path into twelve equal parts counted from the March equinox; they don't follow the constellations. So there are still twelve.",
+  "hd.k.13b": "Indian astrology anchors its zodiac to the stars instead (the sidereal zodiac), about 23 to 24 degrees away from the Western, season-based one. Counted that way, many people land one sign earlier. This page uses the Western method.",
+  "hd.disc": "For fun and self-reflection. Not a substitute for medical, legal or financial advice.",
+  "hd.err": "The readings didn't load.", "hd.retry": "Try again"
+});
