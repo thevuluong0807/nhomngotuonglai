@@ -292,6 +292,9 @@
   // ===== Xem kỹ một lá =====
   var dlg = $("#detail"), dn = 0;
   function para(box, head, txt, cls) { if (!txt) return; var d = el("div", cls || "d-row"); d.append(el("h4", "", head), el("p", "", txt)); box.append(d); }
+  // Báo cho trợ lý (js/assistant.js) đang xem lá nào; chỉ gồm mã lá, xuôi/ngược, tên vị trí, chủ đề. Không gửi câu hỏi riêng.
+  function tell(label, c) { c.page = "tarot"; c.topic = cur.topic; document.dispatchEvent(new CustomEvent("nntl:ctx", { detail: { label: label, ctx: c } })); }
+  function opened(skip) { return cur.open.filter(function (j) { return j !== skip; }).slice(0, 9).map(function (j) { return cur.cards[j].id + (cur.cards[j].rev ? "r" : ""); }); }
   function detail(i) {
     dn = i; var x = cur.cards[i], c = byId[x.id], l = lang(), o = x.rev ? "rev" : "up", b = $("#d-text"), p = posOf(i), im = $("#d-img");
     im.src = IMG + x.id + ".webp"; im.className = x.rev ? "rev" : ""; dlg.dataset.el = c.element || "major";
@@ -303,6 +306,7 @@
     if (c.court) { two = el("div", "d-two"); para(two, t("tr.d.person"), c.court.asPerson[l]); para(two, t("tr.d.aspect"), c.court.asAspect[l]); b.append(two); }
     if (c.notes) para(b, t("tr.d.notes"), c.notes[l], "d-row fine");
     $("#d-prev").disabled = near(-1) < 0; $("#d-next").disabled = near(1) < 0; b.scrollTop = 0;
+    tell(C.posLabel(p, cur.ts, l) + ": " + nameOf(i), { kind: "card", id: x.id, rev: !!x.rev, pos: C.posLabel(p, cur.ts, "en"), cards: opened(i) });
     if (!dlg.open) dlg.showModal(); dlg.scrollTop = 0; $("#d-text").focus({ preventScroll: true });
   }
   function near(d) { for (var i = dn + d; i >= 0 && i < cur.cards.length; i += d) if (cur.open.indexOf(i) >= 0) return i; return -1; }
@@ -317,6 +321,7 @@
   function lines(arr, head) { var u = el("ul", "says"); arr.forEach(function (x) { var li = el("li"); li.append(el("b", "", head ? F(head, { c: nameOf(x.item.i), p: x.item.label }) : nameOf(x.item.i)), el("p", "", x.text)); u.append(li); }); return u; }
   function part(cls, title, texts) { var s = el("section", cls); s.append(el("h3", "", title)); texts.forEach(function (x) { s.append(el("p", "", x)); }); return s; }
   function render() {
+    if (cur.open.length) tell(t("tr.r.h"), { kind: "reading", cards: opened(-1) });
     var h = el("h2", "", t("tr.r.h")); h.id = "h-read"; h.tabIndex = -1; reading.replaceChildren(h);
     if (C.checkQuestion(cur.q).crisis) { var cr = el("div", "care"); cr.append(el("p", "", t("tr.crisis"))); reading.append(cr); }
     var l = lang(), r = C.compose(cur, spreads[cur.spread], byId, l, t), list = el("ol", "items"), cards = part("cards", t("tr.r.cards"), []);
