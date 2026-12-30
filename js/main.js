@@ -3,7 +3,7 @@
   var $ = nntl.$, el = nntl.el;
   // [id, nhãn, đường dẫn nếu đã mở]
   var MODS = {
-    east: [["tuvi","birth","/tuvi/"],["batu","birth","/batu/"],["kinhdich","ask"],["phongthuy","birth"],["nhantuong","look"]],
+    east: [["tuvi","birth","/tuvi/"],["batu","birth","/batu/"],["kinhdich","ask","/kinhdich/"],["phongthuy","birth"],["nhantuong","look"]],
     west: [["tarot","ask","/tarot/"],["baibai","ask"],["thanso","birth","/thanso/"],["hoangdao","birth","/hoangdao/"]]
   };
   ["east", "west"].forEach(function (g) {

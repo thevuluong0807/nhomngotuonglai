@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi" data-pref="auto" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinh Dịch — Nhòm Ngó Tương Lai</title>
+<meta name="description" content="Hỏi một việc, gieo sáu hào bằng đồng xu, cỏ thi hoặc con số, rồi đọc quẻ gốc, hào động và quẻ biến ngay trong trình duyệt của bạn.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="/assets/dark/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/kinhdich/but.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/kinhdich.css">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/feedback.css">
+<link rel="stylesheet" href="/css/assistant.css">
+</head>
+<body class="kd" data-view="ask">
+<a class="skip" href="#main" data-i18n="skip">Bỏ qua</a>
+<header class="bar">
+  <a class="brand" href="/" data-i18n-attr="aria-label:brand"><span class="emblem" aria-hidden="true"></span><span class="brand-name" data-i18n="brand">Nhòm Ngó Tương Lai</span></a>
+  <div class="bar-right">
+    <span class="guest" data-i18n="guest.chip" data-i18n-attr="title:guest.tip">Khách</span>
+    <div class="seg" role="group" data-i18n-attr="aria-label:lang.label" id="seg-lang">
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <div class="seg" role="group" data-i18n-attr="aria-label:theme.label" id="seg-theme">
+      <button type="button" data-pref="auto" aria-pressed="false" data-i18n-attr="aria-label:theme.auto;title:theme.auto"><svg><use href="/assets/icons.svg#i-auto"/></svg></button>
+      <button type="button" data-pref="light" aria-pressed="false" data-i18n-attr="aria-label:theme.light;title:theme.light"><svg><use href="/assets/icons.svg#i-sun"/></svg></button>
+      <button type="button" data-pref="dark" aria-pressed="false" data-i18n-attr="aria-label:theme.dark;title:theme.dark"><svg><use href="/assets/icons.svg#i-moon"/></svg></button>
+    </div>
+    <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
+  </div>
+</header>
+<div class="shell" aria-hidden="true"></div>
+
+<main id="main" tabindex="-1">
+<div class="ways"><a class="back" href="/#dong" data-i18n="kd.back">Cổng Đông</a><button type="button" class="back up" id="up" hidden></button>
+  <button type="button" class="link" id="skip" data-i18n="kd.skip" hidden>Bỏ qua hiệu ứng</button><button type="button" class="link" id="wipe" data-i18n="kd.wipe" hidden>Xóa</button>
+</div>
+
+<section class="hero" id="hero">
+  <div class="bronze" id="bronze"><div class="smoke" aria-hidden="true"><i></i><i></i></div><div class="disc" id="disc" aria-hidden="true"></div><div class="well" id="well" aria-hidden="true"></div></div>
+
+  <div class="ask" id="ask">
+    <header><h1 id="h-ask" tabindex="-1"><span data-i18n="kd.h1">Kinh Dịch</span> <span class="but" lang="zh-Hant" aria-hidden="true">周易</span></h1><p class="lede" data-i18n="kd.lede"></p></header>
+    <form id="form" novalidate autocomplete="off">
+      <div data-private><label class="lg" for="q" data-i18n="kd.q">Điều bạn muốn hỏi</label><textarea id="q" name="q" rows="2" maxlength="200" aria-describedby="p-q" data-i18n-attr="placeholder:kd.q.ph"></textarea><p class="fine" id="p-q" data-i18n="kd.q.p"></p></div>
+      <fieldset><legend class="lg" data-i18n="kd.m">Cách gieo</legend>
+        <div class="tags" id="tags">
+          <label class="tag"><input type="radio" name="m" value="coins" checked><span class="i-coins" aria-hidden="true"></span><b data-i18n="kd.m.coins">Đồng xu</b></label>
+          <label class="tag"><input type="radio" name="m" value="yarrow"><span class="i-yarrow" aria-hidden="true"></span><b data-i18n="kd.m.yarrow">Cỏ thi</b></label>
+          <label class="tag"><input type="radio" name="m" value="numbers"><span class="i-numbers but" aria-hidden="true">三</span><b data-i18n="kd.m.numbers">Số</b></label>
+          <label class="tag"><input type="radio" name="m" value="manual"><span class="i-manual" aria-hidden="true"></span><b data-i18n="kd.m.manual">Tự nhập</b></label>
+        </div>
+        <p class="fine" id="m-p" aria-live="polite"></p>
+        <div class="nums" id="nums" data-private hidden><input name="n1" type="text" inputmode="numeric" maxlength="6" data-i18n-attr="aria-label:kd.n1"><input name="n2" type="text" inputmode="numeric" maxlength="6" data-i18n-attr="aria-label:kd.n2"><input name="n3" type="text" inputmode="numeric" maxlength="6" placeholder="–" data-i18n-attr="aria-label:kd.n3"></div>
+      </fieldset>
+      <p class="err" id="err" role="alert"></p>
+      <button type="submit" class="btn" id="go"></button>
+    </form>
+  </div>
+
+  <div class="rite" id="rite" data-private hidden>
+    <h2 class="asked" id="h-cast" tabindex="-1"></h2>
+    <p class="say" id="say" role="status"></p>
+    <div id="mat"></div>
+    <div class="acts"><button type="button" class="btn" id="throw"></button><button type="button" class="btn ghost" id="all" data-i18n="kd.all">Gieo cả sáu</button></div>
+  </div>
+</section>
+
+<div id="out" hidden>
+  <section class="altar" id="altar" aria-labelledby="h-p"></section>
+  <section class="focus" id="focus" aria-labelledby="h-focus" hidden></section>
+  <section class="book" id="book"></section>
+  <section class="kin" id="kin" aria-labelledby="h-kin"></section>
+</div>
+
+<section class="lib" id="lib" aria-labelledby="h-lib"><header><h2 id="h-lib" data-i18n="kd.lib">Sáu mươi tư quẻ</h2><p class="dim" data-i18n="kd.lib.p"></p></header><div class="grid" id="grid"></div></section>
+<details class="how" id="how"><summary data-i18n="kd.how">Cách gieo và cách đọc</summary><div id="how-in"></div></details>
+</main>
+
+<footer class="foot">
+  <span class="emblem" aria-hidden="true"></span>
+  <p data-i18n="kd.disc">Để giải trí và tự soi mình, không thay lời khuyên y tế, pháp lý hay tài chính.</p>
+</footer>
+<script src="/js/i18n.js"></script>
+<script src="/js/kinhdich-i18n.js"></script>
+<script src="/js/shell.js"></script>
+<script src="/js/kinhdich-core.js"></script>
+<script src="/js/kinhdich.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/assistant.js" defer></script>
+</body>
+</html>
