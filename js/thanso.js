@@ -86,7 +86,7 @@
   // ===== Kết quả =====
   const result = () => T.chart(birth.y, birth.m, birth.d, year);
   function toTop() { scrollTo({ top: 0, behavior: "instant" }); $("#h-num").focus({ preventScroll: true }); }
-  function draw() {
+  function draw() { sync();
     const on = !!cur; document.body.dataset.view = on ? "read" : "form";
     $("#intro").hidden = on; $("#mine").hidden = !on || !birth; $("#read").hidden = !on || !LP;
     $("#strip-h").textContent = t(on ? "ts.strip.on" : "ts.strip"); $("#others").hidden = !birth;
@@ -183,6 +183,11 @@
   $("#wipe").addEventListener("click", () => { birth = null; year = now(); store.set("nntl_thanso", false); fill(null); $("#how").replaceChildren(); $("#mine-date").textContent = ""; toForm(); });
   $("#home").addEventListener("click", () => { if (birth) { pick(result().lifePath); toTop(); } else toForm(); });
 
+  // Nút Back của trình duyệt quay về màn trước (kết quả <-> màn nhập, số/cung đã xem). Trạng thái chỉ là mã số/cung, không có ngày sinh, địa chỉ trang không đổi.
+  let seen = null, restoring = false;
+  const stateKey = () => String(cur);
+  function sync() { const k = stateKey(); if (seen === null) history.replaceState({ nn: k }, ""); else if (!restoring && k !== seen) history.pushState({ nn: k }, ""); seen = k; }
+  addEventListener("popstate", e => { if (!e.state || e.state.nn === undefined) return; restoring = true; try { const n = +e.state.nn; cur = n; if (LP) tabs(); draw(); if (!n) { $("#live").textContent = ""; scrollTo({ top: 0, behavior: "instant" }); } else toTop(); } finally { restoring = false; } });
   // ===== Khởi động =====
   addEventListener("langchange", () => { if (errKey) say(errKey); if (LP) tabs(); draw(); });
   const kept = store.get("nntl_thanso"), tv = kept === null && store.get("nntl_birth");

@@ -79,7 +79,7 @@
   ["#arc", "#wheel-0"].forEach(q => $(q).addEventListener("click", e => { const g = e.target.closest(".sec"); if (g && S) pick(g.dataset.id, q === "#arc" ? "" : "top"); }));
 
   // ===== Bài đọc =====
-  function draw() {
+  function draw() { sync();
     const on = !!cur && !!S; document.body.dataset.view = on ? "read" : "form";
     $("#intro").hidden = on; $("#mine").hidden = !on || !birth; $("#read").hidden = !on; $("#more").hidden = !S;
     $("#strip-h").textContent = t(on ? "hd.strip.on" : "hd.strip");
@@ -192,6 +192,11 @@
 
   // ===== Khởi động =====
   addEventListener("langchange", () => { if (errKey) say(errKey); if (S) tabs(); draw(); });
+  // Nút Back của trình duyệt quay về màn trước (kết quả <-> màn nhập, số/cung đã xem). Trạng thái chỉ là mã số/cung, không có ngày sinh, địa chỉ trang không đổi.
+  let seen = null, restoring = false;
+  const stateKey = () => cur + "|" + mate;
+  function sync() { const k = stateKey(); if (seen === null) history.replaceState({ nn: k }, ""); else if (!restoring && k !== seen) history.pushState({ nn: k }, ""); seen = k; }
+  addEventListener("popstate", e => { if (!e.state || e.state.nn === undefined) return; restoring = true; try { const [c, m] = e.state.nn.split("|"); cur = c; mate = m || ""; if (S) tabs(); draw(); if (!cur) { $("#live").textContent = ""; scrollTo({ top: 0, behavior: "instant" }); } else toTop(); } finally { restoring = false; } });
   let kept = null; try { kept = JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { /* chưa có gì */ }
   if (kept && H.valid(kept.y, kept.m, kept.d)) { birth = kept; cur = mine().id; fill(kept); }
   draw(); load();
