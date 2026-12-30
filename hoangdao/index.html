@@ -34,22 +34,22 @@
     <button type="button" class="btn ghost" id="btn-login" aria-disabled="true" data-i18n="login">Đăng nhập</button>
   </div>
 </header>
-<nav class="hnav" id="hnav" data-i18n-attr="aria-label:hd.nav">
-  <a class="back" href="/#tay" data-i18n-attr="title:hd.back"><span data-i18n="hd.back">Cổng Phương Tây</span></a>
-  <h1 data-i18n="hd.h1">Cung Hoàng Đạo</h1>
-  <!-- Thêm chế độ mới (vd. lá số): thêm một nút data-go ở đây và một hàm cùng tên trong GO của hoangdao.js -->
-  <div class="modes-nav"><button type="button" data-go="me" data-i18n="hd.go.me">Cung của tôi</button><button type="button" data-go="all" data-i18n="hd.go.all">12 cung</button><button type="button" data-go="pair" data-i18n="hd.go.pair">Cặp đôi</button></div>
-  <p class="mine" id="mine" data-private hidden><b id="mine-date"></b> <span id="mine-at"></span></p>
-  <div class="acts" id="acts" data-private hidden><button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button><button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button></div>
-</nav>
 <div class="sky" aria-hidden="true"><i class="neb"></i><i class="stars"></i><i class="stars far"></i><i class="land"></i><b></b><b></b><b></b><b></b><b></b></div>
 
 <main id="main" tabindex="-1">
 <p class="notice" id="load" role="status" hidden></p>
+<div class="ways"><a class="back" href="/#tay" data-i18n="hd.back">Cổng Phương Tây</a><button type="button" class="back up" id="up" data-i18n="hd.up" hidden>Cung hoàng đạo</button></div>
+<div class="mine" id="mine" data-private hidden>
+  <b id="mine-date"></b><span id="mine-at"></span>
+  <button type="button" id="edit" data-i18n="hd.edit">Đổi ngày</button>
+  <button type="button" id="wipe" data-i18n="hd.wipe">Xóa</button>
+</div>
 
 <section class="intro" id="intro" aria-labelledby="h-intro">
   <div class="copy">
-    <h2 id="h-intro" tabindex="-1" data-i18n="hd.lede">Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?</h2>
+    <h1 id="h-intro" tabindex="-1" data-i18n="hd.h1">Cung Hoàng Đạo</h1>
+    <p class="lede" data-i18n="hd.lede">Ngày bạn chào đời, Mặt Trời đang đi qua cung nào?</p>
+    <p class="ask" id="ask" data-i18n="hd.c.ask" hidden>Lá số cần cả giờ và nơi sinh: Cung Mọc và mười hai nhà xê dịch theo từng phút.</p>
     <form id="form" novalidate data-private>
       <fieldset aria-describedby="err">
         <legend data-i18n="hd.date">Ngày sinh dương lịch</legend>
@@ -60,7 +60,7 @@
         </div>
       </fieldset>
       <details class="extra" id="extra">
-        <summary data-i18n="hd.x">Thêm giờ và nơi sinh để xem Cung Mặt Trăng và Cung Mọc</summary>
+        <summary data-i18n="hd.x">Thêm giờ và nơi sinh để xem Mặt Trăng, Cung Mọc và lá số</summary>
         <div class="xin">
           <fieldset class="time"><legend data-i18n="hd.time">Giờ sinh</legend>
             <div class="hm"><input name="h" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="00" data-i18n-attr="aria-label:hd.h"><b aria-hidden="true">:</b><input name="mi" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="00" data-i18n-attr="aria-label:hd.mi"></div>
@@ -89,12 +89,25 @@
   <div class="wheel full" id="wheel-0" aria-hidden="true"></div>
 </section>
 
-<div class="strip" id="strip" hidden>
-  <h2 id="strip-h" tabindex="-1" data-i18n="hd.strip">Mười hai cung</h2>
+<div class="strip">
+  <h2 id="strip-h" data-i18n="hd.strip">Hoặc mở thẳng một cung để đọc</h2>
   <div class="tabs" id="tabs" role="tablist" aria-labelledby="strip-h"></div>
 </div>
 
 <p class="sr" id="live" role="status"></p>
+<!-- Lá số: bánh xe chỉ dành cho chuột và chạm; bàn phím và trình đọc màn hình dùng bảng vị trí ở cột bên -->
+<section class="natal" id="natal" aria-labelledby="h-chart" hidden>
+  <h2 id="h-chart" tabindex="-1" data-i18n="hd.c.h">Bầu trời lúc bạn sinh</h2>
+  <div class="nleft">
+    <div class="astro" id="astro" aria-hidden="true" data-private></div>
+    <p class="wcap" id="wcap" aria-hidden="true" data-private></p>
+    <ul class="wkey" id="wkey" data-i18n-attr="aria-label:hd.c.key"></ul>
+  </div>
+  <div class="nright">
+    <div class="nread" id="nread"></div>
+    <div class="nfoot" id="nfoot" data-private></div>
+  </div>
+</section>
 <div id="read" hidden>
   <section id="panel" role="tabpanel" aria-labelledby="h-sign">
     <div class="stage">
@@ -111,10 +124,11 @@
         <p class="core" id="core"></p>
         <p class="rest" id="rest"></p>
         <div class="notes" id="notes" data-private hidden></div>
+        <button type="button" class="btn ghost" id="home"></button>
       </div>
     </div>
     <aside class="cusp" id="cusp" aria-labelledby="h-cusp" data-private hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#cusp"/></svg><div><h3 id="h-cusp"></h3><p id="cusp-p"></p></div><button type="button" class="btn ghost" id="cusp-go"></button></aside>
-    <aside class="invite" id="invite" hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#moon"/></svg><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#rising"/></svg><p data-i18n="hd.invite">Mặt Trăng và Cung Mọc của bạn còn để trống.</p><button type="button" class="btn ghost" id="invite-go" data-i18n="hd.invite.go">Thêm giờ và nơi sinh</button></aside>
+    <aside class="invite" id="invite" hidden><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#moon"/></svg><svg class="ic" aria-hidden="true"><use href="/assets/hoangdao/icons.svg#rising"/></svg><p data-i18n="hd.invite">Có giờ và nơi sinh thì xem được cả Mặt Trăng, Cung Mọc và lá số.</p><button type="button" class="btn ghost" id="invite-go" data-i18n="hd.invite.go">Thêm giờ và nơi sinh</button></aside>
     <section class="decan" id="decan" aria-labelledby="h-decan">
       <div class="third"><h3 id="h-decan"></h3><div class="fan" id="fan" aria-hidden="true"></div><div class="dtabs" id="dtabs" role="tablist" aria-labelledby="h-decan"></div></div>
       <div class="dread" id="dread" role="tabpanel" tabindex="0"><p class="dtag" id="d-tag"></p><p id="d-essence"></p><dl><div><dt data-i18n="hd.d.shows">Dễ thấy ở đâu</dt><dd id="d-shows"></dd></div><div><dt data-i18n="hd.d.watch">Cần để ý</dt><dd id="d-watch"></dd></div></dl><p class="drule" id="d-rule"></p></div>
@@ -126,7 +140,7 @@
 
   <section class="match" id="match" aria-labelledby="h-match">
     <div class="wheel duo" id="wheel-2" aria-hidden="true"></div>
-    <div class="pick"><h2 id="h-match" tabindex="-1" data-i18n="hd.match">Hợp với cung nào?</h2><label class="first"><span data-i18n="hd.first">Cung thứ nhất</span><select id="first"></select></label><p class="dim" id="match-p"></p><div class="mates" id="mates" role="group" aria-labelledby="match-p"></div></div>
+    <div class="pick"><h2 id="h-match" data-i18n="hd.match">Hợp với cung nào?</h2><p class="dim" id="match-p"></p><div class="mates" id="mates" role="group" aria-labelledby="match-p"></div></div>
     <article class="pair" id="pair" hidden>
       <h3 id="pair-h" tabindex="-1"></h3><p class="rel" id="pair-rel"></p><p id="pair-text"></p>
       <div class="sf"><div><h4 data-i18n="hd.p.spark">Dễ hợp ở đâu</h4><p id="pair-spark"></p></div><div><h4 data-i18n="hd.p.friction">Dễ lệch ở đâu</h4><p id="pair-friction"></p></div></div>
